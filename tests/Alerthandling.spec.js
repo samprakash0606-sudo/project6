@@ -18,7 +18,7 @@ test('Alert Handling', async ({ page }) => {
     // Confirmation Alert
     await page.on('dialog', async(dialog) => {
         await dialog.dismiss();
-        console.log("Confirmation Alert: ", dialog.message());git 
+        console.log("Confirmation Alert: ", dialog.message());
     });
 
     await page.locator('//button[@class="btn btn-primary"]').click();
