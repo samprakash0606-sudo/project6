@@ -1,0 +1,12 @@
+{
+    "firstname": "prakash",
+    "lastname": "raj",
+    "totalprice": 111,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2013-02-26",
+        "checkout": "2014-10-29"
+    },
+  "additionalneeds":"Breakfast"
+
+}

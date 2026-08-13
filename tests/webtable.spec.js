@@ -1,16 +1,17 @@
-// WebTable
-
-import { test, expect } from '@playwright/test'
+import { test, expect } from '@playwright/test';
 
 test('Webtable', async ({ page }) => {
 
-    await page.goto('https://qavbox.github.io/demo/webtable/')
+    await page.goto('https://qavbox.github.io/demo/webtable/');
 
     // Row Data
-    const rowData = await page.locator('//table[@id="table02"]//tbody//tr[1]//td').allTextContents()
-    console.log(rowData)
+    const rowData = await page
+        .locator('//table[@id="table02"]//tbody//tr[1]//td')
+        .allTextContents();
 
-    await expect(rowData).toContain('Tiger Nixon')
+    console.log(rowData);
+
+    await expect(rowData).toContain('Tiger Nixon');
 
     await expect(rowData).toEqual([
         'Tiger Nixon',
@@ -19,43 +20,70 @@ test('Webtable', async ({ page }) => {
         '61',
         '2011/04/25',
         '$320,800'
-    ])
-                                                       
+    ]);
+
     // Column Data
-    const columnData = await page.locator('//table[@id="table02"]//tbody//tr//td[1]').allTextContents()
-    // console.log(columnData)
+    const columnData = await page
+        .locator('//table[@id="table02"]//tbody//tr//td[1]')
+        .allTextContents();
 
-    await expect(columnData).toContain('Michael Silva')
+    console.log(columnData);
 
-    columnData.forEach(value => console.log(value))
+    await expect(columnData).toContain('Michael Silva');
+
+    columnData.forEach(value => console.log(value));
 
     // Particular Cell Data
-    const data = await page.locator('//table[@id="table02"]//tbody//tr[3]//td[3]').textContent()
-    console.log(data)
+    const data = await page
+        .locator('//table[@id="table02"]//tbody//tr[3]//td[3]')
+        .textContent();
 
-    await expect(data).toEqual('San Francisco')
+    console.log(data);
 
-})
+    await expect(data).toEqual('San Francisco');
+});
 
 
-await test('Webtable with waitForSelector', async ({ page }) => {
+test('Webtable with waitForSelector', async ({ page }) => {
+
     await page.goto('https://qavbox.github.io/demo/webtable/');
-addEventListener('console', msg => console.log(msg.text()));
 
-await page.waitForSelector('//table[@id="table02"]//tbody//tr[1]//td');
-await page.waitForSelector('//table[@id="table02"]//tbody//tr//td[1]');
+    // Wait for row
+    await page.waitForSelector(
+        '//table[@id="table02"]//tbody//tr[1]//td'
+    );
 
-const rowData = await page.locator('//table[@id="table02"]//tbody//tr[1]//td').allTextContents();
-console.log(rowData);
-await expect(rowData).toContain('Tiger Nixon');
+    // Wait for column
+    await page.waitForSelector(
+        '//table[@id="table02"]//tbody//tr//td[1]'
+    );
 
-const columnData = await page.locator('//table[@id="table02"]//tbody//tr//td[1]').allTextContents();
-console.log(columnData);
-await expect(columnData).toContain('Michael Silva');    
-await page.waitForSelector('//table[@id="table02"]//tbody//tr[3]//td[3]');
-const data = await page.locator('//table[@id="table02"]//tbody//tr[3]//td[3]').textContent();
-console.log(data);
-await expect(data).toEqual('San Francisco');
-}
+    const rowData = await page
+        .locator('//table[@id="table02"]//tbody//tr[1]//td')
+        .allTextContents();
 
- 
+    console.log(rowData);
+
+    await expect(rowData).toContain('Tiger Nixon');
+
+    const columnData = await page
+        .locator('//table[@id="table02"]//tbody//tr//td[1]')
+        .allTextContents();
+
+    console.log(columnData);
+
+    await expect(columnData).toContain('Michael Silva');
+
+    // Wait for particular cell
+    await page.waitForSelector(
+        '//table[@id="table02"]//tbody//tr[3]//td[3]'
+    );
+
+    const data = await page
+        .locator('//table[@id="table02"]//tbody//tr[3]//td[3]')
+        .textContent();
+
+    console.log(data);
+
+    await expect(data).toEqual('San Francisco');
+});

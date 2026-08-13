@@ -1,0 +1,2573 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: Dynamic path.spec.js >> windowHandling
+- Location: tests\Dynamic path.spec.js:3:5
+
+# Error details
+
+```
+Test timeout of 30000ms exceeded.
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - navigation "Shortcuts menu" [ref=e3]:
+    - heading "Skip to" [level=2] [ref=e4]
+    - list "Skip to" [ref=e5]:
+      - listitem [ref=e6]:
+        - link "main content" [ref=e7] [cursor=pointer]:
+          - /url: "#skippedLink"
+          - text: Main content
+      - listitem [ref=e8]:
+        - link "Results" [ref=e9] [cursor=pointer]:
+          - /url: .s-asin a:has(h2)
+    - separator [ref=e10]
+    - heading "Keyboard shortcuts" [level=2] [ref=e11]
+    - list "Keyboard shortcuts" [ref=e12]:
+      - listitem [ref=e13]:
+        - link "Search, alt, forward slash" [ref=e14] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e15]:
+            - generic [ref=e16]: Search
+            - generic [ref=e17]:
+              - generic [ref=e18]: alt
+              - generic [ref=e19]: +
+              - generic [ref=e20]: /
+      - listitem [ref=e21]:
+        - link "Cart, shift, alt, c" [ref=e22] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e23]:
+            - generic [ref=e24]: Cart
+            - generic [ref=e25]:
+              - generic [ref=e26]: shift
+              - generic [ref=e27]: +
+              - generic [ref=e28]: alt
+              - generic [ref=e29]: +
+              - generic [ref=e30]: C
+      - listitem [ref=e31]:
+        - link "Home, shift, alt, h" [ref=e32] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e33]:
+            - generic [ref=e34]: Home
+            - generic [ref=e35]:
+              - generic [ref=e36]: shift
+              - generic [ref=e37]: +
+              - generic [ref=e38]: alt
+              - generic [ref=e39]: +
+              - generic [ref=e40]: H
+      - listitem [ref=e41]:
+        - link "Your orders, shift, alt, o" [ref=e42] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e43]:
+            - generic [ref=e44]: Orders
+            - generic [ref=e45]:
+              - generic [ref=e46]: shift
+              - generic [ref=e47]: +
+              - generic [ref=e48]: alt
+              - generic [ref=e49]: +
+              - generic [ref=e50]: O
+      - listitem [ref=e51]:
+        - button "Show/hide shortcuts, shift, alt, z" [ref=e52] [cursor=pointer]:
+          - generic [ref=e53]:
+            - generic [ref=e54]: Show/Hide shortcuts
+            - generic [ref=e55]:
+              - generic [ref=e56]: shift
+              - generic [ref=e57]: +
+              - generic [ref=e58]: alt
+              - generic [ref=e59]: +
+              - generic [ref=e60]: Z
+    - generic [ref=e66]: To move between items, use your keyboard's up or down arrows.
+  - banner [ref=e67]:
+    - navigation "Primary" [ref=e68]:
+      - generic [ref=e69]:
+        - generic [ref=e70]:
+          - link "Amazon.in" [ref=e72] [cursor=pointer]:
+            - /url: /ref=nav_logo
+            - generic: .in
+          - button "Delivering to Chennai 600004 Update location" [ref=e75] [cursor=pointer]:
+            - generic [ref=e77]:
+              - generic [ref=e78]: Delivering to Chennai 600004
+              - generic [ref=e79]: Update location
+        - search [ref=e82]:
+          - generic [ref=e85]:
+            - generic [ref=e87]: All
+            - combobox "Select the department you want to search in" [ref=e89] [cursor=pointer]:
+              - option "All Categories" [selected]
+              - option "Alexa Skills"
+              - option "Amazon Devices"
+              - option "Amazon Fashion"
+              - option "Amazon Fresh"
+              - option "Amazon Fresh Meat"
+              - option "Amazon Pharmacy"
+              - option "Appliances"
+              - option "Apps & Games"
+              - option "Audible Audiobooks"
+              - option "Baby"
+              - option "Beauty"
+              - option "Books"
+              - option "Car & Motorbike"
+              - option "Clothing & Accessories"
+              - option "Collectibles"
+              - option "Computers & Accessories"
+              - option "Deals"
+              - option "Electronics"
+              - option "Furniture"
+              - option "Garden & Outdoors"
+              - option "Gift Cards"
+              - option "Grocery & Gourmet Foods"
+              - option "Health & Personal Care"
+              - option "Home & Kitchen"
+              - option "Industrial & Scientific"
+              - option "Jewellery"
+              - option "Kindle Store"
+              - option "Luggage & Bags"
+              - option "Luxury Beauty"
+              - option "Movies & TV Shows"
+              - option "MP3 Music"
+              - option "Music"
+              - option "Musical Instruments"
+              - option "Office Products"
+              - option "Pet Supplies"
+              - option "Prime Video"
+              - option "Shoes & Handbags"
+              - option "Software"
+              - option "Sports, Fitness & Outdoors"
+              - option "Subscribe & Save"
+              - option "Tools & Home Improvement"
+              - option "Toys & Games"
+              - option "Under ₹500"
+              - option "Video Games"
+              - option "Watches"
+          - searchbox "Search Amazon.in" [ref=e92]: samsung s25 ultra 5g mobile
+          - generic "Go" [ref=e95] [cursor=pointer]:
+            - button "Go" [ref=e96]
+        - generic [ref=e98]:
+          - generic [ref=e99]:
+            - link "Choose a language for shopping in Amazon India. The current selection is English (EN)." [ref=e100] [cursor=pointer]:
+              - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=topnav_lang
+              - generic [ref=e103]:
+                - img "India" [ref=e104]
+                - generic [ref=e105]: EN
+            - button "Expand to Change Language or Country" [ref=e106] [cursor=pointer]
+          - generic [ref=e107]:
+            - link "Hello, sign in Account & Lists" [ref=e108] [cursor=pointer]:
+              - /url: https://www.amazon.in/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.in%2Fs%3Fk%3Dsamsung%2Bs25%2Bultra%2B5g%2Bmobile%26ref%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=inflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+              - generic [ref=e110]: Hello, sign in
+              - generic [ref=e111]: Account & Lists
+            - button "Expand Account and Lists" [ref=e112] [cursor=pointer]
+          - link "Returns & Orders" [ref=e113] [cursor=pointer]:
+            - /url: /gp/css/order-history?ref_=nav_orders_first
+            - generic [ref=e114]: Returns
+            - generic [ref=e115]: "& Orders"
+          - link "0 items in cart" [ref=e116] [cursor=pointer]:
+            - /url: /gp/cart/view.html?ref_=nav_cart
+            - generic [ref=e118]: "0"
+            - generic [ref=e121]: Cart
+      - generic [ref=e122]:
+        - button "Open All Categories Menu" [ref=e124] [cursor=pointer]:
+          - generic [ref=e126]: All
+        - list [ref=e130]:
+          - listitem [ref=e131]:
+            - generic [ref=e132]:
+              - link "Fresh" [ref=e133] [cursor=pointer]:
+                - /url: /fresh?ref_=nav_cs_grocery
+              - button "Fresh Details" [ref=e134] [cursor=pointer]
+          - listitem [ref=e135]:
+            - link "Prime Video" [ref=e137] [cursor=pointer]:
+              - /url: https://www.primevideo.com/offers/nonprimehomepage/ref_=nav_dvm_crs_in_s_gw_bt_dk_p_hamburgr?ref_=avod_desktop_topnav
+          - listitem [ref=e138]:
+            - link "Sell" [ref=e140] [cursor=pointer]:
+              - /url: /b/32702023031?node=32702023031&ld=AZINSOANavDesktop_T3&ref_=nav_cs_sell_T3
+          - listitem [ref=e141]:
+            - link "Bestsellers" [ref=e143] [cursor=pointer]:
+              - /url: /gp/bestsellers/?ref_=nav_cs_bestsellers
+          - listitem [ref=e144]:
+            - link "Today's Deals" [ref=e146] [cursor=pointer]:
+              - /url: /deals?ref_=nav_cs_gb
+          - listitem [ref=e147]:
+            - link "Customer Service" [ref=e149] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=200507590&ref_=nav_cs_help
+          - listitem [ref=e150]:
+            - link "Mobiles" [ref=e152] [cursor=pointer]:
+              - /url: /mobile-phones/b/?ie=UTF8&node=1389401031&ref_=nav_cs_mobiles
+          - listitem [ref=e153]:
+            - link "New Releases" [ref=e155] [cursor=pointer]:
+              - /url: /gp/new-releases/?ref_=nav_cs_newreleases
+          - listitem [ref=e156]:
+            - generic [ref=e157]:
+              - link "Prime" [ref=e158] [cursor=pointer]:
+                - /url: /prime?ref_=nav_cs_primelink_nonmember
+              - button "Prime Details" [ref=e159] [cursor=pointer]
+          - listitem [ref=e160]:
+            - link "Amazon Pay" [ref=e162] [cursor=pointer]:
+              - /url: /gp/sva/dashboard?ref_=nav_cs_apay
+          - listitem [ref=e163]:
+            - link "Electronics" [ref=e165] [cursor=pointer]:
+              - /url: /electronics/b/?ie=UTF8&node=976419031&ref_=nav_cs_electronics
+          - listitem [ref=e166]:
+            - link "Home & Kitchen" [ref=e168] [cursor=pointer]:
+              - /url: /Home-Kitchen/b/?ie=UTF8&node=976442031&ref_=nav_cs_home
+          - listitem [ref=e169]:
+            - link "Fashion" [ref=e171] [cursor=pointer]:
+              - /url: /gp/browse.html?node=6648217031&ref_=nav_cs_fashion
+          - listitem [ref=e172]:
+            - link "Computers" [ref=e174] [cursor=pointer]:
+              - /url: /computers-and-accessories/b/?ie=UTF8&node=976392031&ref_=nav_cs_pc
+          - listitem [ref=e175]:
+            - link "Toys & Games" [ref=e177] [cursor=pointer]:
+              - /url: /Toys-Games/b/?ie=UTF8&node=1350380031&ref_=nav_cs_toys
+          - listitem [ref=e178]:
+            - link "Beauty & Personal Care" [ref=e180] [cursor=pointer]:
+              - /url: /beauty/b/?ie=UTF8&node=1355016031&ref_=nav_cs_beauty
+          - listitem [ref=e181]:
+            - link "Car & Motorbike" [ref=e183] [cursor=pointer]:
+              - /url: /Car-Motorbike-Store/b/?ie=UTF8&node=4772060031&ref_=nav_cs_automotive
+          - listitem [ref=e184]:
+            - link "Sports, Fitness & Outdoors" [ref=e186] [cursor=pointer]:
+              - /url: /Sports/b/?ie=UTF8&node=1984443031&ref_=nav_cs_sports
+          - listitem [ref=e187]:
+            - link "Gift Cards" [ref=e189] [cursor=pointer]:
+              - /url: /gift-card-store/b/?ie=UTF8&node=3704982031&ref_=nav_cs_gc
+          - listitem [ref=e190]:
+            - link "Home Improvement" [ref=e192] [cursor=pointer]:
+              - /url: /Home-Improvement/b/?ie=UTF8&node=4286640031&ref_=nav_cs_hi
+          - listitem [ref=e193]:
+            - link "Video Games" [ref=e195] [cursor=pointer]:
+              - /url: /video-games/b/?ie=UTF8&node=976460031&ref_=nav_cs_video_games
+          - listitem [ref=e196]:
+            - link "Grocery & Gourmet Foods" [ref=e198] [cursor=pointer]:
+              - /url: /Gourmet-Specialty-Foods/b/?ie=UTF8&node=2454178031&ref_=nav_cs_grocery
+          - listitem [ref=e199]:
+            - link "Custom Products" [ref=e201] [cursor=pointer]:
+              - /url: /Amazon-Custom/b/?ie=UTF8&node=32615889031&ref_=nav_cs_custom
+          - listitem [ref=e202]:
+            - link "Pet Supplies" [ref=e204] [cursor=pointer]:
+              - /url: /Pet-Supplies/b/?ie=UTF8&node=2454181031&ref_=nav_cs_pets
+          - listitem [ref=e205]:
+            - link "Health, Household & Personal Care" [ref=e207] [cursor=pointer]:
+              - /url: /health-and-personal-care/b/?ie=UTF8&node=1350384031&ref_=nav_cs_hpc
+          - listitem [ref=e208]:
+            - link "Baby" [ref=e210] [cursor=pointer]:
+              - /url: /Baby/b/?ie=UTF8&node=1571274031&ref_=nav_cs_baby
+          - listitem [ref=e211]:
+            - link "Audible" [ref=e213] [cursor=pointer]:
+              - /url: /Audible-Books-and-Originals/b/?ie=UTF8&node=17941593031&ref_=nav_cs_audible
+          - listitem [ref=e214]:
+            - link "AmazonBasics" [ref=e216] [cursor=pointer]:
+              - /url: /b/?node=6637738031&ref_=nav_cs_amazonbasics
+          - listitem [ref=e217]:
+            - link "Subscribe & Save" [ref=e219] [cursor=pointer]:
+              - /url: /auto-deliveries/landing?ref_=nav_cs_sns
+          - listitem [ref=e220]:
+            - link "Kindle eBooks" [ref=e222] [cursor=pointer]:
+              - /url: /Kindle-eBooks/b/?ie=UTF8&node=1634753031&ref_=nav_cs_kindle_books
+          - listitem [ref=e223]:
+            - link "Books" [ref=e225] [cursor=pointer]:
+              - /url: /Books/b/?ie=UTF8&node=976389031&ref_=nav_cs_books
+          - listitem [ref=e226]:
+            - link "Flights" [ref=e228] [cursor=pointer]:
+              - /url: /flights?ref_=nav_cs_apay_desktop_topnav_flights
+      - dialog [ref=e231]
+  - generic [ref=e233]:
+    - heading "1-16 of over 7,000 results for \"samsung s25 ultra 5g mobile\" Featured" [level=1] [ref=e236]:
+      - generic [ref=e237]:
+        - heading "1-16 of over 7,000 results for \"samsung s25 ultra 5g mobile\"" [level=2] [ref=e242]
+        - generic [ref=e247]:
+          - generic [ref=e248]: "Sort by:"
+          - combobox "Sort by:" [ref=e249]:
+            - option "Featured" [selected]
+            - 'option "Price: Low to High"'
+            - 'option "Price: High to Low"'
+            - option "Avg. Customer Review"
+            - option "Newest Arrivals"
+            - option "Best Sellers"
+          - generic [ref=e252] [cursor=pointer]: Sort by:Featured
+    - generic [ref=e254]:
+      - generic [ref=e256]:
+        - generic [ref=e258]:
+          - generic [ref=e263]:
+            - link [ref=e264] [cursor=pointer]:
+              - /url: https://aax-eu-zaz.amazon.in/x/c/JIshF72Vn5kDMlsGMBETlLUAAAGf-rhkGgoAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICC4xkb8/clv1c_ek-wBPfXLTbfTA4Sc55Bw9r7JmM5SDp8XJlL52BZsdsJvhRSWRPYBKKM52YnZcub8GR_7E5QGi5a23Yv0fr-fDQ2WTRwWhWNiVG_ui4bGc8BiwGfAUApsA0L7P8gRvI7yXyldXe7ABUHm9bsAIWgMPKFItu-JtXuiuTwBTOh8IJfemgeBCiNJbaaFnttDSROz5QPIujzvQjiJfQ99OxD9hpLEQ6rIY6VtkQ-KrybTjrqKoCrQKScMhAe8x-lsGX9gM7k4Yk1JYcEd5eBOq7ZXM2LYYr0Elc95WSx3ko137LSW1pTBrQglxHUEpQREsV8w6XKob1iV9cobaGliBJjdFq3MUZ2Smj5ZekT0CJ5VUmwtpXJ1FMH-_2InDLmMDFkCf8I9-G5Y-Icf2gsfrY-5FqD6G4wpipw4-qtgDBptAnLUbuGWBPjYZXCqv5NA_J4wdEL0W30kde1iJYQ5kJOj-LRU0GpXvAsRApuWY8_fL62Fy7GPMuGWsrKpJSwFfDOFunvI2Px1PBIKWS5Ef2N1L75hwaiwvgOSaCNnQ9TAZai3PXfHf30nPyds0M8VvnNtP4dT-ncOM2TY8UzjCQiFAX3oO_WBIET04NFhDZjmhR0alMYTNDsQjpj-AZk9p6fH8XFMlNeefc6YAxtKL5GptI4qjf5Mbl0CSLsmiW3u8jWvosavI-SofILlN6ETxY6QoyK79Fx5Yas8krEDSaWuxxyZP-w64kJFTrv1xaC_AG37hy2Y-jiq0uNwOtoX6D5TKd0pGxS3jn5H8YHmReLcaUkocZhoy4nJoNlmho7WawzCZBSxikE4dNzyo8VyUSTKLLaOiM3zvYJDcaq6nfnqE37b7YBnF5fESo07Z75LyZnRdPmZv-yT0A2SSSaNYxk-vWPcXm-DNv5j3qzzC_r5l7qsCyo7DmnStv0xRbeKUALmECMgJuwwhiFQDCRcohpN1LfmehCCo8gHP3xVdbUjZhfOVSEppXhU0m22UG4dRWnIpk4hRPVEadOZXDGcpQ_RYPFx4Nxu9Z9BP0E2op1PEhOeDnDjNb4_EolVgzTvqL6EIx3W97G0cf2pUjYbXCA-yu58xnuYCto6FnIpyIJhC5-E98bg1V16VL0l54ehy66lrGsMrrKoyQlH-hKmU8nGJiihkf4cimBy-aqRmb545KCIQDAvOOpJ1rk-paDgQzOVThG6sYgZqord2D-sMm6BkbNzzk1VL-6U1oqzLPkUWFNZBwRhMJsriaRVD-Z-GrW_4YPyMvojsXhEa9FWNy0w83zjpAWiZuUy4I--z23mD9QbTczcqXUtO6Bw4KQbxbKE1jqXR9azr5PcKLrZlY1L9sEQ70rXXAfRXHcBYiBKKPcqqnUh7r0WKWdmMSysgNk5wAEJSSwbJNDiCMk6rYwDkGNhRq1LL5ahcVQJV_uI5VMwkxJRtYWHTZ4R0z6ibcmsp3Ntz7yrtn5-vufRQghp_4_7SKwAla7IH6xFAGV67X6y0WOWKXL6dT03K4rd_W3FZdVmHUs3Yncz20ZJGhmYg7FZIIdTcw5K83hrHp2GcRyM_NvbxX0jIOQRq5t7q584PGbouyqFubXHfqfN_L56UF8sJDCmYmYW0hH900ZtYqt3zeEzVBGEKrg6dYdfBYQtXwdlWx-t-xJSChA9q4OzTvmEVtLLWPRjHN7lbX9XGjQdpJPG1LJQKZqqOLM1FF-cV_ekZmKmZrfftomdNg7UZ_m7n4u_7psM0RYFAI17SpBHJDLIrRuM1BbrDWhiLSKOU4OgoM9HvTAPT1u87c_iw/https://www.amazon.in/stores/page/A16ABF29-A6CF-4129-84D2-B2F3D517B746/?_encoding=UTF8&store_ref=SB_A09329051A8O4886SPXEG-A023688413D019RETYHS8&pd_rd_plhdr=t&aaxitk=41f5679c2276d7ae2194cbaebc4e1cfc&hsa_cr_id=0&lp_asins=B0DSKNKCYX%2CB0DSKL9MQ8%2CB0DSKNQW8F&lp_query=samsung%20s25%20ultra%205g%20mobile&lp_slot=auto-sparkle-hsa-tetris&aref=WOAYZJziPx&ref_=sbx_be_s_sparkle_dlcd_bkgd&pd_rd_w=YOnXR&content-id=amzn1.sym.c0c4f4ed-4ecc-4626-b0b0-d428311a6244%3Aamzn1.sym.c0c4f4ed-4ecc-4626-b0b0-d428311a6244&pf_rd_p=c0c4f4ed-4ecc-4626-b0b0-d428311a6244&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=yKH6p&pd_rd_r=9b1ec991-9087-43e5-865f-cc497cd55c42
+            - generic [ref=e266]:
+              - link [ref=e267] [cursor=pointer]:
+                - /url: https://aax-eu-zaz.amazon.in/x/c/JIshF72Vn5kDMlsGMBETlLUAAAGf-rhkGgoAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICC4xkb8/clv1c_ek-wBPfXLTbfTA4Sc55Bw9r7JmM5SDp8XJlL52BZsdsJvhRSWRPYBKKM52YnZcub8GR_7E5QGi5a23Yv0fr-fDQ2WTRwWhWNiVG_ui4bGc8BiwGfAUApsA0L7P8gRvI7yXyldXe7ABUHm9bsAIWgMPKFItu-JtXuiuTwBTOh8IJfemgeBCiNJbaaFnttDSROz5QPIujzvQjiJfQ99OxD9hpLEQ6rIY6VtkQ-KrybTjrqKoCrQKScMhAe8x-lsGX9gM7k4Yk1JYcEd5eBOq7ZXM2LYYr0Elc95WSx3ko137LSW1pTBrQglxHUEpQREsV8w6XKob1iV9cobaGliBJjdFq3MUZ2Smj5ZekT0CJ5VUmwtpXJ1FMH-_2InDLmMDFkCf8I9-G5Y-Icf2gsfrY-5FqD6G4wpipw4-qtgDBptAnLUbuGWBPjYZXCqv5NA_J4wdEL0W30kde1iJYQ5kJOj-LRU0GpXvAsRApuWY8_fL62Fy7GPMuGWsrKpJSwFfDOFunvI2Px1PBIKWS5Ef2N1L75hwaiwvgOSaCNnQ9TAZai3PXfHf30nPyds0M8VvnNtP4dT-ncOM2TY8UzjCQiFAX3oO_WBIET04NFhDZjmhR0alMYTNDsQjpj-AZk9p6fH8XFMlNeefc6YAxtKL5GptI4qjf5Mbl0CSLsmiW3u8jWvosavI-SofILlN6ETxY6QoyK79Fx5Yas8krEDSaWuxxyZP-w64kJFTrv1xaC_AG37hy2Y-jiq0uNwOtoX6D5TKd0pGxS3jn5H8YHmReLcaUkocZhoy4nJoNlmho7WawzCZBSxikE4dNzyo8VyUSTKLLaOiM3zvYJDcaq6nfnqE37b7YBnF5fESo07Z75LyZnRdPmZv-yT0A2SSSaNYxk-vWPcXm-DNv5j3qzzC_r5l7qsCyo7DmnStv0xRbeKUALmECMgJuwwhiFQDCRcohpN1LfmehCCo8gHP3xVdbUjZhfOVSEppXhU0m22UG4dRWnIpk4hRPVEadOZXDGcpQ_RYPFx4Nxu9Z9BP0E2op1PEhOeDnDjNb4_EolVgzTvqL6EIx3W97G0cf2pUjYbXCA-yu58xnuYCto6FnIpyIJhC5-E98bg1V16VL0l54ehy66lrGsMrrKoyQlH-hKmU8nGJiihkf4cimBy-aqRmb545KCIQDAvOOpJ1rk-paDgQzOVThG6sYgZqord2D-sMm6BkbNzzk1VL-6U1oqzLPkUWFNZBwRhMJsriaRVD-Z-GrW_4YPyMvojsXhEa9FWNy0w83zjpAWiZuUy4I--z23mD9QbTczcqXUtO6Bw4KQbxbKE1jqXR9azr5PcKLrZlY1L9sEQ70rXXAfRXHcBYiBKKPcqqnUh7r0WKWdmMSysgNk5wAEJSSwbJNDiCMk6rYwDkGNhRq1LL5ahcVQJV_uI5VMwkxJRtYWHTZ4R0z6ibcmsp3Ntz7yrtn5-vufRQghp_4_7SKwAla7IH6xFAGV67X6y0WOWKXL6dT03K4rd_W3FZdVmHUs3Yncz20ZJGhmYg7FZIIdTcw5K83hrHp2GcRyM_NvbxX0jIOQRq5t7q584PGbouyqFubXHfqfN_L56UF8sJDCmYmYW0hH900ZtYqt3zeEzVBGEKrg6dYdfBYQtXwdlWx-t-xJSChA9q4OzTvmEVtLLWPRjHN7lbX9XGjQdpJPG1LJQKZqqOLM1FF-cV_ekZmKmZrfftomdNg7UZ_m7n4u_7psM0RYFAI17SpBHJDLIrRuM1BbrDWhiLSKOU4OgoM9HvTAPT1u87c_iw/https://www.amazon.in/stores/page/A16ABF29-A6CF-4129-84D2-B2F3D517B746/?_encoding=UTF8&store_ref=SB_A09329051A8O4886SPXEG-A023688413D019RETYHS8&pd_rd_plhdr=t&aaxitk=41f5679c2276d7ae2194cbaebc4e1cfc&hsa_cr_id=0&lp_asins=B0DSKNKCYX%2CB0DSKL9MQ8%2CB0DSKNQW8F&lp_query=samsung%20s25%20ultra%205g%20mobile&lp_slot=auto-sparkle-hsa-tetris&aref=WOAYZJziPx&ref_=sbx_be_s_sparkle_dlcd_bkgd&pd_rd_w=YOnXR&content-id=amzn1.sym.c0c4f4ed-4ecc-4626-b0b0-d428311a6244%3Aamzn1.sym.c0c4f4ed-4ecc-4626-b0b0-d428311a6244&pf_rd_p=c0c4f4ed-4ecc-4626-b0b0-d428311a6244&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=yKH6p&pd_rd_r=9b1ec991-9087-43e5-865f-cc497cd55c42
+              - generic [ref=e268]:
+                - link "Samsung" [ref=e269] [cursor=pointer]:
+                  - /url: https://aax-eu-zaz.amazon.in/x/c/JIshF72Vn5kDMlsGMBETlLUAAAGf-rhkGgoAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICC4xkb8/clv1c_ek-wBPfXLTbfTA4Sc55Bw9r7JmM5SDp8XJlL52BZsdsJvhRSWRPYBKKM52YnZcub8GR_7E5QGi5a23Yv0fr-fDQ2WTRwWhWNiVG_ui4bGc8BiwGfAUApsA0L7P8gRvI7yXyldXe7ABUHm9bsAIWgMPKFItu-JtXuiuTwBTOh8IJfemgeBCiNJbaaFnttDSROz5QPIujzvQjiJfQ99OxD9hpLEQ6rIY6VtkQ-KrybTjrqKoCrQKScMhAe8x-lsGX9gM7k4Yk1JYcEd5eBOq7ZXM2LYYr0Elc95WSx3ko137LSW1pTBrQglxHUEpQREsV8w6XKob1iV9cobaGliBJjdFq3MUZ2Smj5ZekT0CJ5VUmwtpXJ1FMH-_2InDLmMDFkCf8I9-G5Y-Icf2gsfrY-5FqD6G4wpipw4-qtgDBptAnLUbuGWBPjYZXCqv5NA_J4wdEL0W30kde1iJYQ5kJOj-LRU0GpXvAsRApuWY8_fL62Fy7GPMuGWsrKpJSwFfDOFunvI2Px1PBIKWS5Ef2N1L75hwaiwvgOSaCNnQ9TAZai3PXfHf30nPyds0M8VvnNtP4dT-ncOM2TY8UzjCQiFAX3oO_WBIET04NFhDZjmhR0alMYTNDsQjpj-AZk9p6fH8XFMlNeefc6YAxtKL5GptI4qjf5Mbl0CSLsmiW3u8jWvosavI-SofILlN6ETxY6QoyK79Fx5Yas8krEDSaWuxxyZP-w64kJFTrv1xaC_AG37hy2Y-jiq0uNwOtoX6D5TKd0pGxS3jn5H8YHmReLcaUkocZhoy4nJoNlmho7WawzCZBSxikE4dNzyo8VyUSTKLLaOiM3zvYJDcaq6nfnqE37b7YBnF5fESo07Z75LyZnRdPmZv-yT0A2SSSaNYxk-vWPcXm-DNv5j3qzzC_r5l7qsCyo7DmnStv0xRbeKUALmECMgJuwwhiFQDCRcohpN1LfmehCCo8gHP3xVdbUjZhfOVSEppXhU0m22UG4dRWnIpk4hRPVEadOZXDGcpQ_RYPFx4Nxu9Z9BP0E2op1PEhOeDnDjNb4_EolVgzTvqL6EIx3W97G0cf2pUjYbXCA-yu58xnuYCto6FnIpyIJhC5-E98bg1V16VL0l54ehy66lrGsMrrKoyQlH-hKmU8nGJiihkf4cimBy-aqRmb545KCIQDAvOOpJ1rk-paDgQzOVThG6sYgZqord2D-sMm6BkbNzzk1VL-6U1oqzLPkUWFNZBwRhMJsriaRVD-Z-GrW_4YPyMvojsXhEa9FWNy0w83zjpAWiZuUy4I--z23mD9QbTczcqXUtO6Bw4KQbxbKE1jqXR9azr5PcKLrZlY1L9sEQ70rXXAfRXHcBYiBKKPcqqnUh7r0WKWdmMSysgNk5wAEJSSwbJNDiCMk6rYwDkGNhRq1LL5ahcVQJV_uI5VMwkxJRtYWHTZ4R0z6ibcmsp3Ntz7yrtn5-vufRQghp_4_7SKwAla7IH6xFAGV67X6y0WOWKXL6dT03K4rd_W3FZdVmHUs3Yncz20ZJGhmYg7FZIIdTcw5K83hrHp2GcRyM_NvbxX0jIOQRq5t7q584PGbouyqFubXHfqfN_L56UF8sJDCmYmYW0hH900ZtYqt3zeEzVBGEKrg6dYdfBYQtXwdlWx-t-xJSChA9q4OzTvmEVtLLWPRjHN7lbX9XGjQdpJPG1LJQKZqqOLM1FF-cV_ekZmKmZrfftomdNg7UZ_m7n4u_7psM0RYFAI17SpBHJDLIrRuM1BbrDWhiLSKOU4OgoM9HvTAPT1u87c_iw/https://www.amazon.in/stores/page/A16ABF29-A6CF-4129-84D2-B2F3D517B746/?_encoding=UTF8&store_ref=SB_A09329051A8O4886SPXEG-A023688413D019RETYHS8&pd_rd_plhdr=t&aaxitk=41f5679c2276d7ae2194cbaebc4e1cfc&hsa_cr_id=0&lp_asins=B0DSKNKCYX%2CB0DSKL9MQ8%2CB0DSKNQW8F&lp_query=samsung%20s25%20ultra%205g%20mobile&lp_slot=auto-sparkle-hsa-tetris&aref=WOAYZJziPx&ref_=sbx_be_s_sparkle_dlcd_logo&pd_rd_w=YOnXR&content-id=amzn1.sym.c0c4f4ed-4ecc-4626-b0b0-d428311a6244%3Aamzn1.sym.c0c4f4ed-4ecc-4626-b0b0-d428311a6244&pf_rd_p=c0c4f4ed-4ecc-4626-b0b0-d428311a6244&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=yKH6p&pd_rd_r=9b1ec991-9087-43e5-865f-cc497cd55c42
+                  - img "Samsung" [ref=e270]
+                - generic [ref=e271]:
+                  - heading "Galaxy S25 Ultra - AI ProVisual Engine" [level=2] [ref=e272] [cursor=pointer]:
+                    - generic [ref=e273]:
+                      - generic [ref=e274]: Galaxy S25 Ultra - AI ProVisual Engine
+                      - generic [ref=e275]: Galaxy S25 Ultra - AI ProVisual Engine
+                  - link "Save up to 27% on Samsung" [ref=e276] [cursor=pointer]:
+                    - /url: https://aax-eu-zaz.amazon.in/x/c/JIshF72Vn5kDMlsGMBETlLUAAAGf-rhkGgoAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICC4xkb8/clv1c_ek-wBPfXLTbfTA4Sc55Bw9r7JmM5SDp8XJlL52BZsdsJvhRSWRPYBKKM52YnZcub8GR_7E5QGi5a23Yv0fr-fDQ2WTRwWhWNiVG_ui4bGc8BiwGfAUApsA0L7P8gRvI7yXyldXe7ABUHm9bsAIWgMPKFItu-JtXuiuTwBTOh8IJfemgeBCiNJbaaFnttDSROz5QPIujzvQjiJfQ99OxD9hpLEQ6rIY6VtkQ-KrybTjrqKoCrQKScMhAe8x-lsGX9gM7k4Yk1JYcEd5eBOq7ZXM2LYYr0Elc95WSx3ko137LSW1pTBrQglxHUEpQREsV8w6XKob1iV9cobaGliBJjdFq3MUZ2Smj5ZekT0CJ5VUmwtpXJ1FMH-_2InDLmMDFkCf8I9-G5Y-Icf2gsfrY-5FqD6G4wpipw4-qtgDBptAnLUbuGWBPjYZXCqv5NA_J4wdEL0W30kde1iJYQ5kJOj-LRU0GpXvAsRApuWY8_fL62Fy7GPMuGWsrKpJSwFfDOFunvI2Px1PBIKWS5Ef2N1L75hwaiwvgOSaCNnQ9TAZai3PXfHf30nPyds0M8VvnNtP4dT-ncOM2TY8UzjCQiFAX3oO_WBIET04NFhDZjmhR0alMYTNDsQjpj-AZk9p6fH8XFMlNeefc6YAxtKL5GptI4qjf5Mbl0CSLsmiW3u8jWvosavI-SofILlN6ETxY6QoyK79Fx5Yas8krEDSaWuxxyZP-w64kJFTrv1xaC_AG37hy2Y-jiq0uNwOtoX6D5TKd0pGxS3jn5H8YHmReLcaUkocZhoy4nJoNlmho7WawzCZBSxikE4dNzyo8VyUSTKLLaOiM3zvYJDcaq6nfnqE37b7YBnF5fESo07Z75LyZnRdPmZv-yT0A2SSSaNYxk-vWPcXm-DNv5j3qzzC_r5l7qsCyo7DmnStv0xRbeKUALmECMgJuwwhiFQDCRcohpN1LfmehCCo8gHP3xVdbUjZhfOVSEppXhU0m22UG4dRWnIpk4hRPVEadOZXDGcpQ_RYPFx4Nxu9Z9BP0E2op1PEhOeDnDjNb4_EolVgzTvqL6EIx3W97G0cf2pUjYbXCA-yu58xnuYCto6FnIpyIJhC5-E98bg1V16VL0l54ehy66lrGsMrrKoyQlH-hKmU8nGJiihkf4cimBy-aqRmb545KCIQDAvOOpJ1rk-paDgQzOVThG6sYgZqord2D-sMm6BkbNzzk1VL-6U1oqzLPkUWFNZBwRhMJsriaRVD-Z-GrW_4YPyMvojsXhEa9FWNy0w83zjpAWiZuUy4I--z23mD9QbTczcqXUtO6Bw4KQbxbKE1jqXR9azr5PcKLrZlY1L9sEQ70rXXAfRXHcBYiBKKPcqqnUh7r0WKWdmMSysgNk5wAEJSSwbJNDiCMk6rYwDkGNhRq1LL5ahcVQJV_uI5VMwkxJRtYWHTZ4R0z6ibcmsp3Ntz7yrtn5-vufRQghp_4_7SKwAla7IH6xFAGV67X6y0WOWKXL6dT03K4rd_W3FZdVmHUs3Yncz20ZJGhmYg7FZIIdTcw5K83hrHp2GcRyM_NvbxX0jIOQRq5t7q584PGbouyqFubXHfqfN_L56UF8sJDCmYmYW0hH900ZtYqt3zeEzVBGEKrg6dYdfBYQtXwdlWx-t-xJSChA9q4OzTvmEVtLLWPRjHN7lbX9XGjQdpJPG1LJQKZqqOLM1FF-cV_ekZmKmZrfftomdNg7UZ_m7n4u_7psM0RYFAI17SpBHJDLIrRuM1BbrDWhiLSKOU4OgoM9HvTAPT1u87c_iw/https://www.amazon.in/stores/page/A16ABF29-A6CF-4129-84D2-B2F3D517B746/?_encoding=UTF8&store_ref=SB_A09329051A8O4886SPXEG-A023688413D019RETYHS8&pd_rd_plhdr=t&aaxitk=41f5679c2276d7ae2194cbaebc4e1cfc&hsa_cr_id=0&lp_asins=B0DSKNKCYX%2CB0DSKL9MQ8%2CB0DSKNQW8F&lp_query=samsung%20s25%20ultra%205g%20mobile&lp_slot=auto-sparkle-hsa-tetris&aref=WOAYZJziPx&ref_=sbx_be_s_sparkle_dlcd_cta&pd_rd_w=YOnXR&content-id=amzn1.sym.c0c4f4ed-4ecc-4626-b0b0-d428311a6244%3Aamzn1.sym.c0c4f4ed-4ecc-4626-b0b0-d428311a6244&pf_rd_p=c0c4f4ed-4ecc-4626-b0b0-d428311a6244&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=yKH6p&pd_rd_r=9b1ec991-9087-43e5-865f-cc497cd55c42
+                    - generic [ref=e279]:
+                      - text: Save up to 27% on
+                      - generic [ref=e280]:
+                        - text: Samsung
+                        - img [ref=e281]
+              - generic [ref=e283]:
+                - generic [ref=e284]:
+                  - link [ref=e285] [cursor=pointer]:
+                    - /url: https://aax-eu-zaz.amazon.in/x/c/JIshF72Vn5kDMlsGMBETlLUAAAGf-rhkGgoAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICC4xkb8/clv1c_ek-wBPfXLTbfTA4Sc55Bw9r7JmM5SDp8XJlL52BZsdsJvhRSWRPYBKKM52YnZcub8GR_7E5QGi5a23Yv0fr-fDQ2WTRwWhWNiVG_ui4bGc8BiwGfAUApsA0L7P8gRvI7yXyldXe7ABUHm9bsAIWgMPKFItu-JtXuiuTwBTOh8IJfemgeBCiNJbaaFnttDSROz5QPIujzvQjiJfQ99OxD9hpLEQ6rIY6VtkQ-KrybTjrqKoCrQKScMhAe8x-lsGX9gM7k4Yk1JYcEd5eBOq7ZXM2LYYr0Elc95WSx3ko137LSW1pTBrQglxHUEpQREsV8w6XKob1iV9cobaGliBJjdFq3MUZ2Smj5ZekT0CJ5VUmwtpXJ1FMH-_2InDLmMDFkCf8I9-G5Y-Icf2gsfrY-5FqD6G4wpipw4-qtgDBptAnLUbuGWBPjYZXCqv5NA_J4wdEL0W30kde1iJYQ5kJOj-LRU0GpXvAsRApuWY8_fL62Fy7GPMuGWsrKpJSwFfDOFunvI2Px1PBIKWS5Ef2N1L75hwaiwvgOSaCNnQ9TAZai3PXfHf30nPyds0M8VvnNtP4dT-ncOM2TY8UzjCQiFAX3oO_WBIET04NFhDZjmhR0alMYTNDsQjpj-AZk9p6fH8XFMlNeefc6YAxtKL5GptI4qjf5Mbl0CSLsmiW3u8jWvosavI-SofILlN6ETxY6QoyK79Fx5Yas8krEDSaWuxxyZP-w64kJFTrv1xaC_AG37hy2Y-jiq0uNwOtoX6D5TKd0pGxS3jn5H8YHmReLcaUkocZhoy4nJoNlmho7WawzCZBSxikE4dNzyo8VyUSTKLLaOiM3zvYJDcaq6nfnqE37b7YBnF5fESo07Z75LyZnRdPmZv-yT0A2SSSaNYxk-vWPcXm-DNv5j3qzzC_r5l7qsCyo7DmnStv0xRbeKUALmECMgJuwwhiFQDCRcohpN1LfmehCCo8gHP3xVdbUjZhfOVSEppXhU0m22UG4dRWnIpk4hRPVEadOZXDGcpQ_RYPFx4Nxu9Z9BP0E2op1PEhOeDnDjNb4_EolVgzTvqL6EIx3W97G0cf2pUjYbXCA-yu58xnuYCto6FnIpyIJhC5-E98bg1V16VL0l54ehy66lrGsMrrKoyQlH-hKmU8nGJiihkf4cimBy-aqRmb545KCIQDAvOOpJ1rk-paDgQzOVThG6sYgZqord2D-sMm6BkbNzzk1VL-6U1oqzLPkUWFNZBwRhMJsriaRVD-Z-GrW_4YPyMvojsXhEa9FWNy0w83zjpAWiZuUy4I--z23mD9QbTczcqXUtO6Bw4KQbxbKE1jqXR9azr5PcKLrZlY1L9sEQ70rXXAfRXHcBYiBKKPcqqnUh7r0WKWdmMSysgNk5wAEJSSwbJNDiCMk6rYwDkGNhRq1LL5ahcVQJV_uI5VMwkxJRtYWHTZ4R0z6ibcmsp3Ntz7yrtn5-vufRQghp_4_7SKwAla7IH6xFAGV67X6y0WOWKXL6dT03K4rd_W3FZdVmHUs3Yncz20ZJGhmYg7FZIIdTcw5K83hrHp2GcRyM_NvbxX0jIOQRq5t7q584PGbouyqFubXHfqfN_L56UF8sJDCmYmYW0hH900ZtYqt3zeEzVBGEKrg6dYdfBYQtXwdlWx-t-xJSChA9q4OzTvmEVtLLWPRjHN7lbX9XGjQdpJPG1LJQKZqqOLM1FF-cV_ekZmKmZrfftomdNg7UZ_m7n4u_7psM0RYFAI17SpBHJDLIrRuM1BbrDWhiLSKOU4OgoM9HvTAPT1u87c_iw/https://www.amazon.in/stores/page/A16ABF29-A6CF-4129-84D2-B2F3D517B746/?_encoding=UTF8&store_ref=SB_A09329051A8O4886SPXEG-A023688413D019RETYHS8&pd_rd_plhdr=t&aaxitk=41f5679c2276d7ae2194cbaebc4e1cfc&hsa_cr_id=0&lp_asins=B0DSKNKCYX%2CB0DSKL9MQ8%2CB0DSKNQW8F&lp_query=samsung%20s25%20ultra%205g%20mobile&lp_slot=auto-sparkle-hsa-tetris&aref=WOAYZJziPx&ref_=sbx_be_s_sparkle_dlcd_bkgd&pd_rd_w=YOnXR&content-id=amzn1.sym.c0c4f4ed-4ecc-4626-b0b0-d428311a6244%3Aamzn1.sym.c0c4f4ed-4ecc-4626-b0b0-d428311a6244&pf_rd_p=c0c4f4ed-4ecc-4626-b0b0-d428311a6244&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=yKH6p&pd_rd_r=9b1ec991-9087-43e5-865f-cc497cd55c42
+                  - link "Samsung" [ref=e287] [cursor=pointer]:
+                    - /url: https://aax-eu-zaz.amazon.in/x/c/JIshF72Vn5kDMlsGMBETlLUAAAGf-rhkGgoAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICC4xkb8/clv1c_ek-wBPfXLTbfTA4Sc55Bw9r7JmM5SDp8XJlL52BZsdsJvhRSWRPYBKKM52YnZcub8GR_7E5QGi5a23Yv0fr-fDQ2WTRwWhWNiVG_ui4bGc8BiwGfAUApsA0L7P8gRvI7yXyldXe7ABUHm9bsAIWgMPKFItu-JtXuiuTwBTOh8IJfemgeBCiNJbaaFnttDSROz5QPIujzvQjiJfQ99OxD9hpLEQ6rIY6VtkQ-KrybTjrqKoCrQKScMhAe8x-lsGX9gM7k4Yk1JYcEd5eBOq7ZXM2LYYr0Elc95WSx3ko137LSW1pTBrQglxHUEpQREsV8w6XKob1iV9cobaGliBJjdFq3MUZ2Smj5ZekT0CJ5VUmwtpXJ1FMH-_2InDLmMDFkCf8I9-G5Y-Icf2gsfrY-5FqD6G4wpipw4-qtgDBptAnLUbuGWBPjYZXCqv5NA_J4wdEL0W30kde1iJYQ5kJOj-LRU0GpXvAsRApuWY8_fL62Fy7GPMuGWsrKpJSwFfDOFunvI2Px1PBIKWS5Ef2N1L75hwaiwvgOSaCNnQ9TAZai3PXfHf30nPyds0M8VvnNtP4dT-ncOM2TY8UzjCQiFAX3oO_WBIET04NFhDZjmhR0alMYTNDsQjpj-AZk9p6fH8XFMlNeefc6YAxtKL5GptI4qjf5Mbl0CSLsmiW3u8jWvosavI-SofILlN6ETxY6QoyK79Fx5Yas8krEDSaWuxxyZP-w64kJFTrv1xaC_AG37hy2Y-jiq0uNwOtoX6D5TKd0pGxS3jn5H8YHmReLcaUkocZhoy4nJoNlmho7WawzCZBSxikE4dNzyo8VyUSTKLLaOiM3zvYJDcaq6nfnqE37b7YBnF5fESo07Z75LyZnRdPmZv-yT0A2SSSaNYxk-vWPcXm-DNv5j3qzzC_r5l7qsCyo7DmnStv0xRbeKUALmECMgJuwwhiFQDCRcohpN1LfmehCCo8gHP3xVdbUjZhfOVSEppXhU0m22UG4dRWnIpk4hRPVEadOZXDGcpQ_RYPFx4Nxu9Z9BP0E2op1PEhOeDnDjNb4_EolVgzTvqL6EIx3W97G0cf2pUjYbXCA-yu58xnuYCto6FnIpyIJhC5-E98bg1V16VL0l54ehy66lrGsMrrKoyQlH-hKmU8nGJiihkf4cimBy-aqRmb545KCIQDAvOOpJ1rk-paDgQzOVThG6sYgZqord2D-sMm6BkbNzzk1VL-6U1oqzLPkUWFNZBwRhMJsriaRVD-Z-GrW_4YPyMvojsXhEa9FWNy0w83zjpAWiZuUy4I--z23mD9QbTczcqXUtO6Bw4KQbxbKE1jqXR9azr5PcKLrZlY1L9sEQ70rXXAfRXHcBYiBKKPcqqnUh7r0WKWdmMSysgNk5wAEJSSwbJNDiCMk6rYwDkGNhRq1LL5ahcVQJV_uI5VMwkxJRtYWHTZ4R0z6ibcmsp3Ntz7yrtn5-vufRQghp_4_7SKwAla7IH6xFAGV67X6y0WOWKXL6dT03K4rd_W3FZdVmHUs3Yncz20ZJGhmYg7FZIIdTcw5K83hrHp2GcRyM_NvbxX0jIOQRq5t7q584PGbouyqFubXHfqfN_L56UF8sJDCmYmYW0hH900ZtYqt3zeEzVBGEKrg6dYdfBYQtXwdlWx-t-xJSChA9q4OzTvmEVtLLWPRjHN7lbX9XGjQdpJPG1LJQKZqqOLM1FF-cV_ekZmKmZrfftomdNg7UZ_m7n4u_7psM0RYFAI17SpBHJDLIrRuM1BbrDWhiLSKOU4OgoM9HvTAPT1u87c_iw/https://www.amazon.in/stores/page/A16ABF29-A6CF-4129-84D2-B2F3D517B746/?_encoding=UTF8&store_ref=SB_A09329051A8O4886SPXEG-A023688413D019RETYHS8&pd_rd_plhdr=t&aaxitk=41f5679c2276d7ae2194cbaebc4e1cfc&hsa_cr_id=0&lp_asins=B0DSKNKCYX%2CB0DSKL9MQ8%2CB0DSKNQW8F&lp_query=samsung%20s25%20ultra%205g%20mobile&lp_slot=auto-sparkle-hsa-tetris&aref=WOAYZJziPx&ref_=sbx_be_s_sparkle_dlcd_ls_dpc&pd_rd_w=YOnXR&content-id=amzn1.sym.c0c4f4ed-4ecc-4626-b0b0-d428311a6244%3Aamzn1.sym.c0c4f4ed-4ecc-4626-b0b0-d428311a6244&pf_rd_p=c0c4f4ed-4ecc-4626-b0b0-d428311a6244&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=yKH6p&pd_rd_r=9b1ec991-9087-43e5-865f-cc497cd55c42
+                    - img "Samsung" [ref=e289]
+                - list "Products":
+                  - listitem:
+                    - generic [ref=e290]:
+                      - link [ref=e291] [cursor=pointer]:
+                        - /url: https://aax-eu-zaz.amazon.in/x/c/JIshF72Vn5kDMlsGMBETlLUAAAGf-rhkGgoAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICC4xkb8/clv1c_ek-wBPfXLTbfTA4Sc55Bw9r7JmM5SDp8XJlL52BZsdsJvhRSWRPYBKKM52YnZcub8GR_7E5QGi5a23Yv0fr-fDQ2WTRwWhWNiVG_ui4bGc8BiwGfAUApsA0L7P8gRvI7yXyldXe7ABUHm9bsAIWgMPKFItu-JtXuiuTwBTOh8IJfemgeBCiNJbaaFnttDSROz5QPIujzvQjiJfQ99OxD9hpLEQ6rIY6VtkQ-KrybTjrqKoCrQKScMhAe8x-lsGX9gM7k4Yk1JYcEd5eBOq7ZXM2LYYr0Elc95WSx3ko137LSW1pTBrQglxHUEpQREsV8w6XKob1iV9cobaGliBJjdFq3MUZ2Smj5ZekT0CJ5VUmwtpXJ1FMH-_2InDLmMDFkCf8I9-G5Y-Icf2gsfrY-5FqD6G4wpipw4-qtgDBptAnLUbuGWBPjYZXCqv5NA_J4wdEL0W30kde1iJYQ5kJOj-LRU0GpXvAsRApuWY8_fL62Fy7GPMuGWsrKpJSwFfDOFunvI2Px1PBIKWS5Ef2N1L75hwaiwvgOSaCNnQ9TAZai3PXfHf30nPyds0M8VvnNtP4dT-ncOM2TY8UzjCQiFAX3oO_WBIET04NFhDZjmhR0alMYTNDsQjpj-AZk9p6fH8XFMlNeefc6YAxtKL5GptI4qjf5Mbl0CSLsmiW3u8jWvosavI-SofILlN6ETxY6QoyK79Fx5Yas8krEDSaWuxxyZP-w64kJFTrv1xaC_AG37hy2Y-jiq0uNwOtoX6D5TKd0pGxS3jn5H8YHmReLcaUkocZhoy4nJoNlmho7WawzCZBSxikE4dNzyo8VyUSTKLLaOiM3zvYJDcaq6nfnqE37b7YBnF5fESo07Z75LyZnRdPmZv-yT0A2SSSaNYxk-vWPcXm-DNv5j3qzzC_r5l7qsCyo7DmnStv0xRbeKUALmECMgJuwwhiFQDCRcohpN1LfmehCCo8gHP3xVdbUjZhfOVSEppXhU0m22UG4dRWnIpk4hRPVEadOZXDGcpQ_RYPFx4Nxu9Z9BP0E2op1PEhOeDnDjNb4_EolVgzTvqL6EIx3W97G0cf2pUjYbXCA-yu58xnuYCto6FnIpyIJhC5-E98bg1V16VL0l54ehy66lrGsMrrKoyQlH-hKmU8nGJiihkf4cimBy-aqRmb545KCIQDAvOOpJ1rk-paDgQzOVThG6sYgZqord2D-sMm6BkbNzzk1VL-6U1oqzLPkUWFNZBwRhMJsriaRVD-Z-GrW_4YPyMvojsXhEa9FWNy0w83zjpAWiZuUy4I--z23mD9QbTczcqXUtO6Bw4KQbxbKE1jqXR9azr5PcKLrZlY1L9sEQ70rXXAfRXHcBYiBKKPcqqnUh7r0WKWdmMSysgNk5wAEJSSwbJNDiCMk6rYwDkGNhRq1LL5ahcVQJV_uI5VMwkxJRtYWHTZ4R0z6ibcmsp3Ntz7yrtn5-vufRQghp_4_7SKwAla7IH6xFAGV67X6y0WOWKXL6dT03K4rd_W3FZdVmHUs3Yncz20ZJGhmYg7FZIIdTcw5K83hrHp2GcRyM_NvbxX0jIOQRq5t7q584PGbouyqFubXHfqfN_L56UF8sJDCmYmYW0hH900ZtYqt3zeEzVBGEKrg6dYdfBYQtXwdlWx-t-xJSChA9q4OzTvmEVtLLWPRjHN7lbX9XGjQdpJPG1LJQKZqqOLM1FF-cV_ekZmKmZrfftomdNg7UZ_m7n4u_7psM0RYFAI17SpBHJDLIrRuM1BbrDWhiLSKOU4OgoM9HvTAPT1u87c_iw/https://www.amazon.in/gp/aw/d/B0DSKNKCYX/?_encoding=UTF8&pd_rd_plhdr=t&aaxitk=41f5679c2276d7ae2194cbaebc4e1cfc&hsa_cr_id=0&qid=1786617815&sr=1-1-e0fa1fdd-d857-4087-adda-5bd576b25987&aref=WOAYZJziPx&ref_=sbx_be_s_sparkle_dlcd_asin_0_bkgd&pd_rd_w=YOnXR&content-id=amzn1.sym.c0c4f4ed-4ecc-4626-b0b0-d428311a6244%3Aamzn1.sym.c0c4f4ed-4ecc-4626-b0b0-d428311a6244&pf_rd_p=c0c4f4ed-4ecc-4626-b0b0-d428311a6244&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=yKH6p&pd_rd_r=9b1ec991-9087-43e5-865f-cc497cd55c42
+                      - link "Samsung Galaxy S25 Ultra 5G AI Smartphone (Titanium Silverblue, 12GB RAM, 256GB Storage), 200MP Camera, S Pen Included, Long Battery Life" [ref=e293] [cursor=pointer]:
+                        - /url: https://aax-eu-zaz.amazon.in/x/c/JIshF72Vn5kDMlsGMBETlLUAAAGf-rhkGgoAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICC4xkb8/clv1c_ek-wBPfXLTbfTA4Sc55Bw9r7JmM5SDp8XJlL52BZsdsJvhRSWRPYBKKM52YnZcub8GR_7E5QGi5a23Yv0fr-fDQ2WTRwWhWNiVG_ui4bGc8BiwGfAUApsA0L7P8gRvI7yXyldXe7ABUHm9bsAIWgMPKFItu-JtXuiuTwBTOh8IJfemgeBCiNJbaaFnttDSROz5QPIujzvQjiJfQ99OxD9hpLEQ6rIY6VtkQ-KrybTjrqKoCrQKScMhAe8x-lsGX9gM7k4Yk1JYcEd5eBOq7ZXM2LYYr0Elc95WSx3ko137LSW1pTBrQglxHUEpQREsV8w6XKob1iV9cobaGliBJjdFq3MUZ2Smj5ZekT0CJ5VUmwtpXJ1FMH-_2InDLmMDFkCf8I9-G5Y-Icf2gsfrY-5FqD6G4wpipw4-qtgDBptAnLUbuGWBPjYZXCqv5NA_J4wdEL0W30kde1iJYQ5kJOj-LRU0GpXvAsRApuWY8_fL62Fy7GPMuGWsrKpJSwFfDOFunvI2Px1PBIKWS5Ef2N1L75hwaiwvgOSaCNnQ9TAZai3PXfHf30nPyds0M8VvnNtP4dT-ncOM2TY8UzjCQiFAX3oO_WBIET04NFhDZjmhR0alMYTNDsQjpj-AZk9p6fH8XFMlNeefc6YAxtKL5GptI4qjf5Mbl0CSLsmiW3u8jWvosavI-SofILlN6ETxY6QoyK79Fx5Yas8krEDSaWuxxyZP-w64kJFTrv1xaC_AG37hy2Y-jiq0uNwOtoX6D5TKd0pGxS3jn5H8YHmReLcaUkocZhoy4nJoNlmho7WawzCZBSxikE4dNzyo8VyUSTKLLaOiM3zvYJDcaq6nfnqE37b7YBnF5fESo07Z75LyZnRdPmZv-yT0A2SSSaNYxk-vWPcXm-DNv5j3qzzC_r5l7qsCyo7DmnStv0xRbeKUALmECMgJuwwhiFQDCRcohpN1LfmehCCo8gHP3xVdbUjZhfOVSEppXhU0m22UG4dRWnIpk4hRPVEadOZXDGcpQ_RYPFx4Nxu9Z9BP0E2op1PEhOeDnDjNb4_EolVgzTvqL6EIx3W97G0cf2pUjYbXCA-yu58xnuYCto6FnIpyIJhC5-E98bg1V16VL0l54ehy66lrGsMrrKoyQlH-hKmU8nGJiihkf4cimBy-aqRmb545KCIQDAvOOpJ1rk-paDgQzOVThG6sYgZqord2D-sMm6BkbNzzk1VL-6U1oqzLPkUWFNZBwRhMJsriaRVD-Z-GrW_4YPyMvojsXhEa9FWNy0w83zjpAWiZuUy4I--z23mD9QbTczcqXUtO6Bw4KQbxbKE1jqXR9azr5PcKLrZlY1L9sEQ70rXXAfRXHcBYiBKKPcqqnUh7r0WKWdmMSysgNk5wAEJSSwbJNDiCMk6rYwDkGNhRq1LL5ahcVQJV_uI5VMwkxJRtYWHTZ4R0z6ibcmsp3Ntz7yrtn5-vufRQghp_4_7SKwAla7IH6xFAGV67X6y0WOWKXL6dT03K4rd_W3FZdVmHUs3Yncz20ZJGhmYg7FZIIdTcw5K83hrHp2GcRyM_NvbxX0jIOQRq5t7q584PGbouyqFubXHfqfN_L56UF8sJDCmYmYW0hH900ZtYqt3zeEzVBGEKrg6dYdfBYQtXwdlWx-t-xJSChA9q4OzTvmEVtLLWPRjHN7lbX9XGjQdpJPG1LJQKZqqOLM1FF-cV_ekZmKmZrfftomdNg7UZ_m7n4u_7psM0RYFAI17SpBHJDLIrRuM1BbrDWhiLSKOU4OgoM9HvTAPT1u87c_iw/https://www.amazon.in/gp/aw/d/B0DSKNKCYX/?_encoding=UTF8&pd_rd_plhdr=t&aaxitk=41f5679c2276d7ae2194cbaebc4e1cfc&hsa_cr_id=0&qid=1786617815&sr=1-1-e0fa1fdd-d857-4087-adda-5bd576b25987&aref=WOAYZJziPx&ref_=sbx_be_s_sparkle_dlcd_asin_0_img&pd_rd_w=YOnXR&content-id=amzn1.sym.c0c4f4ed-4ecc-4626-b0b0-d428311a6244%3Aamzn1.sym.c0c4f4ed-4ecc-4626-b0b0-d428311a6244&pf_rd_p=c0c4f4ed-4ecc-4626-b0b0-d428311a6244&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=yKH6p&pd_rd_r=9b1ec991-9087-43e5-865f-cc497cd55c42
+                        - img "Samsung Galaxy S25 Ultra 5G AI Smartphone (Titanium Silverblue, 12GB RAM, 256GB Storage), 200MP Camera, S Pen Included, Long Battery Life" [ref=e295]
+                      - generic [ref=e296]:
+                        - link "Limited time deal" [ref=e297] [cursor=pointer]:
+                          - /url: https://aax-eu-zaz.amazon.in/x/c/JIshF72Vn5kDMlsGMBETlLUAAAGf-rhkGgoAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICC4xkb8/clv1c_ek-wBPfXLTbfTA4Sc55Bw9r7JmM5SDp8XJlL52BZsdsJvhRSWRPYBKKM52YnZcub8GR_7E5QGi5a23Yv0fr-fDQ2WTRwWhWNiVG_ui4bGc8BiwGfAUApsA0L7P8gRvI7yXyldXe7ABUHm9bsAIWgMPKFItu-JtXuiuTwBTOh8IJfemgeBCiNJbaaFnttDSROz5QPIujzvQjiJfQ99OxD9hpLEQ6rIY6VtkQ-KrybTjrqKoCrQKScMhAe8x-lsGX9gM7k4Yk1JYcEd5eBOq7ZXM2LYYr0Elc95WSx3ko137LSW1pTBrQglxHUEpQREsV8w6XKob1iV9cobaGliBJjdFq3MUZ2Smj5ZekT0CJ5VUmwtpXJ1FMH-_2InDLmMDFkCf8I9-G5Y-Icf2gsfrY-5FqD6G4wpipw4-qtgDBptAnLUbuGWBPjYZXCqv5NA_J4wdEL0W30kde1iJYQ5kJOj-LRU0GpXvAsRApuWY8_fL62Fy7GPMuGWsrKpJSwFfDOFunvI2Px1PBIKWS5Ef2N1L75hwaiwvgOSaCNnQ9TAZai3PXfHf30nPyds0M8VvnNtP4dT-ncOM2TY8UzjCQiFAX3oO_WBIET04NFhDZjmhR0alMYTNDsQjpj-AZk9p6fH8XFMlNeefc6YAxtKL5GptI4qjf5Mbl0CSLsmiW3u8jWvosavI-SofILlN6ETxY6QoyK79Fx5Yas8krEDSaWuxxyZP-w64kJFTrv1xaC_AG37hy2Y-jiq0uNwOtoX6D5TKd0pGxS3jn5H8YHmReLcaUkocZhoy4nJoNlmho7WawzCZBSxikE4dNzyo8VyUSTKLLaOiM3zvYJDcaq6nfnqE37b7YBnF5fESo07Z75LyZnRdPmZv-yT0A2SSSaNYxk-vWPcXm-DNv5j3qzzC_r5l7qsCyo7DmnStv0xRbeKUALmECMgJuwwhiFQDCRcohpN1LfmehCCo8gHP3xVdbUjZhfOVSEppXhU0m22UG4dRWnIpk4hRPVEadOZXDGcpQ_RYPFx4Nxu9Z9BP0E2op1PEhOeDnDjNb4_EolVgzTvqL6EIx3W97G0cf2pUjYbXCA-yu58xnuYCto6FnIpyIJhC5-E98bg1V16VL0l54ehy66lrGsMrrKoyQlH-hKmU8nGJiihkf4cimBy-aqRmb545KCIQDAvOOpJ1rk-paDgQzOVThG6sYgZqord2D-sMm6BkbNzzk1VL-6U1oqzLPkUWFNZBwRhMJsriaRVD-Z-GrW_4YPyMvojsXhEa9FWNy0w83zjpAWiZuUy4I--z23mD9QbTczcqXUtO6Bw4KQbxbKE1jqXR9azr5PcKLrZlY1L9sEQ70rXXAfRXHcBYiBKKPcqqnUh7r0WKWdmMSysgNk5wAEJSSwbJNDiCMk6rYwDkGNhRq1LL5ahcVQJV_uI5VMwkxJRtYWHTZ4R0z6ibcmsp3Ntz7yrtn5-vufRQghp_4_7SKwAla7IH6xFAGV67X6y0WOWKXL6dT03K4rd_W3FZdVmHUs3Yncz20ZJGhmYg7FZIIdTcw5K83hrHp2GcRyM_NvbxX0jIOQRq5t7q584PGbouyqFubXHfqfN_L56UF8sJDCmYmYW0hH900ZtYqt3zeEzVBGEKrg6dYdfBYQtXwdlWx-t-xJSChA9q4OzTvmEVtLLWPRjHN7lbX9XGjQdpJPG1LJQKZqqOLM1FF-cV_ekZmKmZrfftomdNg7UZ_m7n4u_7psM0RYFAI17SpBHJDLIrRuM1BbrDWhiLSKOU4OgoM9HvTAPT1u87c_iw/https://www.amazon.in/gp/aw/d/B0DSKNKCYX/?_encoding=UTF8&pd_rd_plhdr=t&aaxitk=41f5679c2276d7ae2194cbaebc4e1cfc&hsa_cr_id=0&qid=1786617815&sr=1-1-e0fa1fdd-d857-4087-adda-5bd576b25987&aref=WOAYZJziPx&ref_=sbx_be_s_sparkle_dlcd_asin_0_badge&pd_rd_w=YOnXR&content-id=amzn1.sym.c0c4f4ed-4ecc-4626-b0b0-d428311a6244%3Aamzn1.sym.c0c4f4ed-4ecc-4626-b0b0-d428311a6244&pf_rd_p=c0c4f4ed-4ecc-4626-b0b0-d428311a6244&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=yKH6p&pd_rd_r=9b1ec991-9087-43e5-865f-cc497cd55c42
+                          - generic [ref=e299]: Limited time deal
+                        - link "₹94,999 Eligible for Prime. ₹1,29,999 (27% off)" [ref=e300] [cursor=pointer]:
+                          - /url: https://aax-eu-zaz.amazon.in/x/c/JIshF72Vn5kDMlsGMBETlLUAAAGf-rhkGgoAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICC4xkb8/clv1c_ek-wBPfXLTbfTA4Sc55Bw9r7JmM5SDp8XJlL52BZsdsJvhRSWRPYBKKM52YnZcub8GR_7E5QGi5a23Yv0fr-fDQ2WTRwWhWNiVG_ui4bGc8BiwGfAUApsA0L7P8gRvI7yXyldXe7ABUHm9bsAIWgMPKFItu-JtXuiuTwBTOh8IJfemgeBCiNJbaaFnttDSROz5QPIujzvQjiJfQ99OxD9hpLEQ6rIY6VtkQ-KrybTjrqKoCrQKScMhAe8x-lsGX9gM7k4Yk1JYcEd5eBOq7ZXM2LYYr0Elc95WSx3ko137LSW1pTBrQglxHUEpQREsV8w6XKob1iV9cobaGliBJjdFq3MUZ2Smj5ZekT0CJ5VUmwtpXJ1FMH-_2InDLmMDFkCf8I9-G5Y-Icf2gsfrY-5FqD6G4wpipw4-qtgDBptAnLUbuGWBPjYZXCqv5NA_J4wdEL0W30kde1iJYQ5kJOj-LRU0GpXvAsRApuWY8_fL62Fy7GPMuGWsrKpJSwFfDOFunvI2Px1PBIKWS5Ef2N1L75hwaiwvgOSaCNnQ9TAZai3PXfHf30nPyds0M8VvnNtP4dT-ncOM2TY8UzjCQiFAX3oO_WBIET04NFhDZjmhR0alMYTNDsQjpj-AZk9p6fH8XFMlNeefc6YAxtKL5GptI4qjf5Mbl0CSLsmiW3u8jWvosavI-SofILlN6ETxY6QoyK79Fx5Yas8krEDSaWuxxyZP-w64kJFTrv1xaC_AG37hy2Y-jiq0uNwOtoX6D5TKd0pGxS3jn5H8YHmReLcaUkocZhoy4nJoNlmho7WawzCZBSxikE4dNzyo8VyUSTKLLaOiM3zvYJDcaq6nfnqE37b7YBnF5fESo07Z75LyZnRdPmZv-yT0A2SSSaNYxk-vWPcXm-DNv5j3qzzC_r5l7qsCyo7DmnStv0xRbeKUALmECMgJuwwhiFQDCRcohpN1LfmehCCo8gHP3xVdbUjZhfOVSEppXhU0m22UG4dRWnIpk4hRPVEadOZXDGcpQ_RYPFx4Nxu9Z9BP0E2op1PEhOeDnDjNb4_EolVgzTvqL6EIx3W97G0cf2pUjYbXCA-yu58xnuYCto6FnIpyIJhC5-E98bg1V16VL0l54ehy66lrGsMrrKoyQlH-hKmU8nGJiihkf4cimBy-aqRmb545KCIQDAvOOpJ1rk-paDgQzOVThG6sYgZqord2D-sMm6BkbNzzk1VL-6U1oqzLPkUWFNZBwRhMJsriaRVD-Z-GrW_4YPyMvojsXhEa9FWNy0w83zjpAWiZuUy4I--z23mD9QbTczcqXUtO6Bw4KQbxbKE1jqXR9azr5PcKLrZlY1L9sEQ70rXXAfRXHcBYiBKKPcqqnUh7r0WKWdmMSysgNk5wAEJSSwbJNDiCMk6rYwDkGNhRq1LL5ahcVQJV_uI5VMwkxJRtYWHTZ4R0z6ibcmsp3Ntz7yrtn5-vufRQghp_4_7SKwAla7IH6xFAGV67X6y0WOWKXL6dT03K4rd_W3FZdVmHUs3Yncz20ZJGhmYg7FZIIdTcw5K83hrHp2GcRyM_NvbxX0jIOQRq5t7q584PGbouyqFubXHfqfN_L56UF8sJDCmYmYW0hH900ZtYqt3zeEzVBGEKrg6dYdfBYQtXwdlWx-t-xJSChA9q4OzTvmEVtLLWPRjHN7lbX9XGjQdpJPG1LJQKZqqOLM1FF-cV_ekZmKmZrfftomdNg7UZ_m7n4u_7psM0RYFAI17SpBHJDLIrRuM1BbrDWhiLSKOU4OgoM9HvTAPT1u87c_iw/https://www.amazon.in/gp/aw/d/B0DSKNKCYX/?_encoding=UTF8&pd_rd_plhdr=t&aaxitk=41f5679c2276d7ae2194cbaebc4e1cfc&hsa_cr_id=0&qid=1786617815&sr=1-1-e0fa1fdd-d857-4087-adda-5bd576b25987&aref=WOAYZJziPx&ref_=sbx_be_s_sparkle_dlcd_asin_0_price&pd_rd_w=YOnXR&content-id=amzn1.sym.c0c4f4ed-4ecc-4626-b0b0-d428311a6244%3Aamzn1.sym.c0c4f4ed-4ecc-4626-b0b0-d428311a6244&pf_rd_p=c0c4f4ed-4ecc-4626-b0b0-d428311a6244&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=yKH6p&pd_rd_r=9b1ec991-9087-43e5-865f-cc497cd55c42
+                          - generic [ref=e301]:
+                            - generic [ref=e302]:
+                              - generic [ref=e303]: ₹94,999
+                              - generic [ref=e304]: ₹94,999
+                            - img "Eligible for Prime." [ref=e305]
+                          - generic [ref=e306]:
+                            - generic [ref=e307]:
+                              - generic [ref=e308]: ₹1,29,999
+                              - text: ₹1,29,999
+                            - text: (27% off)
+                  - listitem:
+                    - generic [ref=e309]:
+                      - link [ref=e310] [cursor=pointer]:
+                        - /url: https://aax-eu-zaz.amazon.in/x/c/JIshF72Vn5kDMlsGMBETlLUAAAGf-rhkGgoAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICC4xkb8/clv1c_ek-wBPfXLTbfTA4Sc55Bw9r7JmM5SDp8XJlL52BZsdsJvhRSWRPYBKKM52YnZcub8GR_7E5QGi5a23Yv0fr-fDQ2WTRwWhWNiVG_ui4bGc8BiwGfAUApsA0L7P8gRvI7yXyldXe7ABUHm9bsAIWgMPKFItu-JtXuiuTwBTOh8IJfemgeBCiNJbaaFnttDSROz5QPIujzvQjiJfQ99OxD9hpLEQ6rIY6VtkQ-KrybTjrqKoCrQKScMhAe8x-lsGX9gM7k4Yk1JYcEd5eBOq7ZXM2LYYr0Elc95WSx3ko137LSW1pTBrQglxHUEpQREsV8w6XKob1iV9cobaGliBJjdFq3MUZ2Smj5ZekT0CJ5VUmwtpXJ1FMH-_2InDLmMDFkCf8I9-G5Y-Icf2gsfrY-5FqD6G4wpipw4-qtgDBptAnLUbuGWBPjYZXCqv5NA_J4wdEL0W30kde1iJYQ5kJOj-LRU0GpXvAsRApuWY8_fL62Fy7GPMuGWsrKpJSwFfDOFunvI2Px1PBIKWS5Ef2N1L75hwaiwvgOSaCNnQ9TAZai3PXfHf30nPyds0M8VvnNtP4dT-ncOM2TY8UzjCQiFAX3oO_WBIET04NFhDZjmhR0alMYTNDsQjpj-AZk9p6fH8XFMlNeefc6YAxtKL5GptI4qjf5Mbl0CSLsmiW3u8jWvosavI-SofILlN6ETxY6QoyK79Fx5Yas8krEDSaWuxxyZP-w64kJFTrv1xaC_AG37hy2Y-jiq0uNwOtoX6D5TKd0pGxS3jn5H8YHmReLcaUkocZhoy4nJoNlmho7WawzCZBSxikE4dNzyo8VyUSTKLLaOiM3zvYJDcaq6nfnqE37b7YBnF5fESo07Z75LyZnRdPmZv-yT0A2SSSaNYxk-vWPcXm-DNv5j3qzzC_r5l7qsCyo7DmnStv0xRbeKUALmECMgJuwwhiFQDCRcohpN1LfmehCCo8gHP3xVdbUjZhfOVSEppXhU0m22UG4dRWnIpk4hRPVEadOZXDGcpQ_RYPFx4Nxu9Z9BP0E2op1PEhOeDnDjNb4_EolVgzTvqL6EIx3W97G0cf2pUjYbXCA-yu58xnuYCto6FnIpyIJhC5-E98bg1V16VL0l54ehy66lrGsMrrKoyQlH-hKmU8nGJiihkf4cimBy-aqRmb545KCIQDAvOOpJ1rk-paDgQzOVThG6sYgZqord2D-sMm6BkbNzzk1VL-6U1oqzLPkUWFNZBwRhMJsriaRVD-Z-GrW_4YPyMvojsXhEa9FWNy0w83zjpAWiZuUy4I--z23mD9QbTczcqXUtO6Bw4KQbxbKE1jqXR9azr5PcKLrZlY1L9sEQ70rXXAfRXHcBYiBKKPcqqnUh7r0WKWdmMSysgNk5wAEJSSwbJNDiCMk6rYwDkGNhRq1LL5ahcVQJV_uI5VMwkxJRtYWHTZ4R0z6ibcmsp3Ntz7yrtn5-vufRQghp_4_7SKwAla7IH6xFAGV67X6y0WOWKXL6dT03K4rd_W3FZdVmHUs3Yncz20ZJGhmYg7FZIIdTcw5K83hrHp2GcRyM_NvbxX0jIOQRq5t7q584PGbouyqFubXHfqfN_L56UF8sJDCmYmYW0hH900ZtYqt3zeEzVBGEKrg6dYdfBYQtXwdlWx-t-xJSChA9q4OzTvmEVtLLWPRjHN7lbX9XGjQdpJPG1LJQKZqqOLM1FF-cV_ekZmKmZrfftomdNg7UZ_m7n4u_7psM0RYFAI17SpBHJDLIrRuM1BbrDWhiLSKOU4OgoM9HvTAPT1u87c_iw/https://www.amazon.in/gp/aw/d/B0DSKL9MQ8/?_encoding=UTF8&pd_rd_plhdr=t&aaxitk=41f5679c2276d7ae2194cbaebc4e1cfc&hsa_cr_id=0&qid=1786617815&sr=1-2-e0fa1fdd-d857-4087-adda-5bd576b25987&aref=WOAYZJziPx&ref_=sbx_be_s_sparkle_dlcd_asin_1_bkgd&pd_rd_w=YOnXR&content-id=amzn1.sym.c0c4f4ed-4ecc-4626-b0b0-d428311a6244%3Aamzn1.sym.c0c4f4ed-4ecc-4626-b0b0-d428311a6244&pf_rd_p=c0c4f4ed-4ecc-4626-b0b0-d428311a6244&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=yKH6p&pd_rd_r=9b1ec991-9087-43e5-865f-cc497cd55c42
+                      - link "Samsung Galaxy S25 Ultra 5G AI Smartphone (Titanium Whitesilver, 12GB RAM, 256GB Storage), 200MP Camera, S Pen Included, Long Battery Life" [ref=e312] [cursor=pointer]:
+                        - /url: https://aax-eu-zaz.amazon.in/x/c/JIshF72Vn5kDMlsGMBETlLUAAAGf-rhkGgoAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICC4xkb8/clv1c_ek-wBPfXLTbfTA4Sc55Bw9r7JmM5SDp8XJlL52BZsdsJvhRSWRPYBKKM52YnZcub8GR_7E5QGi5a23Yv0fr-fDQ2WTRwWhWNiVG_ui4bGc8BiwGfAUApsA0L7P8gRvI7yXyldXe7ABUHm9bsAIWgMPKFItu-JtXuiuTwBTOh8IJfemgeBCiNJbaaFnttDSROz5QPIujzvQjiJfQ99OxD9hpLEQ6rIY6VtkQ-KrybTjrqKoCrQKScMhAe8x-lsGX9gM7k4Yk1JYcEd5eBOq7ZXM2LYYr0Elc95WSx3ko137LSW1pTBrQglxHUEpQREsV8w6XKob1iV9cobaGliBJjdFq3MUZ2Smj5ZekT0CJ5VUmwtpXJ1FMH-_2InDLmMDFkCf8I9-G5Y-Icf2gsfrY-5FqD6G4wpipw4-qtgDBptAnLUbuGWBPjYZXCqv5NA_J4wdEL0W30kde1iJYQ5kJOj-LRU0GpXvAsRApuWY8_fL62Fy7GPMuGWsrKpJSwFfDOFunvI2Px1PBIKWS5Ef2N1L75hwaiwvgOSaCNnQ9TAZai3PXfHf30nPyds0M8VvnNtP4dT-ncOM2TY8UzjCQiFAX3oO_WBIET04NFhDZjmhR0alMYTNDsQjpj-AZk9p6fH8XFMlNeefc6YAxtKL5GptI4qjf5Mbl0CSLsmiW3u8jWvosavI-SofILlN6ETxY6QoyK79Fx5Yas8krEDSaWuxxyZP-w64kJFTrv1xaC_AG37hy2Y-jiq0uNwOtoX6D5TKd0pGxS3jn5H8YHmReLcaUkocZhoy4nJoNlmho7WawzCZBSxikE4dNzyo8VyUSTKLLaOiM3zvYJDcaq6nfnqE37b7YBnF5fESo07Z75LyZnRdPmZv-yT0A2SSSaNYxk-vWPcXm-DNv5j3qzzC_r5l7qsCyo7DmnStv0xRbeKUALmECMgJuwwhiFQDCRcohpN1LfmehCCo8gHP3xVdbUjZhfOVSEppXhU0m22UG4dRWnIpk4hRPVEadOZXDGcpQ_RYPFx4Nxu9Z9BP0E2op1PEhOeDnDjNb4_EolVgzTvqL6EIx3W97G0cf2pUjYbXCA-yu58xnuYCto6FnIpyIJhC5-E98bg1V16VL0l54ehy66lrGsMrrKoyQlH-hKmU8nGJiihkf4cimBy-aqRmb545KCIQDAvOOpJ1rk-paDgQzOVThG6sYgZqord2D-sMm6BkbNzzk1VL-6U1oqzLPkUWFNZBwRhMJsriaRVD-Z-GrW_4YPyMvojsXhEa9FWNy0w83zjpAWiZuUy4I--z23mD9QbTczcqXUtO6Bw4KQbxbKE1jqXR9azr5PcKLrZlY1L9sEQ70rXXAfRXHcBYiBKKPcqqnUh7r0WKWdmMSysgNk5wAEJSSwbJNDiCMk6rYwDkGNhRq1LL5ahcVQJV_uI5VMwkxJRtYWHTZ4R0z6ibcmsp3Ntz7yrtn5-vufRQghp_4_7SKwAla7IH6xFAGV67X6y0WOWKXL6dT03K4rd_W3FZdVmHUs3Yncz20ZJGhmYg7FZIIdTcw5K83hrHp2GcRyM_NvbxX0jIOQRq5t7q584PGbouyqFubXHfqfN_L56UF8sJDCmYmYW0hH900ZtYqt3zeEzVBGEKrg6dYdfBYQtXwdlWx-t-xJSChA9q4OzTvmEVtLLWPRjHN7lbX9XGjQdpJPG1LJQKZqqOLM1FF-cV_ekZmKmZrfftomdNg7UZ_m7n4u_7psM0RYFAI17SpBHJDLIrRuM1BbrDWhiLSKOU4OgoM9HvTAPT1u87c_iw/https://www.amazon.in/gp/aw/d/B0DSKL9MQ8/?_encoding=UTF8&pd_rd_plhdr=t&aaxitk=41f5679c2276d7ae2194cbaebc4e1cfc&hsa_cr_id=0&qid=1786617815&sr=1-2-e0fa1fdd-d857-4087-adda-5bd576b25987&aref=WOAYZJziPx&ref_=sbx_be_s_sparkle_dlcd_asin_1_img&pd_rd_w=YOnXR&content-id=amzn1.sym.c0c4f4ed-4ecc-4626-b0b0-d428311a6244%3Aamzn1.sym.c0c4f4ed-4ecc-4626-b0b0-d428311a6244&pf_rd_p=c0c4f4ed-4ecc-4626-b0b0-d428311a6244&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=yKH6p&pd_rd_r=9b1ec991-9087-43e5-865f-cc497cd55c42
+                        - img "Samsung Galaxy S25 Ultra 5G AI Smartphone (Titanium Whitesilver, 12GB RAM, 256GB Storage), 200MP Camera, S Pen Included, Long Battery Life" [ref=e314]
+                      - generic [ref=e315]:
+                        - link "Limited time deal" [ref=e316] [cursor=pointer]:
+                          - /url: https://aax-eu-zaz.amazon.in/x/c/JIshF72Vn5kDMlsGMBETlLUAAAGf-rhkGgoAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICC4xkb8/clv1c_ek-wBPfXLTbfTA4Sc55Bw9r7JmM5SDp8XJlL52BZsdsJvhRSWRPYBKKM52YnZcub8GR_7E5QGi5a23Yv0fr-fDQ2WTRwWhWNiVG_ui4bGc8BiwGfAUApsA0L7P8gRvI7yXyldXe7ABUHm9bsAIWgMPKFItu-JtXuiuTwBTOh8IJfemgeBCiNJbaaFnttDSROz5QPIujzvQjiJfQ99OxD9hpLEQ6rIY6VtkQ-KrybTjrqKoCrQKScMhAe8x-lsGX9gM7k4Yk1JYcEd5eBOq7ZXM2LYYr0Elc95WSx3ko137LSW1pTBrQglxHUEpQREsV8w6XKob1iV9cobaGliBJjdFq3MUZ2Smj5ZekT0CJ5VUmwtpXJ1FMH-_2InDLmMDFkCf8I9-G5Y-Icf2gsfrY-5FqD6G4wpipw4-qtgDBptAnLUbuGWBPjYZXCqv5NA_J4wdEL0W30kde1iJYQ5kJOj-LRU0GpXvAsRApuWY8_fL62Fy7GPMuGWsrKpJSwFfDOFunvI2Px1PBIKWS5Ef2N1L75hwaiwvgOSaCNnQ9TAZai3PXfHf30nPyds0M8VvnNtP4dT-ncOM2TY8UzjCQiFAX3oO_WBIET04NFhDZjmhR0alMYTNDsQjpj-AZk9p6fH8XFMlNeefc6YAxtKL5GptI4qjf5Mbl0CSLsmiW3u8jWvosavI-SofILlN6ETxY6QoyK79Fx5Yas8krEDSaWuxxyZP-w64kJFTrv1xaC_AG37hy2Y-jiq0uNwOtoX6D5TKd0pGxS3jn5H8YHmReLcaUkocZhoy4nJoNlmho7WawzCZBSxikE4dNzyo8VyUSTKLLaOiM3zvYJDcaq6nfnqE37b7YBnF5fESo07Z75LyZnRdPmZv-yT0A2SSSaNYxk-vWPcXm-DNv5j3qzzC_r5l7qsCyo7DmnStv0xRbeKUALmECMgJuwwhiFQDCRcohpN1LfmehCCo8gHP3xVdbUjZhfOVSEppXhU0m22UG4dRWnIpk4hRPVEadOZXDGcpQ_RYPFx4Nxu9Z9BP0E2op1PEhOeDnDjNb4_EolVgzTvqL6EIx3W97G0cf2pUjYbXCA-yu58xnuYCto6FnIpyIJhC5-E98bg1V16VL0l54ehy66lrGsMrrKoyQlH-hKmU8nGJiihkf4cimBy-aqRmb545KCIQDAvOOpJ1rk-paDgQzOVThG6sYgZqord2D-sMm6BkbNzzk1VL-6U1oqzLPkUWFNZBwRhMJsriaRVD-Z-GrW_4YPyMvojsXhEa9FWNy0w83zjpAWiZuUy4I--z23mD9QbTczcqXUtO6Bw4KQbxbKE1jqXR9azr5PcKLrZlY1L9sEQ70rXXAfRXHcBYiBKKPcqqnUh7r0WKWdmMSysgNk5wAEJSSwbJNDiCMk6rYwDkGNhRq1LL5ahcVQJV_uI5VMwkxJRtYWHTZ4R0z6ibcmsp3Ntz7yrtn5-vufRQghp_4_7SKwAla7IH6xFAGV67X6y0WOWKXL6dT03K4rd_W3FZdVmHUs3Yncz20ZJGhmYg7FZIIdTcw5K83hrHp2GcRyM_NvbxX0jIOQRq5t7q584PGbouyqFubXHfqfN_L56UF8sJDCmYmYW0hH900ZtYqt3zeEzVBGEKrg6dYdfBYQtXwdlWx-t-xJSChA9q4OzTvmEVtLLWPRjHN7lbX9XGjQdpJPG1LJQKZqqOLM1FF-cV_ekZmKmZrfftomdNg7UZ_m7n4u_7psM0RYFAI17SpBHJDLIrRuM1BbrDWhiLSKOU4OgoM9HvTAPT1u87c_iw/https://www.amazon.in/gp/aw/d/B0DSKL9MQ8/?_encoding=UTF8&pd_rd_plhdr=t&aaxitk=41f5679c2276d7ae2194cbaebc4e1cfc&hsa_cr_id=0&qid=1786617815&sr=1-2-e0fa1fdd-d857-4087-adda-5bd576b25987&aref=WOAYZJziPx&ref_=sbx_be_s_sparkle_dlcd_asin_1_badge&pd_rd_w=YOnXR&content-id=amzn1.sym.c0c4f4ed-4ecc-4626-b0b0-d428311a6244%3Aamzn1.sym.c0c4f4ed-4ecc-4626-b0b0-d428311a6244&pf_rd_p=c0c4f4ed-4ecc-4626-b0b0-d428311a6244&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=yKH6p&pd_rd_r=9b1ec991-9087-43e5-865f-cc497cd55c42
+                          - generic [ref=e318]: Limited time deal
+                        - link "₹94,999 Eligible for Prime. ₹1,29,999 (27% off)" [ref=e319] [cursor=pointer]:
+                          - /url: https://aax-eu-zaz.amazon.in/x/c/JIshF72Vn5kDMlsGMBETlLUAAAGf-rhkGgoAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICC4xkb8/clv1c_ek-wBPfXLTbfTA4Sc55Bw9r7JmM5SDp8XJlL52BZsdsJvhRSWRPYBKKM52YnZcub8GR_7E5QGi5a23Yv0fr-fDQ2WTRwWhWNiVG_ui4bGc8BiwGfAUApsA0L7P8gRvI7yXyldXe7ABUHm9bsAIWgMPKFItu-JtXuiuTwBTOh8IJfemgeBCiNJbaaFnttDSROz5QPIujzvQjiJfQ99OxD9hpLEQ6rIY6VtkQ-KrybTjrqKoCrQKScMhAe8x-lsGX9gM7k4Yk1JYcEd5eBOq7ZXM2LYYr0Elc95WSx3ko137LSW1pTBrQglxHUEpQREsV8w6XKob1iV9cobaGliBJjdFq3MUZ2Smj5ZekT0CJ5VUmwtpXJ1FMH-_2InDLmMDFkCf8I9-G5Y-Icf2gsfrY-5FqD6G4wpipw4-qtgDBptAnLUbuGWBPjYZXCqv5NA_J4wdEL0W30kde1iJYQ5kJOj-LRU0GpXvAsRApuWY8_fL62Fy7GPMuGWsrKpJSwFfDOFunvI2Px1PBIKWS5Ef2N1L75hwaiwvgOSaCNnQ9TAZai3PXfHf30nPyds0M8VvnNtP4dT-ncOM2TY8UzjCQiFAX3oO_WBIET04NFhDZjmhR0alMYTNDsQjpj-AZk9p6fH8XFMlNeefc6YAxtKL5GptI4qjf5Mbl0CSLsmiW3u8jWvosavI-SofILlN6ETxY6QoyK79Fx5Yas8krEDSaWuxxyZP-w64kJFTrv1xaC_AG37hy2Y-jiq0uNwOtoX6D5TKd0pGxS3jn5H8YHmReLcaUkocZhoy4nJoNlmho7WawzCZBSxikE4dNzyo8VyUSTKLLaOiM3zvYJDcaq6nfnqE37b7YBnF5fESo07Z75LyZnRdPmZv-yT0A2SSSaNYxk-vWPcXm-DNv5j3qzzC_r5l7qsCyo7DmnStv0xRbeKUALmECMgJuwwhiFQDCRcohpN1LfmehCCo8gHP3xVdbUjZhfOVSEppXhU0m22UG4dRWnIpk4hRPVEadOZXDGcpQ_RYPFx4Nxu9Z9BP0E2op1PEhOeDnDjNb4_EolVgzTvqL6EIx3W97G0cf2pUjYbXCA-yu58xnuYCto6FnIpyIJhC5-E98bg1V16VL0l54ehy66lrGsMrrKoyQlH-hKmU8nGJiihkf4cimBy-aqRmb545KCIQDAvOOpJ1rk-paDgQzOVThG6sYgZqord2D-sMm6BkbNzzk1VL-6U1oqzLPkUWFNZBwRhMJsriaRVD-Z-GrW_4YPyMvojsXhEa9FWNy0w83zjpAWiZuUy4I--z23mD9QbTczcqXUtO6Bw4KQbxbKE1jqXR9azr5PcKLrZlY1L9sEQ70rXXAfRXHcBYiBKKPcqqnUh7r0WKWdmMSysgNk5wAEJSSwbJNDiCMk6rYwDkGNhRq1LL5ahcVQJV_uI5VMwkxJRtYWHTZ4R0z6ibcmsp3Ntz7yrtn5-vufRQghp_4_7SKwAla7IH6xFAGV67X6y0WOWKXL6dT03K4rd_W3FZdVmHUs3Yncz20ZJGhmYg7FZIIdTcw5K83hrHp2GcRyM_NvbxX0jIOQRq5t7q584PGbouyqFubXHfqfN_L56UF8sJDCmYmYW0hH900ZtYqt3zeEzVBGEKrg6dYdfBYQtXwdlWx-t-xJSChA9q4OzTvmEVtLLWPRjHN7lbX9XGjQdpJPG1LJQKZqqOLM1FF-cV_ekZmKmZrfftomdNg7UZ_m7n4u_7psM0RYFAI17SpBHJDLIrRuM1BbrDWhiLSKOU4OgoM9HvTAPT1u87c_iw/https://www.amazon.in/gp/aw/d/B0DSKL9MQ8/?_encoding=UTF8&pd_rd_plhdr=t&aaxitk=41f5679c2276d7ae2194cbaebc4e1cfc&hsa_cr_id=0&qid=1786617815&sr=1-2-e0fa1fdd-d857-4087-adda-5bd576b25987&aref=WOAYZJziPx&ref_=sbx_be_s_sparkle_dlcd_asin_1_price&pd_rd_w=YOnXR&content-id=amzn1.sym.c0c4f4ed-4ecc-4626-b0b0-d428311a6244%3Aamzn1.sym.c0c4f4ed-4ecc-4626-b0b0-d428311a6244&pf_rd_p=c0c4f4ed-4ecc-4626-b0b0-d428311a6244&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=yKH6p&pd_rd_r=9b1ec991-9087-43e5-865f-cc497cd55c42
+                          - generic [ref=e320]:
+                            - generic [ref=e321]:
+                              - generic [ref=e322]: ₹94,999
+                              - generic [ref=e323]: ₹94,999
+                            - img "Eligible for Prime." [ref=e324]
+                          - generic [ref=e325]:
+                            - generic [ref=e326]:
+                              - generic [ref=e327]: ₹1,29,999
+                              - text: ₹1,29,999
+                            - text: (27% off)
+                  - listitem:
+                    - generic [ref=e328]:
+                      - link [ref=e329] [cursor=pointer]:
+                        - /url: https://aax-eu-zaz.amazon.in/x/c/JIshF72Vn5kDMlsGMBETlLUAAAGf-rhkGgoAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICC4xkb8/clv1c_ek-wBPfXLTbfTA4Sc55Bw9r7JmM5SDp8XJlL52BZsdsJvhRSWRPYBKKM52YnZcub8GR_7E5QGi5a23Yv0fr-fDQ2WTRwWhWNiVG_ui4bGc8BiwGfAUApsA0L7P8gRvI7yXyldXe7ABUHm9bsAIWgMPKFItu-JtXuiuTwBTOh8IJfemgeBCiNJbaaFnttDSROz5QPIujzvQjiJfQ99OxD9hpLEQ6rIY6VtkQ-KrybTjrqKoCrQKScMhAe8x-lsGX9gM7k4Yk1JYcEd5eBOq7ZXM2LYYr0Elc95WSx3ko137LSW1pTBrQglxHUEpQREsV8w6XKob1iV9cobaGliBJjdFq3MUZ2Smj5ZekT0CJ5VUmwtpXJ1FMH-_2InDLmMDFkCf8I9-G5Y-Icf2gsfrY-5FqD6G4wpipw4-qtgDBptAnLUbuGWBPjYZXCqv5NA_J4wdEL0W30kde1iJYQ5kJOj-LRU0GpXvAsRApuWY8_fL62Fy7GPMuGWsrKpJSwFfDOFunvI2Px1PBIKWS5Ef2N1L75hwaiwvgOSaCNnQ9TAZai3PXfHf30nPyds0M8VvnNtP4dT-ncOM2TY8UzjCQiFAX3oO_WBIET04NFhDZjmhR0alMYTNDsQjpj-AZk9p6fH8XFMlNeefc6YAxtKL5GptI4qjf5Mbl0CSLsmiW3u8jWvosavI-SofILlN6ETxY6QoyK79Fx5Yas8krEDSaWuxxyZP-w64kJFTrv1xaC_AG37hy2Y-jiq0uNwOtoX6D5TKd0pGxS3jn5H8YHmReLcaUkocZhoy4nJoNlmho7WawzCZBSxikE4dNzyo8VyUSTKLLaOiM3zvYJDcaq6nfnqE37b7YBnF5fESo07Z75LyZnRdPmZv-yT0A2SSSaNYxk-vWPcXm-DNv5j3qzzC_r5l7qsCyo7DmnStv0xRbeKUALmECMgJuwwhiFQDCRcohpN1LfmehCCo8gHP3xVdbUjZhfOVSEppXhU0m22UG4dRWnIpk4hRPVEadOZXDGcpQ_RYPFx4Nxu9Z9BP0E2op1PEhOeDnDjNb4_EolVgzTvqL6EIx3W97G0cf2pUjYbXCA-yu58xnuYCto6FnIpyIJhC5-E98bg1V16VL0l54ehy66lrGsMrrKoyQlH-hKmU8nGJiihkf4cimBy-aqRmb545KCIQDAvOOpJ1rk-paDgQzOVThG6sYgZqord2D-sMm6BkbNzzk1VL-6U1oqzLPkUWFNZBwRhMJsriaRVD-Z-GrW_4YPyMvojsXhEa9FWNy0w83zjpAWiZuUy4I--z23mD9QbTczcqXUtO6Bw4KQbxbKE1jqXR9azr5PcKLrZlY1L9sEQ70rXXAfRXHcBYiBKKPcqqnUh7r0WKWdmMSysgNk5wAEJSSwbJNDiCMk6rYwDkGNhRq1LL5ahcVQJV_uI5VMwkxJRtYWHTZ4R0z6ibcmsp3Ntz7yrtn5-vufRQghp_4_7SKwAla7IH6xFAGV67X6y0WOWKXL6dT03K4rd_W3FZdVmHUs3Yncz20ZJGhmYg7FZIIdTcw5K83hrHp2GcRyM_NvbxX0jIOQRq5t7q584PGbouyqFubXHfqfN_L56UF8sJDCmYmYW0hH900ZtYqt3zeEzVBGEKrg6dYdfBYQtXwdlWx-t-xJSChA9q4OzTvmEVtLLWPRjHN7lbX9XGjQdpJPG1LJQKZqqOLM1FF-cV_ekZmKmZrfftomdNg7UZ_m7n4u_7psM0RYFAI17SpBHJDLIrRuM1BbrDWhiLSKOU4OgoM9HvTAPT1u87c_iw/https://www.amazon.in/gp/aw/d/B0DSKNQW8F/?_encoding=UTF8&pd_rd_plhdr=t&aaxitk=41f5679c2276d7ae2194cbaebc4e1cfc&hsa_cr_id=0&qid=1786617815&sr=1-3-e0fa1fdd-d857-4087-adda-5bd576b25987&aref=WOAYZJziPx&ref_=sbx_be_s_sparkle_dlcd_asin_2_bkgd&pd_rd_w=YOnXR&content-id=amzn1.sym.c0c4f4ed-4ecc-4626-b0b0-d428311a6244%3Aamzn1.sym.c0c4f4ed-4ecc-4626-b0b0-d428311a6244&pf_rd_p=c0c4f4ed-4ecc-4626-b0b0-d428311a6244&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=yKH6p&pd_rd_r=9b1ec991-9087-43e5-865f-cc497cd55c42
+                      - link "Samsung Galaxy S25 Ultra 5G AI Smartphone (Titanium Black, 12GB RAM, 256GB Storage), 200MP Camera, S Pen Included, Long Battery Life" [ref=e331] [cursor=pointer]:
+                        - /url: https://aax-eu-zaz.amazon.in/x/c/JIshF72Vn5kDMlsGMBETlLUAAAGf-rhkGgoAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICC4xkb8/clv1c_ek-wBPfXLTbfTA4Sc55Bw9r7JmM5SDp8XJlL52BZsdsJvhRSWRPYBKKM52YnZcub8GR_7E5QGi5a23Yv0fr-fDQ2WTRwWhWNiVG_ui4bGc8BiwGfAUApsA0L7P8gRvI7yXyldXe7ABUHm9bsAIWgMPKFItu-JtXuiuTwBTOh8IJfemgeBCiNJbaaFnttDSROz5QPIujzvQjiJfQ99OxD9hpLEQ6rIY6VtkQ-KrybTjrqKoCrQKScMhAe8x-lsGX9gM7k4Yk1JYcEd5eBOq7ZXM2LYYr0Elc95WSx3ko137LSW1pTBrQglxHUEpQREsV8w6XKob1iV9cobaGliBJjdFq3MUZ2Smj5ZekT0CJ5VUmwtpXJ1FMH-_2InDLmMDFkCf8I9-G5Y-Icf2gsfrY-5FqD6G4wpipw4-qtgDBptAnLUbuGWBPjYZXCqv5NA_J4wdEL0W30kde1iJYQ5kJOj-LRU0GpXvAsRApuWY8_fL62Fy7GPMuGWsrKpJSwFfDOFunvI2Px1PBIKWS5Ef2N1L75hwaiwvgOSaCNnQ9TAZai3PXfHf30nPyds0M8VvnNtP4dT-ncOM2TY8UzjCQiFAX3oO_WBIET04NFhDZjmhR0alMYTNDsQjpj-AZk9p6fH8XFMlNeefc6YAxtKL5GptI4qjf5Mbl0CSLsmiW3u8jWvosavI-SofILlN6ETxY6QoyK79Fx5Yas8krEDSaWuxxyZP-w64kJFTrv1xaC_AG37hy2Y-jiq0uNwOtoX6D5TKd0pGxS3jn5H8YHmReLcaUkocZhoy4nJoNlmho7WawzCZBSxikE4dNzyo8VyUSTKLLaOiM3zvYJDcaq6nfnqE37b7YBnF5fESo07Z75LyZnRdPmZv-yT0A2SSSaNYxk-vWPcXm-DNv5j3qzzC_r5l7qsCyo7DmnStv0xRbeKUALmECMgJuwwhiFQDCRcohpN1LfmehCCo8gHP3xVdbUjZhfOVSEppXhU0m22UG4dRWnIpk4hRPVEadOZXDGcpQ_RYPFx4Nxu9Z9BP0E2op1PEhOeDnDjNb4_EolVgzTvqL6EIx3W97G0cf2pUjYbXCA-yu58xnuYCto6FnIpyIJhC5-E98bg1V16VL0l54ehy66lrGsMrrKoyQlH-hKmU8nGJiihkf4cimBy-aqRmb545KCIQDAvOOpJ1rk-paDgQzOVThG6sYgZqord2D-sMm6BkbNzzk1VL-6U1oqzLPkUWFNZBwRhMJsriaRVD-Z-GrW_4YPyMvojsXhEa9FWNy0w83zjpAWiZuUy4I--z23mD9QbTczcqXUtO6Bw4KQbxbKE1jqXR9azr5PcKLrZlY1L9sEQ70rXXAfRXHcBYiBKKPcqqnUh7r0WKWdmMSysgNk5wAEJSSwbJNDiCMk6rYwDkGNhRq1LL5ahcVQJV_uI5VMwkxJRtYWHTZ4R0z6ibcmsp3Ntz7yrtn5-vufRQghp_4_7SKwAla7IH6xFAGV67X6y0WOWKXL6dT03K4rd_W3FZdVmHUs3Yncz20ZJGhmYg7FZIIdTcw5K83hrHp2GcRyM_NvbxX0jIOQRq5t7q584PGbouyqFubXHfqfN_L56UF8sJDCmYmYW0hH900ZtYqt3zeEzVBGEKrg6dYdfBYQtXwdlWx-t-xJSChA9q4OzTvmEVtLLWPRjHN7lbX9XGjQdpJPG1LJQKZqqOLM1FF-cV_ekZmKmZrfftomdNg7UZ_m7n4u_7psM0RYFAI17SpBHJDLIrRuM1BbrDWhiLSKOU4OgoM9HvTAPT1u87c_iw/https://www.amazon.in/gp/aw/d/B0DSKNQW8F/?_encoding=UTF8&pd_rd_plhdr=t&aaxitk=41f5679c2276d7ae2194cbaebc4e1cfc&hsa_cr_id=0&qid=1786617815&sr=1-3-e0fa1fdd-d857-4087-adda-5bd576b25987&aref=WOAYZJziPx&ref_=sbx_be_s_sparkle_dlcd_asin_2_img&pd_rd_w=YOnXR&content-id=amzn1.sym.c0c4f4ed-4ecc-4626-b0b0-d428311a6244%3Aamzn1.sym.c0c4f4ed-4ecc-4626-b0b0-d428311a6244&pf_rd_p=c0c4f4ed-4ecc-4626-b0b0-d428311a6244&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=yKH6p&pd_rd_r=9b1ec991-9087-43e5-865f-cc497cd55c42
+                        - img "Samsung Galaxy S25 Ultra 5G AI Smartphone (Titanium Black, 12GB RAM, 256GB Storage), 200MP Camera, S Pen Included, Long Battery Life" [ref=e333]
+                      - generic [ref=e334]:
+                        - link "Limited time deal" [ref=e335] [cursor=pointer]:
+                          - /url: https://aax-eu-zaz.amazon.in/x/c/JIshF72Vn5kDMlsGMBETlLUAAAGf-rhkGgoAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICC4xkb8/clv1c_ek-wBPfXLTbfTA4Sc55Bw9r7JmM5SDp8XJlL52BZsdsJvhRSWRPYBKKM52YnZcub8GR_7E5QGi5a23Yv0fr-fDQ2WTRwWhWNiVG_ui4bGc8BiwGfAUApsA0L7P8gRvI7yXyldXe7ABUHm9bsAIWgMPKFItu-JtXuiuTwBTOh8IJfemgeBCiNJbaaFnttDSROz5QPIujzvQjiJfQ99OxD9hpLEQ6rIY6VtkQ-KrybTjrqKoCrQKScMhAe8x-lsGX9gM7k4Yk1JYcEd5eBOq7ZXM2LYYr0Elc95WSx3ko137LSW1pTBrQglxHUEpQREsV8w6XKob1iV9cobaGliBJjdFq3MUZ2Smj5ZekT0CJ5VUmwtpXJ1FMH-_2InDLmMDFkCf8I9-G5Y-Icf2gsfrY-5FqD6G4wpipw4-qtgDBptAnLUbuGWBPjYZXCqv5NA_J4wdEL0W30kde1iJYQ5kJOj-LRU0GpXvAsRApuWY8_fL62Fy7GPMuGWsrKpJSwFfDOFunvI2Px1PBIKWS5Ef2N1L75hwaiwvgOSaCNnQ9TAZai3PXfHf30nPyds0M8VvnNtP4dT-ncOM2TY8UzjCQiFAX3oO_WBIET04NFhDZjmhR0alMYTNDsQjpj-AZk9p6fH8XFMlNeefc6YAxtKL5GptI4qjf5Mbl0CSLsmiW3u8jWvosavI-SofILlN6ETxY6QoyK79Fx5Yas8krEDSaWuxxyZP-w64kJFTrv1xaC_AG37hy2Y-jiq0uNwOtoX6D5TKd0pGxS3jn5H8YHmReLcaUkocZhoy4nJoNlmho7WawzCZBSxikE4dNzyo8VyUSTKLLaOiM3zvYJDcaq6nfnqE37b7YBnF5fESo07Z75LyZnRdPmZv-yT0A2SSSaNYxk-vWPcXm-DNv5j3qzzC_r5l7qsCyo7DmnStv0xRbeKUALmECMgJuwwhiFQDCRcohpN1LfmehCCo8gHP3xVdbUjZhfOVSEppXhU0m22UG4dRWnIpk4hRPVEadOZXDGcpQ_RYPFx4Nxu9Z9BP0E2op1PEhOeDnDjNb4_EolVgzTvqL6EIx3W97G0cf2pUjYbXCA-yu58xnuYCto6FnIpyIJhC5-E98bg1V16VL0l54ehy66lrGsMrrKoyQlH-hKmU8nGJiihkf4cimBy-aqRmb545KCIQDAvOOpJ1rk-paDgQzOVThG6sYgZqord2D-sMm6BkbNzzk1VL-6U1oqzLPkUWFNZBwRhMJsriaRVD-Z-GrW_4YPyMvojsXhEa9FWNy0w83zjpAWiZuUy4I--z23mD9QbTczcqXUtO6Bw4KQbxbKE1jqXR9azr5PcKLrZlY1L9sEQ70rXXAfRXHcBYiBKKPcqqnUh7r0WKWdmMSysgNk5wAEJSSwbJNDiCMk6rYwDkGNhRq1LL5ahcVQJV_uI5VMwkxJRtYWHTZ4R0z6ibcmsp3Ntz7yrtn5-vufRQghp_4_7SKwAla7IH6xFAGV67X6y0WOWKXL6dT03K4rd_W3FZdVmHUs3Yncz20ZJGhmYg7FZIIdTcw5K83hrHp2GcRyM_NvbxX0jIOQRq5t7q584PGbouyqFubXHfqfN_L56UF8sJDCmYmYW0hH900ZtYqt3zeEzVBGEKrg6dYdfBYQtXwdlWx-t-xJSChA9q4OzTvmEVtLLWPRjHN7lbX9XGjQdpJPG1LJQKZqqOLM1FF-cV_ekZmKmZrfftomdNg7UZ_m7n4u_7psM0RYFAI17SpBHJDLIrRuM1BbrDWhiLSKOU4OgoM9HvTAPT1u87c_iw/https://www.amazon.in/gp/aw/d/B0DSKNQW8F/?_encoding=UTF8&pd_rd_plhdr=t&aaxitk=41f5679c2276d7ae2194cbaebc4e1cfc&hsa_cr_id=0&qid=1786617815&sr=1-3-e0fa1fdd-d857-4087-adda-5bd576b25987&aref=WOAYZJziPx&ref_=sbx_be_s_sparkle_dlcd_asin_2_badge&pd_rd_w=YOnXR&content-id=amzn1.sym.c0c4f4ed-4ecc-4626-b0b0-d428311a6244%3Aamzn1.sym.c0c4f4ed-4ecc-4626-b0b0-d428311a6244&pf_rd_p=c0c4f4ed-4ecc-4626-b0b0-d428311a6244&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=yKH6p&pd_rd_r=9b1ec991-9087-43e5-865f-cc497cd55c42
+                          - generic [ref=e337]: Limited time deal
+                        - link "₹94,999 Eligible for Prime. ₹1,29,999 (27% off)" [ref=e338] [cursor=pointer]:
+                          - /url: https://aax-eu-zaz.amazon.in/x/c/JIshF72Vn5kDMlsGMBETlLUAAAGf-rhkGgoAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICC4xkb8/clv1c_ek-wBPfXLTbfTA4Sc55Bw9r7JmM5SDp8XJlL52BZsdsJvhRSWRPYBKKM52YnZcub8GR_7E5QGi5a23Yv0fr-fDQ2WTRwWhWNiVG_ui4bGc8BiwGfAUApsA0L7P8gRvI7yXyldXe7ABUHm9bsAIWgMPKFItu-JtXuiuTwBTOh8IJfemgeBCiNJbaaFnttDSROz5QPIujzvQjiJfQ99OxD9hpLEQ6rIY6VtkQ-KrybTjrqKoCrQKScMhAe8x-lsGX9gM7k4Yk1JYcEd5eBOq7ZXM2LYYr0Elc95WSx3ko137LSW1pTBrQglxHUEpQREsV8w6XKob1iV9cobaGliBJjdFq3MUZ2Smj5ZekT0CJ5VUmwtpXJ1FMH-_2InDLmMDFkCf8I9-G5Y-Icf2gsfrY-5FqD6G4wpipw4-qtgDBptAnLUbuGWBPjYZXCqv5NA_J4wdEL0W30kde1iJYQ5kJOj-LRU0GpXvAsRApuWY8_fL62Fy7GPMuGWsrKpJSwFfDOFunvI2Px1PBIKWS5Ef2N1L75hwaiwvgOSaCNnQ9TAZai3PXfHf30nPyds0M8VvnNtP4dT-ncOM2TY8UzjCQiFAX3oO_WBIET04NFhDZjmhR0alMYTNDsQjpj-AZk9p6fH8XFMlNeefc6YAxtKL5GptI4qjf5Mbl0CSLsmiW3u8jWvosavI-SofILlN6ETxY6QoyK79Fx5Yas8krEDSaWuxxyZP-w64kJFTrv1xaC_AG37hy2Y-jiq0uNwOtoX6D5TKd0pGxS3jn5H8YHmReLcaUkocZhoy4nJoNlmho7WawzCZBSxikE4dNzyo8VyUSTKLLaOiM3zvYJDcaq6nfnqE37b7YBnF5fESo07Z75LyZnRdPmZv-yT0A2SSSaNYxk-vWPcXm-DNv5j3qzzC_r5l7qsCyo7DmnStv0xRbeKUALmECMgJuwwhiFQDCRcohpN1LfmehCCo8gHP3xVdbUjZhfOVSEppXhU0m22UG4dRWnIpk4hRPVEadOZXDGcpQ_RYPFx4Nxu9Z9BP0E2op1PEhOeDnDjNb4_EolVgzTvqL6EIx3W97G0cf2pUjYbXCA-yu58xnuYCto6FnIpyIJhC5-E98bg1V16VL0l54ehy66lrGsMrrKoyQlH-hKmU8nGJiihkf4cimBy-aqRmb545KCIQDAvOOpJ1rk-paDgQzOVThG6sYgZqord2D-sMm6BkbNzzk1VL-6U1oqzLPkUWFNZBwRhMJsriaRVD-Z-GrW_4YPyMvojsXhEa9FWNy0w83zjpAWiZuUy4I--z23mD9QbTczcqXUtO6Bw4KQbxbKE1jqXR9azr5PcKLrZlY1L9sEQ70rXXAfRXHcBYiBKKPcqqnUh7r0WKWdmMSysgNk5wAEJSSwbJNDiCMk6rYwDkGNhRq1LL5ahcVQJV_uI5VMwkxJRtYWHTZ4R0z6ibcmsp3Ntz7yrtn5-vufRQghp_4_7SKwAla7IH6xFAGV67X6y0WOWKXL6dT03K4rd_W3FZdVmHUs3Yncz20ZJGhmYg7FZIIdTcw5K83hrHp2GcRyM_NvbxX0jIOQRq5t7q584PGbouyqFubXHfqfN_L56UF8sJDCmYmYW0hH900ZtYqt3zeEzVBGEKrg6dYdfBYQtXwdlWx-t-xJSChA9q4OzTvmEVtLLWPRjHN7lbX9XGjQdpJPG1LJQKZqqOLM1FF-cV_ekZmKmZrfftomdNg7UZ_m7n4u_7psM0RYFAI17SpBHJDLIrRuM1BbrDWhiLSKOU4OgoM9HvTAPT1u87c_iw/https://www.amazon.in/gp/aw/d/B0DSKNQW8F/?_encoding=UTF8&pd_rd_plhdr=t&aaxitk=41f5679c2276d7ae2194cbaebc4e1cfc&hsa_cr_id=0&qid=1786617815&sr=1-3-e0fa1fdd-d857-4087-adda-5bd576b25987&aref=WOAYZJziPx&ref_=sbx_be_s_sparkle_dlcd_asin_2_price&pd_rd_w=YOnXR&content-id=amzn1.sym.c0c4f4ed-4ecc-4626-b0b0-d428311a6244%3Aamzn1.sym.c0c4f4ed-4ecc-4626-b0b0-d428311a6244&pf_rd_p=c0c4f4ed-4ecc-4626-b0b0-d428311a6244&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=yKH6p&pd_rd_r=9b1ec991-9087-43e5-865f-cc497cd55c42
+                          - generic [ref=e339]:
+                            - generic [ref=e340]:
+                              - generic [ref=e341]: ₹94,999
+                              - generic [ref=e342]: ₹94,999
+                            - img "Eligible for Prime." [ref=e343]
+                          - generic [ref=e344]:
+                            - generic [ref=e345]:
+                              - generic [ref=e346]: ₹1,29,999
+                              - text: ₹1,29,999
+                            - text: (27% off)
+              - button "Leave feedback on Sponsored ad" [ref=e351] [cursor=pointer]: Sponsored
+          - generic [ref=e354]:
+            - generic [ref=e357]:
+              - heading "Results" [level=2] [ref=e358]
+              - generic [ref=e359]: Check each product page for other buying options.
+            - generic:
+              - list:
+                - listitem [ref=e360]:
+                  - generic [ref=e366]:
+                    - link [ref=e372] [cursor=pointer]:
+                      - /url: /Samsung-Smartphone-Whitesilver-Snapdragon-ProVisual/dp/B0DSKL9MQ8/ref=sr_1_1?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-1
+                      - img [ref=e374]
+                    - generic [ref=e377]:
+                      - generic [ref=e378]:
+                        - heading "Samsung" [level=2] [ref=e381]
+                        - link "Galaxy S25 Ultra 5G AI Smartphone (Titanium Whitesilver, 12GB RAM, 256GB Storage), 200MP Camera, S Pen Included, Long Battery Life" [ref=e382] [cursor=pointer]:
+                          - /url: /Samsung-Smartphone-Whitesilver-Snapdragon-ProVisual/dp/B0DSKL9MQ8/ref=sr_1_1?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-1
+                          - heading "Galaxy S25 Ultra 5G AI Smartphone (Titanium Whitesilver, 12GB RAM, 256GB Storage), 200MP Camera, S Pen Included, Long Battery Life" [level=2] [ref=e383]
+                      - generic [ref=e384]:
+                        - generic [ref=e385]:
+                          - text: "4.4"
+                          - button "4.4 out of 5 stars, rating details" [ref=e387] [cursor=pointer]:
+                            - generic [ref=e389]: 4.4 out of 5 stars
+                          - link "1,722 ratings" [ref=e391] [cursor=pointer]:
+                            - /url: /Samsung-Smartphone-Whitesilver-Snapdragon-ProVisual/dp/B0DSKL9MQ8/ref=sr_1_1?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-1#customerReviews
+                            - text: (1.7K)
+                        - generic [ref=e392]: 1K+ bought in past month
+                      - generic [ref=e395]:
+                        - generic [ref=e396]:
+                          - link "Limited time deal" [ref=e398] [cursor=pointer]:
+                            - /url: /deals
+                            - generic [ref=e401]: Limited time deal
+                          - generic [ref=e403]:
+                            - generic [ref=e404]: Price, product page
+                            - 'link "₹94,999 M.R.P: ₹1,29,999 M.R.P: ₹1,29,999" [ref=e405] [cursor=pointer]':
+                              - /url: /Samsung-Smartphone-Whitesilver-Snapdragon-ProVisual/dp/B0DSKL9MQ8/ref=sr_1_1?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-1
+                              - generic [ref=e406]:
+                                - generic [ref=e407]: ₹94,999
+                                - generic [ref=e408]: ₹94,999
+                              - generic [ref=e409]: "M.R.P: ₹1,29,999"
+                              - generic [ref=e410]:
+                                - text: "M.R.P:"
+                                - generic [ref=e411]:
+                                  - generic [ref=e412]: ₹1,29,999
+                                  - text: ₹1,29,999
+                            - text: (27% off)
+                          - generic [ref=e416]:
+                            - generic [ref=e417]: Flat INR 5000 Off on ALL BanksCards
+                            - generic [ref=e418]: Flat INR 5000 Off on ALL BanksCards
+                        - generic [ref=e421]:
+                          - generic [ref=e423]: FREE delivery Sat, 15 Aug
+                          - generic [ref=e425]: Or fastest delivery Tomorrow 6 am - 10 am
+                        - generic [ref=e439] [cursor=pointer]:
+                          - button "Add to cart" [ref=e440]
+                          - generic [ref=e441]: Add to cart
+                        - group "colours available" [ref=e443]:
+                          - list [ref=e444]:
+                            - generic [ref=e445]:
+                              - listitem:
+                                - link "Titanium Whitesilver":
+                                  - /url: /Samsung-Smartphone-Whitesilver-Snapdragon-ProVisual/dp/B0DSKL9MQ8/ref=cs_sr_dp_1?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-1
+                            - generic [ref=e448]:
+                              - listitem:
+                                - link "Titanium Black":
+                                  - /url: /Samsung-Smartphone-Whitesilver-Snapdragon-ProVisual/dp/B0DVC6VC7P/ref=cs_sr_dp_2?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-1
+                            - generic [ref=e451]:
+                              - listitem:
+                                - link "Titanium Gray":
+                                  - /url: /Samsung-Smartphone-Whitesilver-Snapdragon-ProVisual/dp/B0DVC8FPVJ/ref=cs_sr_dp_3?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-1
+                            - generic [ref=e454]:
+                              - listitem:
+                                - link "Titanium Silverblue":
+                                  - /url: /Samsung-Smartphone-Whitesilver-Snapdragon-ProVisual/dp/B0DVC72DF8/ref=cs_sr_dp_4?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-1
+                - listitem [ref=e459]:
+                  - generic [ref=e465]:
+                    - link [ref=e471] [cursor=pointer]:
+                      - /url: /Samsung-Smartphone-Titanium-Snapdragon-ProVisual/dp/B0DSKNQW8F/ref=sr_1_2?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-2
+                      - img [ref=e473]
+                    - generic [ref=e476]:
+                      - generic [ref=e477]:
+                        - heading "Samsung" [level=2] [ref=e480]
+                        - link "Galaxy S25 Ultra 5G AI Smartphone (Titanium Black, 12GB RAM, 256GB Storage), 200MP Camera, S Pen Included, Long Battery Life" [ref=e481] [cursor=pointer]:
+                          - /url: /Samsung-Smartphone-Titanium-Snapdragon-ProVisual/dp/B0DSKNQW8F/ref=sr_1_2?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-2
+                          - heading "Galaxy S25 Ultra 5G AI Smartphone (Titanium Black, 12GB RAM, 256GB Storage), 200MP Camera, S Pen Included, Long Battery Life" [level=2] [ref=e482]
+                      - generic [ref=e483]:
+                        - generic [ref=e484]:
+                          - text: "4.4"
+                          - button "4.4 out of 5 stars, rating details" [ref=e486] [cursor=pointer]:
+                            - generic [ref=e488]: 4.4 out of 5 stars
+                          - link "269 ratings" [ref=e490] [cursor=pointer]:
+                            - /url: /Samsung-Smartphone-Titanium-Snapdragon-ProVisual/dp/B0DSKNQW8F/ref=sr_1_2?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-2#customerReviews
+                            - text: (269)
+                        - generic [ref=e491]: 500+ bought in past month
+                      - generic [ref=e494]:
+                        - generic [ref=e495]:
+                          - link "Limited time deal" [ref=e497] [cursor=pointer]:
+                            - /url: /deals
+                            - generic [ref=e500]: Limited time deal
+                          - generic [ref=e502]:
+                            - generic [ref=e503]: Price, product page
+                            - 'link "₹94,999 M.R.P: ₹1,29,999 M.R.P: ₹1,29,999" [ref=e504] [cursor=pointer]':
+                              - /url: /Samsung-Smartphone-Titanium-Snapdragon-ProVisual/dp/B0DSKNQW8F/ref=sr_1_2?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-2
+                              - generic [ref=e505]:
+                                - generic [ref=e506]: ₹94,999
+                                - generic [ref=e507]: ₹94,999
+                              - generic [ref=e508]: "M.R.P: ₹1,29,999"
+                              - generic [ref=e509]:
+                                - text: "M.R.P:"
+                                - generic [ref=e510]:
+                                  - generic [ref=e511]: ₹1,29,999
+                                  - text: ₹1,29,999
+                            - text: (27% off)
+                          - generic [ref=e515]:
+                            - generic [ref=e516]: Flat INR 5000 Off on ALL BanksCards
+                            - generic [ref=e517]: Flat INR 5000 Off on ALL BanksCards
+                        - generic [ref=e518]:
+                          - generic [ref=e522]: FREE delivery 15 Aug - 1 Sept
+                          - generic "Only 1 left in stock." [ref=e524]
+                        - generic [ref=e538] [cursor=pointer]:
+                          - button "Add to cart" [ref=e539]
+                          - generic [ref=e540]: Add to cart
+                - listitem [ref=e543]:
+                  - generic [ref=e549]:
+                    - link [ref=e555] [cursor=pointer]:
+                      - /url: /Samsung-Galaxy-Smartphone-Titanium-Storage/dp/B0CS5XW6TN/ref=sr_1_3?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-3
+                      - img [ref=e557]
+                    - generic [ref=e560]:
+                      - generic [ref=e561]:
+                        - heading "Samsung" [level=2] [ref=e564]
+                        - link "Galaxy S24 Ultra 5G AI Smartphone with Galaxy AI (Titanium Gray, 12GB, 256GB Storage), Snapdragon 8 Gen 3, 200 MP Camera with ProVisual Engine and 5000mAh Battery" [ref=e565] [cursor=pointer]:
+                          - /url: /Samsung-Galaxy-Smartphone-Titanium-Storage/dp/B0CS5XW6TN/ref=sr_1_3?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-3
+                          - heading "Galaxy S24 Ultra 5G AI Smartphone with Galaxy AI (Titanium Gray, 12GB, 256GB Storage), Snapdragon 8 Gen 3, 200 MP Camera with ProVisual Engine and 5000mAh Battery" [level=2] [ref=e566]
+                      - generic [ref=e567]:
+                        - generic [ref=e568]:
+                          - text: "4.6"
+                          - button "4.6 out of 5 stars, rating details" [ref=e570] [cursor=pointer]:
+                            - generic [ref=e572]: 4.6 out of 5 stars
+                          - link "4,314 ratings" [ref=e574] [cursor=pointer]:
+                            - /url: /Samsung-Galaxy-Smartphone-Titanium-Storage/dp/B0CS5XW6TN/ref=sr_1_3?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-3#customerReviews
+                            - text: (4.3K)
+                        - generic [ref=e575]: 100+ bought in past month
+                      - generic [ref=e578]:
+                        - generic [ref=e579]:
+                          - generic [ref=e581]:
+                            - generic [ref=e582]: Price, product page
+                            - 'link "₹99,999 M.R.P: ₹1,34,999 M.R.P: ₹1,34,999" [ref=e583] [cursor=pointer]':
+                              - /url: /Samsung-Galaxy-Smartphone-Titanium-Storage/dp/B0CS5XW6TN/ref=sr_1_3?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-3
+                              - generic [ref=e584]:
+                                - generic [ref=e585]: ₹99,999
+                                - generic [ref=e586]: ₹99,999
+                              - generic [ref=e587]: "M.R.P: ₹1,34,999"
+                              - generic [ref=e588]:
+                                - text: "M.R.P:"
+                                - generic [ref=e589]:
+                                  - generic [ref=e590]: ₹1,34,999
+                                  - text: ₹1,34,999
+                            - text: (26% off)
+                          - generic [ref=e594]:
+                            - generic [ref=e595]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e596]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e601]: FREE delivery Thu, 20 Aug
+                        - generic [ref=e615] [cursor=pointer]:
+                          - button "Add to cart" [ref=e616]
+                          - generic [ref=e617]: Add to cart
+                - listitem [ref=e620]:
+                  - generic [ref=e626]:
+                    - link [ref=e632] [cursor=pointer]:
+                      - /url: /Samsung-Smartphone-Storage-ProVisual-Battery/dp/B0FNMR6KTQ/ref=sr_1_4_mod_primary_new?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-4
+                      - img [ref=e634]
+                    - generic [ref=e637]:
+                      - generic [ref=e638]:
+                        - heading "Samsung" [level=2] [ref=e641]
+                        - link "Galaxy S25 FE 5G Smartphone with Galaxy AI (Navy, 8GB RAM, 128GB Storage), 12MP Front Camera, ProVisual Engine, Long Battery Life" [ref=e642] [cursor=pointer]:
+                          - /url: /Samsung-Smartphone-Storage-ProVisual-Battery/dp/B0FNMR6KTQ/ref=sr_1_4_mod_primary_new?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-4
+                          - heading "Galaxy S25 FE 5G Smartphone with Galaxy AI (Navy, 8GB RAM, 128GB Storage), 12MP Front Camera, ProVisual Engine, Long Battery Life" [level=2] [ref=e643]
+                      - generic [ref=e644]:
+                        - generic [ref=e645]:
+                          - text: "4.4"
+                          - button "4.4 out of 5 stars, rating details" [ref=e647] [cursor=pointer]:
+                            - generic [ref=e649]: 4.4 out of 5 stars
+                          - link "280 ratings" [ref=e651] [cursor=pointer]:
+                            - /url: /Samsung-Smartphone-Storage-ProVisual-Battery/dp/B0FNMR6KTQ/ref=sr_1_4_mod_primary_new?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-4#customerReviews
+                            - text: (280)
+                        - generic [ref=e652]: 2K+ bought in past month
+                      - generic [ref=e655]:
+                        - generic [ref=e656]:
+                          - generic [ref=e658]:
+                            - generic [ref=e659]: Price, product page
+                            - 'link "₹46,999 M.R.P: ₹59,999 M.R.P: ₹59,999" [ref=e660] [cursor=pointer]':
+                              - /url: /Samsung-Smartphone-Storage-ProVisual-Battery/dp/B0FNMR6KTQ/ref=sr_1_4_mod_primary_new?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-4
+                              - generic [ref=e661]:
+                                - generic [ref=e662]: ₹46,999
+                                - generic [ref=e663]: ₹46,999
+                              - generic [ref=e664]: "M.R.P: ₹59,999"
+                              - generic [ref=e665]:
+                                - text: "M.R.P:"
+                                - generic [ref=e666]:
+                                  - generic [ref=e667]: ₹59,999
+                                  - text: ₹59,999
+                            - text: (22% off)
+                          - generic [ref=e671]:
+                            - generic [ref=e672]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e673]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e678]: FREE delivery 28 Aug - 1 Sept
+                        - generic [ref=e692] [cursor=pointer]:
+                          - button "Add to cart" [ref=e693]
+                          - generic [ref=e694]: Add to cart
+                        - generic [ref=e696]:
+                          - separator [ref=e697]
+                          - link "Get it faster" [ref=e698] [cursor=pointer]:
+                            - /url: /Samsung-Smartphone-Storage-ProVisual-Battery/dp/B0FNMR6KTQ/ref=sr_1_4_mod_new?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-4
+                          - link:
+                            - /url: /Samsung-Smartphone-Storage-ProVisual-Battery/dp/B0FNMR6KTQ/ref=sr_1_4_mod_new?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-4
+                          - generic [ref=e699]:
+                            - link:
+                              - /url: /Samsung-Smartphone-Storage-ProVisual-Battery/dp/B0FNMR6KTQ/ref=sr_1_4_mod_new?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-4
+                            - generic [ref=e700]:
+                              - link "Price, product page":
+                                - /url: /Samsung-Smartphone-Storage-ProVisual-Battery/dp/B0FNMR6KTQ/ref=sr_1_4_mod_new?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-4
+                                - generic [ref=e701] [cursor=pointer]: Price, product page
+                              - 'link "₹49,999 M.R.P: ₹59,999 M.R.P: ₹59,999" [ref=e702] [cursor=pointer]':
+                                - /url: /Samsung-Smartphone-Storage-ProVisual-Battery/dp/B0FNMR6KTQ/ref=sr_1_4_mod_new?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-4
+                                - generic [ref=e703]:
+                                  - generic [ref=e704]: ₹49,999
+                                  - generic [ref=e705]: ₹49,999
+                                - generic [ref=e706]: "M.R.P: ₹59,999"
+                                - generic [ref=e707]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=e708]:
+                                    - generic [ref=e709]: ₹59,999
+                                    - text: ₹59,999
+                              - text: (17% off)
+                          - generic [ref=e713]:
+                            - generic [ref=e714]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e715]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=e719]: FREE delivery Thu, 20 Aug
+                        - group "colours available" [ref=e721]:
+                          - list [ref=e722]:
+                            - generic [ref=e723]:
+                              - listitem:
+                                - link "Navy":
+                                  - /url: /Samsung-Smartphone-Storage-ProVisual-Battery/dp/B0FNMR6KTQ/ref=cs_sr_dp_1?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-4
+                            - generic [ref=e726]:
+                              - listitem:
+                                - link "Icy Blue":
+                                  - /url: /Samsung-Smartphone-Storage-ProVisual-Battery/dp/B0H3FCSY5T/ref=cs_sr_dp_2?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-4
+                            - generic [ref=e729]:
+                              - listitem:
+                                - link "Jetblack":
+                                  - /url: /Samsung-Smartphone-Storage-ProVisual-Battery/dp/B0FNMQW9HW/ref=cs_sr_dp_3?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-4
+                            - generic [ref=e732]:
+                              - listitem:
+                                - link "Mint":
+                                  - /url: /Samsung-Smartphone-Storage-ProVisual-Battery/dp/B0H3FC1F56/ref=cs_sr_dp_4?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-4
+                            - generic [ref=e735]:
+                              - listitem:
+                                - link "Silver Shadow":
+                                  - /url: /Samsung-Smartphone-Storage-ProVisual-Battery/dp/B0H3FN92VB/ref=cs_sr_dp_5?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-4
+                            - generic [ref=e738]:
+                              - listitem:
+                                - link "White":
+                                  - /url: /Samsung-Smartphone-Storage-ProVisual-Battery/dp/B0H3FMW4QN/ref=cs_sr_dp_6?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-4
+                - listitem [ref=e743]:
+                  - generic [ref=e749]:
+                    - link [ref=e755] [cursor=pointer]:
+                      - /url: /Samsung-Snapdragon-Processor-6-2-inch-Smartphone/dp/B0H3FN92VB/ref=sr_1_5_mod_primary_new?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-5
+                      - img [ref=e757]
+                    - generic [ref=e760]:
+                      - generic [ref=e761]:
+                        - heading "Samsung" [level=2] [ref=e764]
+                        - link "Galaxy S25 5G (Silver Shadow, 12GB RAM, 128GB Storage) | Snapdragon 8 Elite for Galaxy Processor | 50MP Triple Camera | 6.2-inch Dynamic AMOLED 2X Display | 4000mAh Battery | 5G Smartphone" [ref=e765] [cursor=pointer]:
+                          - /url: /Samsung-Snapdragon-Processor-6-2-inch-Smartphone/dp/B0H3FN92VB/ref=sr_1_5_mod_primary_new?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-5
+                          - heading "Galaxy S25 5G (Silver Shadow, 12GB RAM, 128GB Storage) | Snapdragon 8 Elite for Galaxy Processor | 50MP Triple Camera | 6.2-inch Dynamic AMOLED 2X Display | 4000mAh Battery | 5G Smartphone" [level=2] [ref=e766]
+                      - generic [ref=e767]:
+                        - generic [ref=e768]:
+                          - text: "4.2"
+                          - button "4.2 out of 5 stars, rating details" [ref=e770] [cursor=pointer]:
+                            - generic [ref=e772]: 4.2 out of 5 stars
+                          - link "22 ratings" [ref=e774] [cursor=pointer]:
+                            - /url: /Samsung-Snapdragon-Processor-6-2-inch-Smartphone/dp/B0H3FN92VB/ref=sr_1_5_mod_primary_new?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-5#customerReviews
+                            - text: (22)
+                        - generic [ref=e775]: 100+ bought in past month
+                      - generic [ref=e778]:
+                        - generic [ref=e779]:
+                          - generic [ref=e781]:
+                            - generic [ref=e782]: Price, product page
+                            - 'link "₹58,899 M.R.P: ₹84,999 M.R.P: ₹84,999" [ref=e783] [cursor=pointer]':
+                              - /url: /Samsung-Snapdragon-Processor-6-2-inch-Smartphone/dp/B0H3FN92VB/ref=sr_1_5_mod_primary_new?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-5
+                              - generic [ref=e784]:
+                                - generic [ref=e785]: ₹58,899
+                                - generic [ref=e786]: ₹58,899
+                              - generic [ref=e787]: "M.R.P: ₹84,999"
+                              - generic [ref=e788]:
+                                - text: "M.R.P:"
+                                - generic [ref=e789]:
+                                  - generic [ref=e790]: ₹84,999
+                                  - text: ₹84,999
+                            - text: (31% off)
+                          - generic [ref=e794]:
+                            - generic [ref=e795]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e796]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e801]: FREE delivery Sun, 23 Aug
+                        - generic [ref=e815] [cursor=pointer]:
+                          - button "Add to cart" [ref=e816]
+                          - generic [ref=e817]: Add to cart
+                        - generic [ref=e819]:
+                          - separator [ref=e820]
+                          - link "Get it faster" [ref=e821] [cursor=pointer]:
+                            - /url: /Samsung-Snapdragon-Processor-6-2-inch-Smartphone/dp/B0H3FN92VB/ref=sr_1_5_mod_new?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-5
+                          - link:
+                            - /url: /Samsung-Snapdragon-Processor-6-2-inch-Smartphone/dp/B0H3FN92VB/ref=sr_1_5_mod_new?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-5
+                          - generic [ref=e822]:
+                            - link:
+                              - /url: /Samsung-Snapdragon-Processor-6-2-inch-Smartphone/dp/B0H3FN92VB/ref=sr_1_5_mod_new?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-5
+                            - generic [ref=e823]:
+                              - link "Price, product page":
+                                - /url: /Samsung-Snapdragon-Processor-6-2-inch-Smartphone/dp/B0H3FN92VB/ref=sr_1_5_mod_new?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-5
+                                - generic [ref=e824] [cursor=pointer]: Price, product page
+                              - 'link "₹60,899 M.R.P: ₹84,999 M.R.P: ₹84,999" [ref=e825] [cursor=pointer]':
+                                - /url: /Samsung-Snapdragon-Processor-6-2-inch-Smartphone/dp/B0H3FN92VB/ref=sr_1_5_mod_new?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-5
+                                - generic [ref=e826]:
+                                  - generic [ref=e827]: ₹60,899
+                                  - generic [ref=e828]: ₹60,899
+                                - generic [ref=e829]: "M.R.P: ₹84,999"
+                                - generic [ref=e830]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=e831]:
+                                    - generic [ref=e832]: ₹84,999
+                                    - text: ₹84,999
+                              - text: (28% off)
+                          - generic [ref=e836]:
+                            - generic [ref=e837]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e838]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=e842]: FREE delivery Sat, 15 Aug
+                        - group "colours available" [ref=e844]:
+                          - list [ref=e845]:
+                            - generic [ref=e846]:
+                              - listitem:
+                                - link "Silver Shadow":
+                                  - /url: /Samsung-Snapdragon-Processor-6-2-inch-Smartphone/dp/B0H3FN92VB/ref=cs_sr_dp_1?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-5
+                            - generic [ref=e849]:
+                              - listitem:
+                                - link "Icy Blue":
+                                  - /url: /Samsung-Snapdragon-Processor-6-2-inch-Smartphone/dp/B0H3FCSY5T/ref=cs_sr_dp_2?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-5
+                            - generic [ref=e852]:
+                              - listitem:
+                                - link "Jetblack":
+                                  - /url: /Samsung-Snapdragon-Processor-6-2-inch-Smartphone/dp/B0FNMQW9HW/ref=cs_sr_dp_3?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-5
+                            - generic [ref=e855]:
+                              - listitem:
+                                - link "Mint":
+                                  - /url: /Samsung-Snapdragon-Processor-6-2-inch-Smartphone/dp/B0H3FC1F56/ref=cs_sr_dp_4?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-5
+                            - generic [ref=e858]:
+                              - listitem:
+                                - link "Navy":
+                                  - /url: /Samsung-Snapdragon-Processor-6-2-inch-Smartphone/dp/B0H3FLD9NM/ref=cs_sr_dp_5?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-5
+                            - generic [ref=e861]:
+                              - listitem:
+                                - link "White":
+                                  - /url: /Samsung-Snapdragon-Processor-6-2-inch-Smartphone/dp/B0H3FMW4QN/ref=cs_sr_dp_6?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-5
+                - listitem [ref=e866]:
+                  - generic [ref=e872]:
+                    - link [ref=e878] [cursor=pointer]:
+                      - /url: /Samsung-Galaxy-Ultra-Phantom-Storage/dp/B0BT9FDZ8N/ref=sr_1_6?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-6
+                      - img [ref=e880]
+                    - generic [ref=e883]:
+                      - generic [ref=e884]:
+                        - heading "Samsung" [level=2] [ref=e887]
+                        - link "Galaxy S23 Ultra 5G AI Smartphone (Phantom Black, 12GB, 256GB Storage)" [ref=e888] [cursor=pointer]:
+                          - /url: /Samsung-Galaxy-Ultra-Phantom-Storage/dp/B0BT9FDZ8N/ref=sr_1_6?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-6
+                          - heading "Galaxy S23 Ultra 5G AI Smartphone (Phantom Black, 12GB, 256GB Storage)" [level=2] [ref=e889]
+                      - generic [ref=e891]:
+                        - text: "4.5"
+                        - button "4.5 out of 5 stars, rating details" [ref=e893] [cursor=pointer]:
+                          - generic [ref=e895]: 4.5 out of 5 stars
+                        - link "5,119 ratings" [ref=e897] [cursor=pointer]:
+                          - /url: /Samsung-Galaxy-Ultra-Phantom-Storage/dp/B0BT9FDZ8N/ref=sr_1_6?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-6#customerReviews
+                          - text: (5.1K)
+                      - generic [ref=e900]:
+                        - generic [ref=e901]:
+                          - generic [ref=e903]:
+                            - generic [ref=e904]: Price, product page
+                            - 'link "₹81,999 M.R.P: ₹1,49,999 M.R.P: ₹1,49,999" [ref=e905] [cursor=pointer]':
+                              - /url: /Samsung-Galaxy-Ultra-Phantom-Storage/dp/B0BT9FDZ8N/ref=sr_1_6?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-6
+                              - generic [ref=e906]:
+                                - generic [ref=e907]: ₹81,999
+                                - generic [ref=e908]: ₹81,999
+                              - generic [ref=e909]: "M.R.P: ₹1,49,999"
+                              - generic [ref=e910]:
+                                - text: "M.R.P:"
+                                - generic [ref=e911]:
+                                  - generic [ref=e912]: ₹1,49,999
+                                  - text: ₹1,49,999
+                            - text: (45% off)
+                          - generic [ref=e916]:
+                            - generic [ref=e917]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e918]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e919]:
+                          - generic [ref=e923]: FREE delivery Sat, 22 Aug
+                          - generic "Only 2 left in stock." [ref=e925]
+                        - generic [ref=e939] [cursor=pointer]:
+                          - button "Add to cart" [ref=e940]
+                          - generic [ref=e941]: Add to cart
+                - listitem [ref=e944]:
+                  - generic [ref=e950]:
+                    - link [ref=e956] [cursor=pointer]:
+                      - /url: /Samsung-Smartphone-Storage-Powerful-Snapdragon/dp/B0FDL5T1PF/ref=sr_1_7?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-7
+                      - img [ref=e958]
+                    - generic [ref=e961]:
+                      - generic [ref=e962]:
+                        - heading "Samsung" [level=2] [ref=e965]
+                        - link "Galaxy Z Fold7 5G Mobile with Galaxy AI (Silver Shadow, 12GB RAM, 256GB Storage), Ultra Sleek Design with 200MP Camera, Ultra-Smooth Gaming with Powerful Snapdragon 8 Elite, Google Gemini" [ref=e966] [cursor=pointer]:
+                          - /url: /Samsung-Smartphone-Storage-Powerful-Snapdragon/dp/B0FDL5T1PF/ref=sr_1_7?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-7
+                          - heading "Galaxy Z Fold7 5G Mobile with Galaxy AI (Silver Shadow, 12GB RAM, 256GB Storage), Ultra Sleek Design with 200MP Camera, Ultra-Smooth Gaming with Powerful Snapdragon 8 Elite, Google Gemini" [level=2] [ref=e967]
+                      - generic [ref=e969]:
+                        - text: "4.4"
+                        - button "4.4 out of 5 stars, rating details" [ref=e971] [cursor=pointer]:
+                          - generic [ref=e973]: 4.4 out of 5 stars
+                        - link "98 ratings" [ref=e975] [cursor=pointer]:
+                          - /url: /Samsung-Smartphone-Storage-Powerful-Snapdragon/dp/B0FDL5T1PF/ref=sr_1_7?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-7#customerReviews
+                          - text: (98)
+                      - generic [ref=e978]:
+                        - generic [ref=e979]:
+                          - generic [ref=e981]:
+                            - generic [ref=e982]: Price, product page
+                            - 'link "₹1,74,999 M.R.P: ₹2,24,999 M.R.P: ₹2,24,999" [ref=e983] [cursor=pointer]':
+                              - /url: /Samsung-Smartphone-Storage-Powerful-Snapdragon/dp/B0FDL5T1PF/ref=sr_1_7?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-7
+                              - generic [ref=e984]:
+                                - generic [ref=e985]: ₹1,74,999
+                                - generic [ref=e986]: ₹1,74,999
+                              - generic [ref=e987]: "M.R.P: ₹2,24,999"
+                              - generic [ref=e988]:
+                                - text: "M.R.P:"
+                                - generic [ref=e989]:
+                                  - generic [ref=e990]: ₹2,24,999
+                                  - text: ₹2,24,999
+                            - text: (22% off)
+                          - generic [ref=e994]:
+                            - generic [ref=e995]: Save extra with No Cost EMI
+                            - generic [ref=e996]: Save extra with No Cost EMI
+                        - generic [ref=e999]:
+                          - generic [ref=e1001]: FREE delivery Sat, 15 Aug
+                          - generic [ref=e1003]: Or fastest delivery Tomorrow 6 am - 10 am
+                        - generic [ref=e1017] [cursor=pointer]:
+                          - button "Add to cart" [ref=e1018]
+                          - generic [ref=e1019]: Add to cart
+                        - group "colours available" [ref=e1021]:
+                          - list [ref=e1022]:
+                            - generic [ref=e1023]:
+                              - listitem:
+                                - link "Silver Shadow":
+                                  - /url: /Samsung-Smartphone-Storage-Powerful-Snapdragon/dp/B0FDL5T1PF/ref=cs_sr_dp_1?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-7
+                            - generic [ref=e1026]:
+                              - listitem:
+                                - link "JetBlack":
+                                  - /url: /Samsung-Smartphone-Storage-Powerful-Snapdragon/dp/B0H14L91B2/ref=cs_sr_dp_2?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-7
+                            - generic [ref=e1029]:
+                              - listitem:
+                                - link "Blue Shadow":
+                                  - /url: /Samsung-Smartphone-Storage-Powerful-Snapdragon/dp/B0FDL3VZR8/ref=cs_sr_dp_3?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-7
+                - listitem [ref=e1034]:
+                  - generic [ref=e1040]:
+                    - link [ref=e1046] [cursor=pointer]:
+                      - /url: /Samsung-Storage-Enhanced-Unmatched-Nightography/dp/B0FDBB2VRC/ref=sr_1_8?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-8
+                      - img [ref=e1048]
+                    - generic [ref=e1051]:
+                      - generic [ref=e1052]:
+                        - heading "Samsung" [level=2] [ref=e1055]
+                        - link "Galaxy M36 5G Mobile (Velvet Black, 6GB RAM, 128GB Storage) | Google Gemini| Gorilla Glass Victus+ | 7.7mm | AI Enhanced 50MP OIS Triple Camera| Nightography| Lag-free Gaming | Without Charger" [ref=e1056] [cursor=pointer]:
+                          - /url: /Samsung-Storage-Enhanced-Unmatched-Nightography/dp/B0FDBB2VRC/ref=sr_1_8?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-8
+                          - heading "Galaxy M36 5G Mobile (Velvet Black, 6GB RAM, 128GB Storage) | Google Gemini| Gorilla Glass Victus+ | 7.7mm | AI Enhanced 50MP OIS Triple Camera| Nightography| Lag-free Gaming | Without Charger" [level=2] [ref=e1057]
+                      - generic [ref=e1058]:
+                        - generic [ref=e1059]:
+                          - text: "4.1"
+                          - button "4.1 out of 5 stars, rating details" [ref=e1061] [cursor=pointer]:
+                            - generic [ref=e1063]: 4.1 out of 5 stars
+                          - link "3,209 ratings" [ref=e1065] [cursor=pointer]:
+                            - /url: /Samsung-Storage-Enhanced-Unmatched-Nightography/dp/B0FDBB2VRC/ref=sr_1_8?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-8#customerReviews
+                            - text: (3.2K)
+                        - generic [ref=e1066]: 5K+ bought in past month
+                      - generic [ref=e1069]:
+                        - generic [ref=e1070]:
+                          - generic [ref=e1072]:
+                            - generic [ref=e1073]: Price, product page
+                            - 'link "₹19,999 M.R.P: ₹25,499 M.R.P: ₹25,499" [ref=e1074] [cursor=pointer]':
+                              - /url: /Samsung-Storage-Enhanced-Unmatched-Nightography/dp/B0FDBB2VRC/ref=sr_1_8?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-8
+                              - generic [ref=e1075]:
+                                - generic [ref=e1076]: ₹19,999
+                                - generic [ref=e1077]: ₹19,999
+                              - generic [ref=e1078]: "M.R.P: ₹25,499"
+                              - generic [ref=e1079]:
+                                - text: "M.R.P:"
+                                - generic [ref=e1080]:
+                                  - generic [ref=e1081]: ₹25,499
+                                  - text: ₹25,499
+                            - text: (22% off)
+                          - generic [ref=e1085]:
+                            - generic [ref=e1086]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e1087]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e1092]: FREE delivery Wed, 19 Aug
+                        - generic [ref=e1106] [cursor=pointer]:
+                          - button "Add to cart" [ref=e1107]
+                          - generic [ref=e1108]: Add to cart
+                        - group "colours available" [ref=e1110]:
+                          - list [ref=e1111]:
+                            - generic [ref=e1112]:
+                              - listitem:
+                                - link "Velvet Black":
+                                  - /url: /Samsung-Storage-Enhanced-Unmatched-Nightography/dp/B0FDBB2VRC/ref=cs_sr_dp_1?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-8
+                            - generic [ref=e1115]:
+                              - listitem:
+                                - link "Orange Haze":
+                                  - /url: /Samsung-Storage-Enhanced-Unmatched-Nightography/dp/B0H14NRY8T/ref=cs_sr_dp_2?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-8
+                            - generic [ref=e1118]:
+                              - listitem:
+                                - link "Serene Green":
+                                  - /url: /Samsung-Storage-Enhanced-Unmatched-Nightography/dp/B0H153RKM3/ref=cs_sr_dp_3?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-8
+                - listitem [ref=e1123]:
+                  - generic [ref=e1129]:
+                    - link [ref=e1135] [cursor=pointer]:
+                      - /url: /Samsung-Galaxy-Smartphone-Titanium-Storage/dp/B0CS5Z4GD3/ref=sr_1_9?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-9
+                      - img [ref=e1137]
+                    - generic [ref=e1140]:
+                      - generic [ref=e1141]:
+                        - heading "Samsung" [level=2] [ref=e1144]
+                        - link "Galaxy S24 Ultra 5G AI Smartphone with Galaxy AI (Titanium Violet, 12GB, 256GB Storage), Snapdragon 8 Gen 3, 200 MP Camera with ProVisual Engine and 5000mAh Battery" [ref=e1145] [cursor=pointer]:
+                          - /url: /Samsung-Galaxy-Smartphone-Titanium-Storage/dp/B0CS5Z4GD3/ref=sr_1_9?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-9
+                          - heading "Galaxy S24 Ultra 5G AI Smartphone with Galaxy AI (Titanium Violet, 12GB, 256GB Storage), Snapdragon 8 Gen 3, 200 MP Camera with ProVisual Engine and 5000mAh Battery" [level=2] [ref=e1146]
+                      - generic [ref=e1147]:
+                        - generic [ref=e1148]: Number 1 Top-Rated
+                        - generic [ref=e1149]:
+                          - text: "4.6"
+                          - button "4.6 out of 5 stars, rating details" [ref=e1151] [cursor=pointer]:
+                            - generic [ref=e1153]: 4.6 out of 5 stars
+                          - link "5,188 ratings" [ref=e1155] [cursor=pointer]:
+                            - /url: /Samsung-Galaxy-Smartphone-Titanium-Storage/dp/B0CS5Z4GD3/ref=sr_1_9?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-9#customerReviews
+                            - text: (5.1K)
+                      - generic [ref=e1158]:
+                        - generic [ref=e1159]:
+                          - generic [ref=e1161]:
+                            - generic [ref=e1162]: Price, product page
+                            - 'link "₹98,999 M.R.P: ₹1,34,999 M.R.P: ₹1,34,999" [ref=e1163] [cursor=pointer]':
+                              - /url: /Samsung-Galaxy-Smartphone-Titanium-Storage/dp/B0CS5Z4GD3/ref=sr_1_9?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-9
+                              - generic [ref=e1164]:
+                                - generic [ref=e1165]: ₹98,999
+                                - generic [ref=e1166]: ₹98,999
+                              - generic [ref=e1167]: "M.R.P: ₹1,34,999"
+                              - generic [ref=e1168]:
+                                - text: "M.R.P:"
+                                - generic [ref=e1169]:
+                                  - generic [ref=e1170]: ₹1,34,999
+                                  - text: ₹1,34,999
+                            - text: (27% off)
+                          - generic [ref=e1174]:
+                            - generic [ref=e1175]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e1176]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e1177]:
+                          - generic [ref=e1181]: FREE delivery Thu, 20 Aug
+                          - generic "Only 1 left in stock." [ref=e1183]
+                        - generic [ref=e1197] [cursor=pointer]:
+                          - button "Add to cart" [ref=e1198]
+                          - generic [ref=e1199]: Add to cart
+                        - group "colours available" [ref=e1201]:
+                          - list [ref=e1202]:
+                            - generic [ref=e1203]:
+                              - listitem:
+                                - link "Titanium Violet":
+                                  - /url: /Samsung-Galaxy-Smartphone-Titanium-Storage/dp/B0CS5Z4GD3/ref=cs_sr_dp_1?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-9
+                            - generic [ref=e1206]:
+                              - listitem:
+                                - link "Titanium Black":
+                                  - /url: /Samsung-Galaxy-Smartphone-Titanium-Storage/dp/B0CS5Z3T4M/ref=cs_sr_dp_2?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-9
+          - generic [ref=e1213]:
+            - link "Sponsored ad from Samsung. \"Galaxy S25 Ultra - AI ProVisual Engine.\" Shop Samsung." [ref=e1214] [cursor=pointer]:
+              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMtu00AUhtVWQBtuVRZFCpsoSFkUphmP7YlTZCHbudQtdWqn6W0zmthTx9SxXc8kKVnkBXgR1kgsWME7ICEegQdArFGbgtSjs_il8_3n6D8Ff_Xn1z_f7xcfG0g63PX6fUfZ6xxVlqTNjXOWRFfkqC_ncRgNeoOXM4x8d3sjNC-OpxM8C3dPxP5MCeT0XYRd7yFS8Nai4dlyzxysGq3DnZZn94rPCg8Cxi9EmhUf9R2vZXU7jn3WapY-LBVe3E4IZzT3hyRjuZ_GVDASJXGUMDIQ58U1OqKzNNmKktJzPgB-TDmPfLCwgAUIMqlyjyXEdjZVPgBiyEYsAH4ax8wXUZqACQK3t4BP84CDjEaJYDnw00SwRFRwYQmuf_v18fePL83Sk3_sYnvlKYIQYoylBkINrEhoxXa87RXrwNrsFl83TcPK2jaoG3PzclGhMTfdFDfVkXG35mY4N925adyIsLRuha2rzu7ENyKLZp6io8_LhU_LQyEyvl2rTafTrf_xa1ykOeO1jIasZmoSRrJVBwo22kBBDRmYddgE7ZbakqGEzbYsv7kxkJyd6z2TGFCFsoYU5Bkn9oHZ8LCj9YABZShpsopg91Q9Rg527XqnmgUkD0gWD4NcF9Uhp8TPSRTosBpnhPIo4boJm709Z886PXl1I9829l1tIR33WGtfk5djlr_XOR3xcRKWOVLL41jktKyG5VE6iGJ2DfE4Ffrdh1d5kBEakDBPx5kuQyhhTYUakhRZVqqRTjNepdexLCu4mIQ73WDyF3ts5bI&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FB81623C7-46AF-4293-B70D-FE5E3016BF33%3Fstore_ref%3DSB_A05038242RAXIPB9R6N8S-A030183520OY5W2N6QI7G%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0DSKNKCYX%2CB0DSKL9MQ8%2CB0DSKNQW8F%26lp_query%3Dsamsung%20s25%20ultra%205g%20mobile%26lp_slot%3Ddesktop-inline%26sdp_ad_group%3D300168508214334%26i%3Daps%26aref%3DCCdkvgHOdv&ref_=sbx__sbtcd2_bkgd&pd_rd_w=nBcaU&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=ISoMI&pd_rd_r=2f0d8821-cc9a-4104-b4b3-1b7df956bd3a
+            - generic [ref=e1215]:
+              - generic [ref=e1217]:
+                - link "Samsung" [ref=e1219] [cursor=pointer]:
+                  - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMtu00AUhtVWQBtuVRZFCpsoSFkUphmP7YlTZCHbudQtdWqn6W0zmthTx9SxXc8kKVnkBXgR1kgsWME7ICEegQdArFGbgtSjs_il8_3n6D8Ff_Xn1z_f7xcfG0g63PX6fUfZ6xxVlqTNjXOWRFfkqC_ncRgNeoOXM4x8d3sjNC-OpxM8C3dPxP5MCeT0XYRd7yFS8Nai4dlyzxysGq3DnZZn94rPCg8Cxi9EmhUf9R2vZXU7jn3WapY-LBVe3E4IZzT3hyRjuZ_GVDASJXGUMDIQ58U1OqKzNNmKktJzPgB-TDmPfLCwgAUIMqlyjyXEdjZVPgBiyEYsAH4ax8wXUZqACQK3t4BP84CDjEaJYDnw00SwRFRwYQmuf_v18fePL83Sk3_sYnvlKYIQYoylBkINrEhoxXa87RXrwNrsFl83TcPK2jaoG3PzclGhMTfdFDfVkXG35mY4N925adyIsLRuha2rzu7ENyKLZp6io8_LhU_LQyEyvl2rTafTrf_xa1ykOeO1jIasZmoSRrJVBwo22kBBDRmYddgE7ZbakqGEzbYsv7kxkJyd6z2TGFCFsoYU5Bkn9oHZ8LCj9YABZShpsopg91Q9Rg527XqnmgUkD0gWD4NcF9Uhp8TPSRTosBpnhPIo4boJm709Z886PXl1I9829l1tIR33WGtfk5djlr_XOR3xcRKWOVLL41jktKyG5VE6iGJ2DfE4Ffrdh1d5kBEakDBPx5kuQyhhTYUakhRZVqqRTjNepdexLCu4mIQ73WDyF3ts5bI&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FB81623C7-46AF-4293-B70D-FE5E3016BF33%3Fstore_ref%3DSB_A05038242RAXIPB9R6N8S-A030183520OY5W2N6QI7G%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0DSKNKCYX%2CB0DSKL9MQ8%2CB0DSKNQW8F%26lp_query%3Dsamsung%20s25%20ultra%205g%20mobile%26lp_slot%3Ddesktop-inline%26sdp_ad_group%3D300168508214334%26i%3Daps%26aref%3DCCdkvgHOdv&ref_=sbx__sbtcd2_logo&pd_rd_w=nBcaU&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=ISoMI&pd_rd_r=2f0d8821-cc9a-4104-b4b3-1b7df956bd3a
+                  - img "Samsung" [ref=e1221]
+                - generic [ref=e1223]:
+                  - link "Galaxy S25 Ultra - AI ProVisual Engine" [ref=e1224] [cursor=pointer]:
+                    - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMtu00AUhtVWQBtuVRZFCpsoSFkUphmP7YlTZCHbudQtdWqn6W0zmthTx9SxXc8kKVnkBXgR1kgsWME7ICEegQdArFGbgtSjs_il8_3n6D8Ff_Xn1z_f7xcfG0g63PX6fUfZ6xxVlqTNjXOWRFfkqC_ncRgNeoOXM4x8d3sjNC-OpxM8C3dPxP5MCeT0XYRd7yFS8Nai4dlyzxysGq3DnZZn94rPCg8Cxi9EmhUf9R2vZXU7jn3WapY-LBVe3E4IZzT3hyRjuZ_GVDASJXGUMDIQ58U1OqKzNNmKktJzPgB-TDmPfLCwgAUIMqlyjyXEdjZVPgBiyEYsAH4ax8wXUZqACQK3t4BP84CDjEaJYDnw00SwRFRwYQmuf_v18fePL83Sk3_sYnvlKYIQYoylBkINrEhoxXa87RXrwNrsFl83TcPK2jaoG3PzclGhMTfdFDfVkXG35mY4N925adyIsLRuha2rzu7ENyKLZp6io8_LhU_LQyEyvl2rTafTrf_xa1ykOeO1jIasZmoSRrJVBwo22kBBDRmYddgE7ZbakqGEzbYsv7kxkJyd6z2TGFCFsoYU5Bkn9oHZ8LCj9YABZShpsopg91Q9Rg527XqnmgUkD0gWD4NcF9Uhp8TPSRTosBpnhPIo4boJm709Z886PXl1I9829l1tIR33WGtfk5djlr_XOR3xcRKWOVLL41jktKyG5VE6iGJ2DfE4Ffrdh1d5kBEakDBPx5kuQyhhTYUakhRZVqqRTjNepdexLCu4mIQ73WDyF3ts5bI&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FB81623C7-46AF-4293-B70D-FE5E3016BF33%3Fstore_ref%3DSB_A05038242RAXIPB9R6N8S-A030183520OY5W2N6QI7G%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0DSKNKCYX%2CB0DSKL9MQ8%2CB0DSKNQW8F%26lp_query%3Dsamsung%20s25%20ultra%205g%20mobile%26lp_slot%3Ddesktop-inline%26sdp_ad_group%3D300168508214334%26i%3Daps%26aref%3DCCdkvgHOdv&ref_=sbx__sbtcd2_hl&pd_rd_w=nBcaU&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=ISoMI&pd_rd_r=2f0d8821-cc9a-4104-b4b3-1b7df956bd3a
+                    - generic [ref=e1225]:
+                      - generic [ref=e1226]: Galaxy S25 Ultra - AI ProVisual Engine
+                      - generic [ref=e1227]: Galaxy S25 Ultra - AI ProVisual Engine
+                  - generic [ref=e1228]:
+                    - button "Leave feedback on Sponsored ad" [ref=e1232] [cursor=pointer]: Sponsored
+                    - generic [ref=e1234]: "|"
+                    - generic [ref=e1235]: Top 10 best-selling brand in this category
+                    - generic [ref=e1236]: "|"
+                    - link "Shop Samsung" [ref=e1238] [cursor=pointer]:
+                      - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMtu00AUhtVWQBtuVRZFCpsoSFkUphmP7YlTZCHbudQtdWqn6W0zmthTx9SxXc8kKVnkBXgR1kgsWME7ICEegQdArFGbgtSjs_il8_3n6D8Ff_Xn1z_f7xcfG0g63PX6fUfZ6xxVlqTNjXOWRFfkqC_ncRgNeoOXM4x8d3sjNC-OpxM8C3dPxP5MCeT0XYRd7yFS8Nai4dlyzxysGq3DnZZn94rPCg8Cxi9EmhUf9R2vZXU7jn3WapY-LBVe3E4IZzT3hyRjuZ_GVDASJXGUMDIQ58U1OqKzNNmKktJzPgB-TDmPfLCwgAUIMqlyjyXEdjZVPgBiyEYsAH4ax8wXUZqACQK3t4BP84CDjEaJYDnw00SwRFRwYQmuf_v18fePL83Sk3_sYnvlKYIQYoylBkINrEhoxXa87RXrwNrsFl83TcPK2jaoG3PzclGhMTfdFDfVkXG35mY4N925adyIsLRuha2rzu7ENyKLZp6io8_LhU_LQyEyvl2rTafTrf_xa1ykOeO1jIasZmoSRrJVBwo22kBBDRmYddgE7ZbakqGEzbYsv7kxkJyd6z2TGFCFsoYU5Bkn9oHZ8LCj9YABZShpsopg91Q9Rg527XqnmgUkD0gWD4NcF9Uhp8TPSRTosBpnhPIo4boJm709Z886PXl1I9829l1tIR33WGtfk5djlr_XOR3xcRKWOVLL41jktKyG5VE6iGJ2DfE4Ffrdh1d5kBEakDBPx5kuQyhhTYUakhRZVqqRTjNepdexLCu4mIQ73WDyF3ts5bI&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FB81623C7-46AF-4293-B70D-FE5E3016BF33%3Fstore_ref%3DSB_A05038242RAXIPB9R6N8S-A030183520OY5W2N6QI7G%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0DSKNKCYX%2CB0DSKL9MQ8%2CB0DSKNQW8F%26lp_query%3Dsamsung%20s25%20ultra%205g%20mobile%26lp_slot%3Ddesktop-inline%26sdp_ad_group%3D300168508214334%26i%3Daps%26aref%3DCCdkvgHOdv&ref_=sbx__sbtcd2_cta&pd_rd_w=nBcaU&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=ISoMI&pd_rd_r=2f0d8821-cc9a-4104-b4b3-1b7df956bd3a
+                      - generic [ref=e1241]:
+                        - text: Shop
+                        - generic [ref=e1242]:
+                          - text: Samsung
+                          - img [ref=e1243]
+              - group [ref=e1246]:
+                - group [ref=e1250]:
+                  - list [ref=e1251]:
+                    - listitem [ref=e1252]:
+                      - generic [ref=e1254]:
+                        - link [ref=e1255] [cursor=pointer]:
+                          - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVj81u00AUhRUqoIS_yosihV2Qsgia2OO4kybIQrYT0iTCIU5TSjfWeGbsDHHsqWeUVFnkBVgi8Qy8Ait4ByTEI_AAiDUSKUgc3cWRznfv1SmT_e-ff329pd13THg6DGYz3xr1z6olWD-MWcavwrNZs0gTHk2jpxtkkknnMHEXr9crtEmG5-rlxqLN_C1Hk-CuaaHGboyLG1M32nd6pye9YDDVHpVvUyYXKhfavZkf9Lxx3x9c9LqVd6Xyk-sklAwXZB4KVpA8xYqFPEt5xsJIxdodvMSbPGvwrPJYRoCkWEpOwG4F7EAgYPUmy8KBXz-SEVBztmQUkDxNGVE8z8DKBNe_AMEFlUBgnilWAJJnimWqisol4-DLj48_v33qVh78ZXfXqw9NwzAQQrBtmm1kQXNv4AedPe-VVx9rz7qu44kXA9Bytu7lTomzdSc56h4tnf-1dZOtO9m6zh-TVA68pHfVH66Iwz0sAss2P5TK70tzpYTs6Pp6vW78q68nQsdrnequ0Z2O_JH35vy5oGFBQ5HOaWGr2lzikBQhp7ZRu-TUhq1jhGDrGKKaLGwIIGjH1GKIIGDETRNYEEagjSMCaEzbLUoNgimtcRsLWcMFi23Po4tVcjKmq98pxrP_&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0DSKNKCYX%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1786617816%26sr%3D1-1-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DCCdkvgHOdv&ref_=sbx__sbtcd2_asin_0_bkgd&pd_rd_w=nBcaU&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=ISoMI&pd_rd_r=2f0d8821-cc9a-4104-b4b3-1b7df956bd3a
+                        - link "Samsung Galaxy S25 Ultra 5G AI Smartphone (Titanium Silverblue, 12GB RAM, 256GB Storage), 200MP Camera, S Pen Included, Long Battery Life" [ref=e1257] [cursor=pointer]:
+                          - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVj81u00AUhRUqoIS_yosihV2Qsgia2OO4kybIQrYT0iTCIU5TSjfWeGbsDHHsqWeUVFnkBVgi8Qy8Ait4ByTEI_AAiDUSKUgc3cWRznfv1SmT_e-ff329pd13THg6DGYz3xr1z6olWD-MWcavwrNZs0gTHk2jpxtkkknnMHEXr9crtEmG5-rlxqLN_C1Hk-CuaaHGboyLG1M32nd6pye9YDDVHpVvUyYXKhfavZkf9Lxx3x9c9LqVd6Xyk-sklAwXZB4KVpA8xYqFPEt5xsJIxdodvMSbPGvwrPJYRoCkWEpOwG4F7EAgYPUmy8KBXz-SEVBztmQUkDxNGVE8z8DKBNe_AMEFlUBgnilWAJJnimWqisol4-DLj48_v33qVh78ZXfXqw9NwzAQQrBtmm1kQXNv4AedPe-VVx9rz7qu44kXA9Bytu7lTomzdSc56h4tnf-1dZOtO9m6zh-TVA68pHfVH66Iwz0sAss2P5TK70tzpYTs6Pp6vW78q68nQsdrnequ0Z2O_JH35vy5oGFBQ5HOaWGr2lzikBQhp7ZRu-TUhq1jhGDrGKKaLGwIIGjH1GKIIGDETRNYEEagjSMCaEzbLUoNgimtcRsLWcMFi23Po4tVcjKmq98pxrP_&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0DSKNKCYX%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1786617816%26sr%3D1-1-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DCCdkvgHOdv&ref_=sbx__sbtcd2_asin_0_img&pd_rd_w=nBcaU&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=ISoMI&pd_rd_r=2f0d8821-cc9a-4104-b4b3-1b7df956bd3a
+                          - img "Samsung Galaxy S25 Ultra 5G AI Smartphone (Titanium Silverblue, 12GB RAM, 256GB Storage), 200MP Camera, S Pen Included, Long Battery Life" [ref=e1260]
+                        - generic [ref=e1261]:
+                          - link [ref=e1262] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVj81u00AUhRUqoIS_yosihV2Qsgia2OO4kybIQrYT0iTCIU5TSjfWeGbsDHHsqWeUVFnkBVgi8Qy8Ait4ByTEI_AAiDUSKUgc3cWRznfv1SmT_e-ff329pd13THg6DGYz3xr1z6olWD-MWcavwrNZs0gTHk2jpxtkkknnMHEXr9crtEmG5-rlxqLN_C1Hk-CuaaHGboyLG1M32nd6pye9YDDVHpVvUyYXKhfavZkf9Lxx3x9c9LqVd6Xyk-sklAwXZB4KVpA8xYqFPEt5xsJIxdodvMSbPGvwrPJYRoCkWEpOwG4F7EAgYPUmy8KBXz-SEVBztmQUkDxNGVE8z8DKBNe_AMEFlUBgnilWAJJnimWqisol4-DLj48_v33qVh78ZXfXqw9NwzAQQrBtmm1kQXNv4AedPe-VVx9rz7qu44kXA9Bytu7lTomzdSc56h4tnf-1dZOtO9m6zh-TVA68pHfVH66Iwz0sAss2P5TK70tzpYTs6Pp6vW78q68nQsdrnequ0Z2O_JH35vy5oGFBQ5HOaWGr2lzikBQhp7ZRu-TUhq1jhGDrGKKaLGwIIGjH1GKIIGDETRNYEEagjSMCaEzbLUoNgimtcRsLWcMFi23Po4tVcjKmq98pxrP_&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0DSKNKCYX%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1786617816%26sr%3D1-1-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DCCdkvgHOdv&ref_=sbx__sbtcd2_asin_0_bkgd&pd_rd_w=nBcaU&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=ISoMI&pd_rd_r=2f0d8821-cc9a-4104-b4b3-1b7df956bd3a
+                          - link "Samsung Galaxy S25 Ultra 5G AI Smartphone (Titanium Silverblue, 12GB RAM, 256GB Storage), 200MP Camera, S Pen Included, Long Battery Life" [ref=e1264] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVj81u00AUhRUqoIS_yosihV2Qsgia2OO4kybIQrYT0iTCIU5TSjfWeGbsDHHsqWeUVFnkBVgi8Qy8Ait4ByTEI_AAiDUSKUgc3cWRznfv1SmT_e-ff329pd13THg6DGYz3xr1z6olWD-MWcavwrNZs0gTHk2jpxtkkknnMHEXr9crtEmG5-rlxqLN_C1Hk-CuaaHGboyLG1M32nd6pye9YDDVHpVvUyYXKhfavZkf9Lxx3x9c9LqVd6Xyk-sklAwXZB4KVpA8xYqFPEt5xsJIxdodvMSbPGvwrPJYRoCkWEpOwG4F7EAgYPUmy8KBXz-SEVBztmQUkDxNGVE8z8DKBNe_AMEFlUBgnilWAJJnimWqisol4-DLj48_v33qVh78ZXfXqw9NwzAQQrBtmm1kQXNv4AedPe-VVx9rz7qu44kXA9Bytu7lTomzdSc56h4tnf-1dZOtO9m6zh-TVA68pHfVH66Iwz0sAss2P5TK70tzpYTs6Pp6vW78q68nQsdrnequ0Z2O_JH35vy5oGFBQ5HOaWGr2lzikBQhp7ZRu-TUhq1jhGDrGKKaLGwIIGjH1GKIIGDETRNYEEagjSMCaEzbLUoNgimtcRsLWcMFi23Po4tVcjKmq98pxrP_&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0DSKNKCYX%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1786617816%26sr%3D1-1-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DCCdkvgHOdv&ref_=sbx__sbtcd2_asin_0_title&pd_rd_w=nBcaU&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=ISoMI&pd_rd_r=2f0d8821-cc9a-4104-b4b3-1b7df956bd3a
+                            - generic [ref=e1265]:
+                              - generic [ref=e1266]: Samsung Galaxy S25 Ultra 5G AI Smartphone (Titanium Silverblue, 12GB RAM, 256GB Storage), 200MP Camera, S Pen Included, Long Battery Life
+                              - generic [ref=e1267]: Samsung Galaxy S25 Ultra 5G AI Smartphone (Titanium Silverblue, 12GB RAM, 256GB Storage), 200MP Camera, S Pen Included, Long Battery Life
+                          - link "Rated 4.4 out of 5 stars by 1722 reviews. Go to review section." [ref=e1268] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVj81u00AUhRUqoIS_yosihV2Qsgia2OO4kybIQrYT0iTCIU5TSjfWeGbsDHHsqWeUVFnkBVgi8Qy8Ait4ByTEI_AAiDUSKUgc3cWRznfv1SmT_e-ff329pd13THg6DGYz3xr1z6olWD-MWcavwrNZs0gTHk2jpxtkkknnMHEXr9crtEmG5-rlxqLN_C1Hk-CuaaHGboyLG1M32nd6pye9YDDVHpVvUyYXKhfavZkf9Lxx3x9c9LqVd6Xyk-sklAwXZB4KVpA8xYqFPEt5xsJIxdodvMSbPGvwrPJYRoCkWEpOwG4F7EAgYPUmy8KBXz-SEVBztmQUkDxNGVE8z8DKBNe_AMEFlUBgnilWAJJnimWqisol4-DLj48_v33qVh78ZXfXqw9NwzAQQrBtmm1kQXNv4AedPe-VVx9rz7qu44kXA9Bytu7lTomzdSc56h4tnf-1dZOtO9m6zh-TVA68pHfVH66Iwz0sAss2P5TK70tzpYTs6Pp6vW78q68nQsdrnequ0Z2O_JH35vy5oGFBQ5HOaWGr2lzikBQhp7ZRu-TUhq1jhGDrGKKaLGwIIGjH1GKIIGDETRNYEEagjSMCaEzbLUoNgimtcRsLWcMFi23Po4tVcjKmq98pxrP_&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0DSKNKCYX%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1786617816%26sr%3D1-1-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DCCdkvgHOdv&ref_=sbx__sbtcd2_asin_0_rating&pd_rd_w=nBcaU&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=ISoMI&pd_rd_r=2f0d8821-cc9a-4104-b4b3-1b7df956bd3a#customerReviews
+                            - generic [ref=e1269]:
+                              - generic [ref=e1270]: "4.4"
+                              - generic [ref=e1272]: 4.4 out of 5 stars.
+                              - generic [ref=e1273]: 1,722
+                          - link "Limited time deal" [ref=e1275] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVj81u00AUhRUqoIS_yosihV2Qsgia2OO4kybIQrYT0iTCIU5TSjfWeGbsDHHsqWeUVFnkBVgi8Qy8Ait4ByTEI_AAiDUSKUgc3cWRznfv1SmT_e-ff329pd13THg6DGYz3xr1z6olWD-MWcavwrNZs0gTHk2jpxtkkknnMHEXr9crtEmG5-rlxqLN_C1Hk-CuaaHGboyLG1M32nd6pye9YDDVHpVvUyYXKhfavZkf9Lxx3x9c9LqVd6Xyk-sklAwXZB4KVpA8xYqFPEt5xsJIxdodvMSbPGvwrPJYRoCkWEpOwG4F7EAgYPUmy8KBXz-SEVBztmQUkDxNGVE8z8DKBNe_AMEFlUBgnilWAJJnimWqisol4-DLj48_v33qVh78ZXfXqw9NwzAQQrBtmm1kQXNv4AedPe-VVx9rz7qu44kXA9Bytu7lTomzdSc56h4tnf-1dZOtO9m6zh-TVA68pHfVH66Iwz0sAss2P5TK70tzpYTs6Pp6vW78q68nQsdrnequ0Z2O_JH35vy5oGFBQ5HOaWGr2lzikBQhp7ZRu-TUhq1jhGDrGKKaLGwIIGjH1GKIIGDETRNYEEagjSMCaEzbLUoNgimtcRsLWcMFi23Po4tVcjKmq98pxrP_&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0DSKNKCYX%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1786617816%26sr%3D1-1-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DCCdkvgHOdv&ref_=sbx__sbtcd2_asin_0_badge&pd_rd_w=nBcaU&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=ISoMI&pd_rd_r=2f0d8821-cc9a-4104-b4b3-1b7df956bd3a
+                            - generic [ref=e1278]: Limited time deal
+                          - link "-27% ₹94,999.00" [ref=e1280] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVj81u00AUhRUqoIS_yosihV2Qsgia2OO4kybIQrYT0iTCIU5TSjfWeGbsDHHsqWeUVFnkBVgi8Qy8Ait4ByTEI_AAiDUSKUgc3cWRznfv1SmT_e-ff329pd13THg6DGYz3xr1z6olWD-MWcavwrNZs0gTHk2jpxtkkknnMHEXr9crtEmG5-rlxqLN_C1Hk-CuaaHGboyLG1M32nd6pye9YDDVHpVvUyYXKhfavZkf9Lxx3x9c9LqVd6Xyk-sklAwXZB4KVpA8xYqFPEt5xsJIxdodvMSbPGvwrPJYRoCkWEpOwG4F7EAgYPUmy8KBXz-SEVBztmQUkDxNGVE8z8DKBNe_AMEFlUBgnilWAJJnimWqisol4-DLj48_v33qVh78ZXfXqw9NwzAQQrBtmm1kQXNv4AedPe-VVx9rz7qu44kXA9Bytu7lTomzdSc56h4tnf-1dZOtO9m6zh-TVA68pHfVH66Iwz0sAss2P5TK70tzpYTs6Pp6vW78q68nQsdrnequ0Z2O_JH35vy5oGFBQ5HOaWGr2lzikBQhp7ZRu-TUhq1jhGDrGKKaLGwIIGjH1GKIIGDETRNYEEagjSMCaEzbLUoNgimtcRsLWcMFi23Po4tVcjKmq98pxrP_&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0DSKNKCYX%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1786617816%26sr%3D1-1-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DCCdkvgHOdv&ref_=sbx__sbtcd2_asin_0_price&pd_rd_w=nBcaU&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=ISoMI&pd_rd_r=2f0d8821-cc9a-4104-b4b3-1b7df956bd3a
+                            - generic [ref=e1281]:
+                              - generic [ref=e1282]: "-27%"
+                              - generic [ref=e1283]:
+                                - generic [ref=e1284]: ₹94,999.00
+                                - generic [ref=e1285]:
+                                  - text: ₹
+                                  - generic [ref=e1286]:
+                                    - text: 94,999
+                                    - generic [ref=e1287]: .
+                                  - text: "00"
+                          - generic [ref=e1290]: "M.R.P: ₹1,29,999.00"
+                    - listitem [ref=e1291]:
+                      - generic [ref=e1293]:
+                        - link [ref=e1294] [cursor=pointer]:
+                          - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVj81u00AUhRUqoJi_KosihV2Qsgia2DNxJ3GQhWwnpElpQpymoG6s8czYGeLYU3uUVFnkBVgi8Qy8Ait4ByTEI_AAiDUSKUgc3cWRznfv1dHo_vfPv77eKt93EDwb-rPZyDzpn1dLsH4Y8VRcBeezZp7EIpyGTzcY0UnnMHYXr9crvImHb9TpxmTN7K3AE_8uMnFjN8bFjakb7ju9s-OeP5iWH2m3GS8WKpPle7OR3_PG_dHgotetvCtpT66ToOAkp_NA8pxmCVE8EGkiUh6EKirfIUuyydKGSCuPixDQhBSFoGC3AnYgkLB6k6fBYFQ_KkKg5nzJGaBZknCqRJaCFQLXvwAlOSuAJCJVPAc0SxVPVRVrJePgy4-PP7996lYe_GV316sPkWEYGGNoIWRhE6K9wcjv7HmvvPq4_KzrOp58MQAtZ-te7hQ7W3eS4e7R0vlfWzfeupOt6_wxceXAi3tX_eGKOsIj0jdt9KGkvS_NlZJFR9fX63XjX309ljpZ60x3je705KV1Omk_lyzIWSCTOcttVZsXJKB5IJht1C4Fs2GrjTFstSGuFbkNAQJWxEyOKQZG1ETAhDAEFgkpYBGzWowZlDBWEzaRRY3kPLI9jy1W8fGYrX4DFLizzg&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0DSKL9MQ8%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1786617816%26sr%3D1-2-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DCCdkvgHOdv&ref_=sbx__sbtcd2_asin_1_bkgd&pd_rd_w=nBcaU&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=ISoMI&pd_rd_r=2f0d8821-cc9a-4104-b4b3-1b7df956bd3a
+                        - link "Samsung Galaxy S25 Ultra 5G AI Smartphone (Titanium Whitesilver, 12GB RAM, 256GB Storage), 200MP Camera, S Pen Included, Long Battery Life" [ref=e1296] [cursor=pointer]:
+                          - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVj81u00AUhRUqoJi_KosihV2Qsgia2DNxJ3GQhWwnpElpQpymoG6s8czYGeLYU3uUVFnkBVgi8Qy8Ait4ByTEI_AAiDUSKUgc3cWRznfv1dHo_vfPv77eKt93EDwb-rPZyDzpn1dLsH4Y8VRcBeezZp7EIpyGTzcY0UnnMHYXr9crvImHb9TpxmTN7K3AE_8uMnFjN8bFjakb7ju9s-OeP5iWH2m3GS8WKpPle7OR3_PG_dHgotetvCtpT66ToOAkp_NA8pxmCVE8EGkiUh6EKirfIUuyydKGSCuPixDQhBSFoGC3AnYgkLB6k6fBYFQ_KkKg5nzJGaBZknCqRJaCFQLXvwAlOSuAJCJVPAc0SxVPVRVrJePgy4-PP7996lYe_GV316sPkWEYGGNoIWRhE6K9wcjv7HmvvPq4_KzrOp58MQAtZ-te7hQ7W3eS4e7R0vlfWzfeupOt6_wxceXAi3tX_eGKOsIj0jdt9KGkvS_NlZJFR9fX63XjX309ljpZ60x3je705KV1Omk_lyzIWSCTOcttVZsXJKB5IJht1C4Fs2GrjTFstSGuFbkNAQJWxEyOKQZG1ETAhDAEFgkpYBGzWowZlDBWEzaRRY3kPLI9jy1W8fGYrX4DFLizzg&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0DSKL9MQ8%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1786617816%26sr%3D1-2-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DCCdkvgHOdv&ref_=sbx__sbtcd2_asin_1_img&pd_rd_w=nBcaU&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=ISoMI&pd_rd_r=2f0d8821-cc9a-4104-b4b3-1b7df956bd3a
+                          - img "Samsung Galaxy S25 Ultra 5G AI Smartphone (Titanium Whitesilver, 12GB RAM, 256GB Storage), 200MP Camera, S Pen Included, Long Battery Life" [ref=e1299]
+                        - generic [ref=e1300]:
+                          - link [ref=e1301] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVj81u00AUhRUqoJi_KosihV2Qsgia2DNxJ3GQhWwnpElpQpymoG6s8czYGeLYU3uUVFnkBVgi8Qy8Ait4ByTEI_AAiDUSKUgc3cWRznfv1dHo_vfPv77eKt93EDwb-rPZyDzpn1dLsH4Y8VRcBeezZp7EIpyGTzcY0UnnMHYXr9crvImHb9TpxmTN7K3AE_8uMnFjN8bFjakb7ju9s-OeP5iWH2m3GS8WKpPle7OR3_PG_dHgotetvCtpT66ToOAkp_NA8pxmCVE8EGkiUh6EKirfIUuyydKGSCuPixDQhBSFoGC3AnYgkLB6k6fBYFQ_KkKg5nzJGaBZknCqRJaCFQLXvwAlOSuAJCJVPAc0SxVPVRVrJePgy4-PP7996lYe_GV316sPkWEYGGNoIWRhE6K9wcjv7HmvvPq4_KzrOp58MQAtZ-te7hQ7W3eS4e7R0vlfWzfeupOt6_wxceXAi3tX_eGKOsIj0jdt9KGkvS_NlZJFR9fX63XjX309ljpZ60x3je705KV1Omk_lyzIWSCTOcttVZsXJKB5IJht1C4Fs2GrjTFstSGuFbkNAQJWxEyOKQZG1ETAhDAEFgkpYBGzWowZlDBWEzaRRY3kPLI9jy1W8fGYrX4DFLizzg&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0DSKL9MQ8%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1786617816%26sr%3D1-2-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DCCdkvgHOdv&ref_=sbx__sbtcd2_asin_1_bkgd&pd_rd_w=nBcaU&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=ISoMI&pd_rd_r=2f0d8821-cc9a-4104-b4b3-1b7df956bd3a
+                          - link "Samsung Galaxy S25 Ultra 5G AI Smartphone (Titanium Whitesilver, 12GB RAM, 256GB Storage), 200MP Camera, S Pen Included, Long Battery Life" [ref=e1303] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVj81u00AUhRUqoJi_KosihV2Qsgia2DNxJ3GQhWwnpElpQpymoG6s8czYGeLYU3uUVFnkBVgi8Qy8Ait4ByTEI_AAiDUSKUgc3cWRznfv1dHo_vfPv77eKt93EDwb-rPZyDzpn1dLsH4Y8VRcBeezZp7EIpyGTzcY0UnnMHYXr9crvImHb9TpxmTN7K3AE_8uMnFjN8bFjakb7ju9s-OeP5iWH2m3GS8WKpPle7OR3_PG_dHgotetvCtpT66ToOAkp_NA8pxmCVE8EGkiUh6EKirfIUuyydKGSCuPixDQhBSFoGC3AnYgkLB6k6fBYFQ_KkKg5nzJGaBZknCqRJaCFQLXvwAlOSuAJCJVPAc0SxVPVRVrJePgy4-PP7996lYe_GV316sPkWEYGGNoIWRhE6K9wcjv7HmvvPq4_KzrOp58MQAtZ-te7hQ7W3eS4e7R0vlfWzfeupOt6_wxceXAi3tX_eGKOsIj0jdt9KGkvS_NlZJFR9fX63XjX309ljpZ60x3je705KV1Omk_lyzIWSCTOcttVZsXJKB5IJht1C4Fs2GrjTFstSGuFbkNAQJWxEyOKQZG1ETAhDAEFgkpYBGzWowZlDBWEzaRRY3kPLI9jy1W8fGYrX4DFLizzg&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0DSKL9MQ8%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1786617816%26sr%3D1-2-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DCCdkvgHOdv&ref_=sbx__sbtcd2_asin_1_title&pd_rd_w=nBcaU&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=ISoMI&pd_rd_r=2f0d8821-cc9a-4104-b4b3-1b7df956bd3a
+                            - generic [ref=e1304]:
+                              - generic [ref=e1305]: Samsung Galaxy S25 Ultra 5G AI Smartphone (Titanium Whitesilver, 12GB RAM, 256GB Storage), 200MP Camera, S Pen Included, Long Battery Life
+                              - generic [ref=e1306]: Samsung Galaxy S25 Ultra 5G AI Smartphone (Titanium Whitesilver, 12GB RAM, 256GB Storage), 200MP Camera, S Pen Included, Long Battery Life
+                          - link "Rated 4.4 out of 5 stars by 1722 reviews. Go to review section." [ref=e1307] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVj81u00AUhRUqoJi_KosihV2Qsgia2DNxJ3GQhWwnpElpQpymoG6s8czYGeLYU3uUVFnkBVgi8Qy8Ait4ByTEI_AAiDUSKUgc3cWRznfv1dHo_vfPv77eKt93EDwb-rPZyDzpn1dLsH4Y8VRcBeezZp7EIpyGTzcY0UnnMHYXr9crvImHb9TpxmTN7K3AE_8uMnFjN8bFjakb7ju9s-OeP5iWH2m3GS8WKpPle7OR3_PG_dHgotetvCtpT66ToOAkp_NA8pxmCVE8EGkiUh6EKirfIUuyydKGSCuPixDQhBSFoGC3AnYgkLB6k6fBYFQ_KkKg5nzJGaBZknCqRJaCFQLXvwAlOSuAJCJVPAc0SxVPVRVrJePgy4-PP7996lYe_GV316sPkWEYGGNoIWRhE6K9wcjv7HmvvPq4_KzrOp58MQAtZ-te7hQ7W3eS4e7R0vlfWzfeupOt6_wxceXAi3tX_eGKOsIj0jdt9KGkvS_NlZJFR9fX63XjX309ljpZ60x3je705KV1Omk_lyzIWSCTOcttVZsXJKB5IJht1C4Fs2GrjTFstSGuFbkNAQJWxEyOKQZG1ETAhDAEFgkpYBGzWowZlDBWEzaRRY3kPLI9jy1W8fGYrX4DFLizzg&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0DSKL9MQ8%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1786617816%26sr%3D1-2-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DCCdkvgHOdv&ref_=sbx__sbtcd2_asin_1_rating&pd_rd_w=nBcaU&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=ISoMI&pd_rd_r=2f0d8821-cc9a-4104-b4b3-1b7df956bd3a#customerReviews
+                            - generic [ref=e1308]:
+                              - generic [ref=e1309]: "4.4"
+                              - generic [ref=e1311]: 4.4 out of 5 stars.
+                              - generic [ref=e1312]: 1,722
+                          - link "Limited time deal" [ref=e1314] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVj81u00AUhRUqoJi_KosihV2Qsgia2DNxJ3GQhWwnpElpQpymoG6s8czYGeLYU3uUVFnkBVgi8Qy8Ait4ByTEI_AAiDUSKUgc3cWRznfv1dHo_vfPv77eKt93EDwb-rPZyDzpn1dLsH4Y8VRcBeezZp7EIpyGTzcY0UnnMHYXr9crvImHb9TpxmTN7K3AE_8uMnFjN8bFjakb7ju9s-OeP5iWH2m3GS8WKpPle7OR3_PG_dHgotetvCtpT66ToOAkp_NA8pxmCVE8EGkiUh6EKirfIUuyydKGSCuPixDQhBSFoGC3AnYgkLB6k6fBYFQ_KkKg5nzJGaBZknCqRJaCFQLXvwAlOSuAJCJVPAc0SxVPVRVrJePgy4-PP7996lYe_GV316sPkWEYGGNoIWRhE6K9wcjv7HmvvPq4_KzrOp58MQAtZ-te7hQ7W3eS4e7R0vlfWzfeupOt6_wxceXAi3tX_eGKOsIj0jdt9KGkvS_NlZJFR9fX63XjX309ljpZ60x3je705KV1Omk_lyzIWSCTOcttVZsXJKB5IJht1C4Fs2GrjTFstSGuFbkNAQJWxEyOKQZG1ETAhDAEFgkpYBGzWowZlDBWEzaRRY3kPLI9jy1W8fGYrX4DFLizzg&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0DSKL9MQ8%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1786617816%26sr%3D1-2-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DCCdkvgHOdv&ref_=sbx__sbtcd2_asin_1_badge&pd_rd_w=nBcaU&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=ISoMI&pd_rd_r=2f0d8821-cc9a-4104-b4b3-1b7df956bd3a
+                            - generic [ref=e1317]: Limited time deal
+                          - link "-27% ₹94,999.00" [ref=e1319] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVj81u00AUhRUqoJi_KosihV2Qsgia2DNxJ3GQhWwnpElpQpymoG6s8czYGeLYU3uUVFnkBVgi8Qy8Ait4ByTEI_AAiDUSKUgc3cWRznfv1dHo_vfPv77eKt93EDwb-rPZyDzpn1dLsH4Y8VRcBeezZp7EIpyGTzcY0UnnMHYXr9crvImHb9TpxmTN7K3AE_8uMnFjN8bFjakb7ju9s-OeP5iWH2m3GS8WKpPle7OR3_PG_dHgotetvCtpT66ToOAkp_NA8pxmCVE8EGkiUh6EKirfIUuyydKGSCuPixDQhBSFoGC3AnYgkLB6k6fBYFQ_KkKg5nzJGaBZknCqRJaCFQLXvwAlOSuAJCJVPAc0SxVPVRVrJePgy4-PP7996lYe_GV316sPkWEYGGNoIWRhE6K9wcjv7HmvvPq4_KzrOp58MQAtZ-te7hQ7W3eS4e7R0vlfWzfeupOt6_wxceXAi3tX_eGKOsIj0jdt9KGkvS_NlZJFR9fX63XjX309ljpZ60x3je705KV1Omk_lyzIWSCTOcttVZsXJKB5IJht1C4Fs2GrjTFstSGuFbkNAQJWxEyOKQZG1ETAhDAEFgkpYBGzWowZlDBWEzaRRY3kPLI9jy1W8fGYrX4DFLizzg&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0DSKL9MQ8%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1786617816%26sr%3D1-2-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DCCdkvgHOdv&ref_=sbx__sbtcd2_asin_1_price&pd_rd_w=nBcaU&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=ISoMI&pd_rd_r=2f0d8821-cc9a-4104-b4b3-1b7df956bd3a
+                            - generic [ref=e1320]:
+                              - generic [ref=e1321]: "-27%"
+                              - generic [ref=e1322]:
+                                - generic [ref=e1323]: ₹94,999.00
+                                - generic [ref=e1324]:
+                                  - text: ₹
+                                  - generic [ref=e1325]:
+                                    - text: 94,999
+                                    - generic [ref=e1326]: .
+                                  - text: "00"
+                          - generic [ref=e1329]: "M.R.P: ₹1,29,999.00"
+                    - listitem [ref=e1330]:
+                      - generic [ref=e1332]:
+                        - link [ref=e1333] [cursor=pointer]:
+                          - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVj81u00AUhRUqoIS_yosihV2Qsgia2OO4kx9kIdtJ06TCIU7Tom6s8czYGeLYU88oqbLIC7BE4hl4BVbwDkiIR-ABEGskUpA4uosjne_eq1Mm-98___p6R3vomPBsFMxmvnU6OK-WYP0wZhm_Ds9nzSJNeDSNnm-QSSbdw8RdXKxXaJOM3qhXG4s287ccTYL7poUauzEub03daN_pn530g-FUe1K-S5lcqFxoD2Z-0PfGA3942e9V3pXKz26SUDJckHkoWEHyFCsW8izlGQsjFWv38BJv8qzBs8pTGQGSYik5AbsVsAOBgNXbLAuHfv1IRkDN2ZJRQPI0ZUTxPAMrE9z8AgQXVAKBeaZYAUieKZapKiqXjIMvPz7-_PapV3n0l91drz42DcNACMGOaXaQBc29oR9097zXXn2svei5jieOh6DlbN2rnRJn605y1DtaOv9r6yZbd7J1nT8mqRx4Sf96MFoRh3tYBJZtfiiV35fmSgnZ1fX1et34V19PhI7XOtVdozc99ScX7eOXgoYFDUU6p4WtanOJQ1KEnNpG7YpTG7baCMFWG6KaLGwImqATU4shgoARN01gQRiBDo4IoDHttCg1CKa0xm0sZA0XLLY9jy5WycmYrn4DH8uz6A&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0DSKNQW8F%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1786617816%26sr%3D1-3-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DCCdkvgHOdv&ref_=sbx__sbtcd2_asin_2_bkgd&pd_rd_w=nBcaU&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=ISoMI&pd_rd_r=2f0d8821-cc9a-4104-b4b3-1b7df956bd3a
+                        - link "Samsung Galaxy S25 Ultra 5G AI Smartphone (Titanium Black, 12GB RAM, 256GB Storage), 200MP Camera, S Pen Included, Long Battery Life" [ref=e1335] [cursor=pointer]:
+                          - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVj81u00AUhRUqoIS_yosihV2Qsgia2OO4kx9kIdtJ06TCIU7Tom6s8czYGeLYU88oqbLIC7BE4hl4BVbwDkiIR-ABEGskUpA4uosjne_eq1Mm-98___p6R3vomPBsFMxmvnU6OK-WYP0wZhm_Ds9nzSJNeDSNnm-QSSbdw8RdXKxXaJOM3qhXG4s287ccTYL7poUauzEub03daN_pn530g-FUe1K-S5lcqFxoD2Z-0PfGA3942e9V3pXKz26SUDJckHkoWEHyFCsW8izlGQsjFWv38BJv8qzBs8pTGQGSYik5AbsVsAOBgNXbLAuHfv1IRkDN2ZJRQPI0ZUTxPAMrE9z8AgQXVAKBeaZYAUieKZapKiqXjIMvPz7-_PapV3n0l91drz42DcNACMGOaXaQBc29oR9097zXXn2svei5jieOh6DlbN2rnRJn605y1DtaOv9r6yZbd7J1nT8mqRx4Sf96MFoRh3tYBJZtfiiV35fmSgnZ1fX1et34V19PhI7XOtVdozc99ScX7eOXgoYFDUU6p4WtanOJQ1KEnNpG7YpTG7baCMFWG6KaLGwImqATU4shgoARN01gQRiBDo4IoDHttCg1CKa0xm0sZA0XLLY9jy5WycmYrn4DH8uz6A&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0DSKNQW8F%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1786617816%26sr%3D1-3-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DCCdkvgHOdv&ref_=sbx__sbtcd2_asin_2_img&pd_rd_w=nBcaU&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=ISoMI&pd_rd_r=2f0d8821-cc9a-4104-b4b3-1b7df956bd3a
+                          - img "Samsung Galaxy S25 Ultra 5G AI Smartphone (Titanium Black, 12GB RAM, 256GB Storage), 200MP Camera, S Pen Included, Long Battery Life" [ref=e1338]
+                        - generic [ref=e1339]:
+                          - link [ref=e1340] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVj81u00AUhRUqoIS_yosihV2Qsgia2OO4kx9kIdtJ06TCIU7Tom6s8czYGeLYU88oqbLIC7BE4hl4BVbwDkiIR-ABEGskUpA4uosjne_eq1Mm-98___p6R3vomPBsFMxmvnU6OK-WYP0wZhm_Ds9nzSJNeDSNnm-QSSbdw8RdXKxXaJOM3qhXG4s287ccTYL7poUauzEub03daN_pn530g-FUe1K-S5lcqFxoD2Z-0PfGA3942e9V3pXKz26SUDJckHkoWEHyFCsW8izlGQsjFWv38BJv8qzBs8pTGQGSYik5AbsVsAOBgNXbLAuHfv1IRkDN2ZJRQPI0ZUTxPAMrE9z8AgQXVAKBeaZYAUieKZapKiqXjIMvPz7-_PapV3n0l91drz42DcNACMGOaXaQBc29oR9097zXXn2svei5jieOh6DlbN2rnRJn605y1DtaOv9r6yZbd7J1nT8mqRx4Sf96MFoRh3tYBJZtfiiV35fmSgnZ1fX1et34V19PhI7XOtVdozc99ScX7eOXgoYFDUU6p4WtanOJQ1KEnNpG7YpTG7baCMFWG6KaLGwImqATU4shgoARN01gQRiBDo4IoDHttCg1CKa0xm0sZA0XLLY9jy5WycmYrn4DH8uz6A&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0DSKNQW8F%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1786617816%26sr%3D1-3-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DCCdkvgHOdv&ref_=sbx__sbtcd2_asin_2_bkgd&pd_rd_w=nBcaU&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=ISoMI&pd_rd_r=2f0d8821-cc9a-4104-b4b3-1b7df956bd3a
+                          - link "Samsung Galaxy S25 Ultra 5G AI Smartphone (Titanium Black, 12GB RAM, 256GB Storage), 200MP Camera, S Pen Included, Long Battery Life" [ref=e1342] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVj81u00AUhRUqoIS_yosihV2Qsgia2OO4kx9kIdtJ06TCIU7Tom6s8czYGeLYU88oqbLIC7BE4hl4BVbwDkiIR-ABEGskUpA4uosjne_eq1Mm-98___p6R3vomPBsFMxmvnU6OK-WYP0wZhm_Ds9nzSJNeDSNnm-QSSbdw8RdXKxXaJOM3qhXG4s287ccTYL7poUauzEub03daN_pn530g-FUe1K-S5lcqFxoD2Z-0PfGA3942e9V3pXKz26SUDJckHkoWEHyFCsW8izlGQsjFWv38BJv8qzBs8pTGQGSYik5AbsVsAOBgNXbLAuHfv1IRkDN2ZJRQPI0ZUTxPAMrE9z8AgQXVAKBeaZYAUieKZapKiqXjIMvPz7-_PapV3n0l91drz42DcNACMGOaXaQBc29oR9097zXXn2svei5jieOh6DlbN2rnRJn605y1DtaOv9r6yZbd7J1nT8mqRx4Sf96MFoRh3tYBJZtfiiV35fmSgnZ1fX1et34V19PhI7XOtVdozc99ScX7eOXgoYFDUU6p4WtanOJQ1KEnNpG7YpTG7baCMFWG6KaLGwImqATU4shgoARN01gQRiBDo4IoDHttCg1CKa0xm0sZA0XLLY9jy5WycmYrn4DH8uz6A&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0DSKNQW8F%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1786617816%26sr%3D1-3-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DCCdkvgHOdv&ref_=sbx__sbtcd2_asin_2_title&pd_rd_w=nBcaU&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=ISoMI&pd_rd_r=2f0d8821-cc9a-4104-b4b3-1b7df956bd3a
+                            - generic [ref=e1343]:
+                              - generic [ref=e1344]: Samsung Galaxy S25 Ultra 5G AI Smartphone (Titanium Black, 12GB RAM, 256GB Storage), 200MP Camera, S Pen Included, Long Battery Life
+                              - generic [ref=e1345]: Samsung Galaxy S25 Ultra 5G AI Smartphone (Titanium Black, 12GB RAM, 256GB Storage), 200MP Camera, S Pen Included, Long Battery Life
+                          - link "Rated 4.4 out of 5 stars by 269 reviews. Go to review section." [ref=e1346] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVj81u00AUhRUqoIS_yosihV2Qsgia2OO4kx9kIdtJ06TCIU7Tom6s8czYGeLYU88oqbLIC7BE4hl4BVbwDkiIR-ABEGskUpA4uosjne_eq1Mm-98___p6R3vomPBsFMxmvnU6OK-WYP0wZhm_Ds9nzSJNeDSNnm-QSSbdw8RdXKxXaJOM3qhXG4s287ccTYL7poUauzEub03daN_pn530g-FUe1K-S5lcqFxoD2Z-0PfGA3942e9V3pXKz26SUDJckHkoWEHyFCsW8izlGQsjFWv38BJv8qzBs8pTGQGSYik5AbsVsAOBgNXbLAuHfv1IRkDN2ZJRQPI0ZUTxPAMrE9z8AgQXVAKBeaZYAUieKZapKiqXjIMvPz7-_PapV3n0l91drz42DcNACMGOaXaQBc29oR9097zXXn2svei5jieOh6DlbN2rnRJn605y1DtaOv9r6yZbd7J1nT8mqRx4Sf96MFoRh3tYBJZtfiiV35fmSgnZ1fX1et34V19PhI7XOtVdozc99ScX7eOXgoYFDUU6p4WtanOJQ1KEnNpG7YpTG7baCMFWG6KaLGwImqATU4shgoARN01gQRiBDo4IoDHttCg1CKa0xm0sZA0XLLY9jy5WycmYrn4DH8uz6A&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0DSKNQW8F%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1786617816%26sr%3D1-3-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DCCdkvgHOdv&ref_=sbx__sbtcd2_asin_2_rating&pd_rd_w=nBcaU&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=ISoMI&pd_rd_r=2f0d8821-cc9a-4104-b4b3-1b7df956bd3a#customerReviews
+                            - generic [ref=e1347]:
+                              - generic [ref=e1348]: "4.4"
+                              - generic [ref=e1350]: 4.4 out of 5 stars.
+                              - generic [ref=e1351]: "269"
+                          - link "Limited time deal" [ref=e1353] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVj81u00AUhRUqoIS_yosihV2Qsgia2OO4kx9kIdtJ06TCIU7Tom6s8czYGeLYU88oqbLIC7BE4hl4BVbwDkiIR-ABEGskUpA4uosjne_eq1Mm-98___p6R3vomPBsFMxmvnU6OK-WYP0wZhm_Ds9nzSJNeDSNnm-QSSbdw8RdXKxXaJOM3qhXG4s287ccTYL7poUauzEub03daN_pn530g-FUe1K-S5lcqFxoD2Z-0PfGA3942e9V3pXKz26SUDJckHkoWEHyFCsW8izlGQsjFWv38BJv8qzBs8pTGQGSYik5AbsVsAOBgNXbLAuHfv1IRkDN2ZJRQPI0ZUTxPAMrE9z8AgQXVAKBeaZYAUieKZapKiqXjIMvPz7-_PapV3n0l91drz42DcNACMGOaXaQBc29oR9097zXXn2svei5jieOh6DlbN2rnRJn605y1DtaOv9r6yZbd7J1nT8mqRx4Sf96MFoRh3tYBJZtfiiV35fmSgnZ1fX1et34V19PhI7XOtVdozc99ScX7eOXgoYFDUU6p4WtanOJQ1KEnNpG7YpTG7baCMFWG6KaLGwImqATU4shgoARN01gQRiBDo4IoDHttCg1CKa0xm0sZA0XLLY9jy5WycmYrn4DH8uz6A&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0DSKNQW8F%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1786617816%26sr%3D1-3-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DCCdkvgHOdv&ref_=sbx__sbtcd2_asin_2_badge&pd_rd_w=nBcaU&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=ISoMI&pd_rd_r=2f0d8821-cc9a-4104-b4b3-1b7df956bd3a
+                            - generic [ref=e1356]: Limited time deal
+                          - link "-27% ₹94,999.00" [ref=e1358] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVj81u00AUhRUqoIS_yosihV2Qsgia2OO4kx9kIdtJ06TCIU7Tom6s8czYGeLYU88oqbLIC7BE4hl4BVbwDkiIR-ABEGskUpA4uosjne_eq1Mm-98___p6R3vomPBsFMxmvnU6OK-WYP0wZhm_Ds9nzSJNeDSNnm-QSSbdw8RdXKxXaJOM3qhXG4s287ccTYL7poUauzEub03daN_pn530g-FUe1K-S5lcqFxoD2Z-0PfGA3942e9V3pXKz26SUDJckHkoWEHyFCsW8izlGQsjFWv38BJv8qzBs8pTGQGSYik5AbsVsAOBgNXbLAuHfv1IRkDN2ZJRQPI0ZUTxPAMrE9z8AgQXVAKBeaZYAUieKZapKiqXjIMvPz7-_PapV3n0l91drz42DcNACMGOaXaQBc29oR9097zXXn2svei5jieOh6DlbN2rnRJn605y1DtaOv9r6yZbd7J1nT8mqRx4Sf96MFoRh3tYBJZtfiiV35fmSgnZ1fX1et34V19PhI7XOtVdozc99ScX7eOXgoYFDUU6p4WtanOJQ1KEnNpG7YpTG7baCMFWG6KaLGwImqATU4shgoARN01gQRiBDo4IoDHttCg1CKa0xm0sZA0XLLY9jy5WycmYrn4DH8uz6A&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0DSKNQW8F%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1786617816%26sr%3D1-3-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DCCdkvgHOdv&ref_=sbx__sbtcd2_asin_2_price&pd_rd_w=nBcaU&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=ISoMI&pd_rd_r=2f0d8821-cc9a-4104-b4b3-1b7df956bd3a
+                            - generic [ref=e1359]:
+                              - generic [ref=e1360]: "-27%"
+                              - generic [ref=e1361]:
+                                - generic [ref=e1362]: ₹94,999.00
+                                - generic [ref=e1363]:
+                                  - text: ₹
+                                  - generic [ref=e1364]:
+                                    - text: 94,999
+                                    - generic [ref=e1365]: .
+                                  - text: "00"
+                          - generic [ref=e1368]: "M.R.P: ₹1,29,999.00"
+          - generic [ref=e1370]:
+            - heading "More results" [level=2] [ref=e1374]
+            - generic:
+              - list:
+                - listitem [ref=e1375]:
+                  - generic [ref=e1381]:
+                    - link [ref=e1387] [cursor=pointer]:
+                      - /url: /Samsung-Moonlight-Storage-Upgrades-Lag-free/dp/B0G81TPT89/ref=sr_1_10?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-10
+                      - img [ref=e1389]
+                    - generic [ref=e1392]:
+                      - generic [ref=e1393]:
+                        - heading "Samsung" [level=2] [ref=e1396]
+                        - link "Galaxy M17 5G Mobile (Moonlight Silver, 6GB RAM, 128GB Storage) | 50MP OIS Triple Camera | Gorilla Glass Victus| IP54 | 6 Gen OS Upgrades | AI | Gemini Live | Lag-free Gaming | Without Charger" [ref=e1397] [cursor=pointer]:
+                          - /url: /Samsung-Moonlight-Storage-Upgrades-Lag-free/dp/B0G81TPT89/ref=sr_1_10?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-10
+                          - heading "Galaxy M17 5G Mobile (Moonlight Silver, 6GB RAM, 128GB Storage) | 50MP OIS Triple Camera | Gorilla Glass Victus| IP54 | 6 Gen OS Upgrades | AI | Gemini Live | Lag-free Gaming | Without Charger" [level=2] [ref=e1398]
+                      - generic [ref=e1399]:
+                        - generic [ref=e1400]:
+                          - text: "4.1"
+                          - button "4.1 out of 5 stars, rating details" [ref=e1402] [cursor=pointer]:
+                            - generic [ref=e1404]: 4.1 out of 5 stars
+                          - link "2,214 ratings" [ref=e1406] [cursor=pointer]:
+                            - /url: /Samsung-Moonlight-Storage-Upgrades-Lag-free/dp/B0G81TPT89/ref=sr_1_10?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-10#customerReviews
+                            - text: (2.2K)
+                        - generic [ref=e1407]: 3K+ bought in past month
+                      - generic [ref=e1410]:
+                        - generic [ref=e1411]:
+                          - generic [ref=e1413]:
+                            - generic [ref=e1414]: Price, product page
+                            - 'link "₹18,999 M.R.P: ₹23,999 M.R.P: ₹23,999" [ref=e1415] [cursor=pointer]':
+                              - /url: /Samsung-Moonlight-Storage-Upgrades-Lag-free/dp/B0G81TPT89/ref=sr_1_10?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-10
+                              - generic [ref=e1416]:
+                                - generic [ref=e1417]: ₹18,999
+                                - generic [ref=e1418]: ₹18,999
+                              - generic [ref=e1419]: "M.R.P: ₹23,999"
+                              - generic [ref=e1420]:
+                                - text: "M.R.P:"
+                                - generic [ref=e1421]:
+                                  - generic [ref=e1422]: ₹23,999
+                                  - text: ₹23,999
+                            - text: (21% off)
+                          - generic [ref=e1426]:
+                            - generic [ref=e1427]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e1428]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e1431]:
+                          - generic [ref=e1433]: FREE delivery Mon, 17 Aug
+                          - generic [ref=e1435]: Or fastest delivery Tomorrow 6 am - 10 am
+                        - generic [ref=e1449] [cursor=pointer]:
+                          - button "Add to cart" [ref=e1450]
+                          - generic [ref=e1451]: Add to cart
+                        - group "colours available" [ref=e1453]:
+                          - list [ref=e1454]:
+                            - generic [ref=e1455]:
+                              - listitem:
+                                - link "Moonlight Silver":
+                                  - /url: /Samsung-Moonlight-Storage-Upgrades-Lag-free/dp/B0G81TPT89/ref=cs_sr_dp_1?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-10
+                            - generic [ref=e1458]:
+                              - listitem:
+                                - link "Sapphire Black":
+                                  - /url: /Samsung-Moonlight-Storage-Upgrades-Lag-free/dp/B0G81P4MPG/ref=cs_sr_dp_2?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-10
+                - listitem [ref=e1463]:
+                  - generic [ref=e1469]:
+                    - link [ref=e1475] [cursor=pointer]:
+                      - /url: /Samsung-Creative-ProVisual-Customized-Processor/dp/B0GL8HZF8R/ref=sr_1_11?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-11
+                      - img [ref=e1477]
+                    - generic [ref=e1480]:
+                      - generic [ref=e1481]:
+                        - heading "Samsung" [level=2] [ref=e1484]
+                        - link "Galaxy S26 5G (Sky Blue, 12GB RAM, 256GB Storage), AI Phone, Photo Assist, Creative Studio, 50MP Camera with ProVisual Engine, Powerful Customized Processor and 4300mAh Battery" [ref=e1485] [cursor=pointer]:
+                          - /url: /Samsung-Creative-ProVisual-Customized-Processor/dp/B0GL8HZF8R/ref=sr_1_11?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-11
+                          - heading "Galaxy S26 5G (Sky Blue, 12GB RAM, 256GB Storage), AI Phone, Photo Assist, Creative Studio, 50MP Camera with ProVisual Engine, Powerful Customized Processor and 4300mAh Battery" [level=2] [ref=e1486]
+                      - generic [ref=e1487]:
+                        - generic [ref=e1488]:
+                          - text: "4.4"
+                          - button "4.4 out of 5 stars, rating details" [ref=e1490] [cursor=pointer]:
+                            - generic [ref=e1492]: 4.4 out of 5 stars
+                          - link "261 ratings" [ref=e1494] [cursor=pointer]:
+                            - /url: /Samsung-Creative-ProVisual-Customized-Processor/dp/B0GL8HZF8R/ref=sr_1_11?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-11#customerReviews
+                            - text: (261)
+                        - generic [ref=e1495]: 50+ bought in past month
+                      - generic [ref=e1498]:
+                        - generic [ref=e1499]:
+                          - link "Limited time deal" [ref=e1501] [cursor=pointer]:
+                            - /url: /deals
+                            - generic [ref=e1504]: Limited time deal
+                          - generic [ref=e1506]:
+                            - generic [ref=e1507]: Price, product page
+                            - 'link "₹79,999 M.R.P: ₹1,17,999 M.R.P: ₹1,17,999" [ref=e1508] [cursor=pointer]':
+                              - /url: /Samsung-Creative-ProVisual-Customized-Processor/dp/B0GL8HZF8R/ref=sr_1_11?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-11
+                              - generic [ref=e1509]:
+                                - generic [ref=e1510]: ₹79,999
+                                - generic [ref=e1511]: ₹79,999
+                              - generic [ref=e1512]: "M.R.P: ₹1,17,999"
+                              - generic [ref=e1513]:
+                                - text: "M.R.P:"
+                                - generic [ref=e1514]:
+                                  - generic [ref=e1515]: ₹1,17,999
+                                  - text: ₹1,17,999
+                            - text: (32% off)
+                          - generic [ref=e1519]:
+                            - generic [ref=e1520]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e1521]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e1526]: FREE delivery Mon, 17 Aug
+                        - generic [ref=e1540] [cursor=pointer]:
+                          - button "Add to cart" [ref=e1541]
+                          - generic [ref=e1542]: Add to cart
+                        - group "colours available" [ref=e1544]:
+                          - list [ref=e1545]:
+                            - generic [ref=e1546]:
+                              - listitem:
+                                - link "Sky Blue":
+                                  - /url: /Samsung-Creative-ProVisual-Customized-Processor/dp/B0GL8HZF8R/ref=cs_sr_dp_1?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-11
+                            - generic [ref=e1549]:
+                              - listitem:
+                                - link "Black":
+                                  - /url: /Samsung-Creative-ProVisual-Customized-Processor/dp/B0GL8GCFR9/ref=cs_sr_dp_2?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-11
+                            - generic [ref=e1552]:
+                              - listitem:
+                                - link "Cobalt Violet":
+                                  - /url: /Samsung-Creative-ProVisual-Customized-Processor/dp/B0GL873FSD/ref=cs_sr_dp_3?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-11
+                            - generic [ref=e1555]:
+                              - listitem:
+                                - link "White":
+                                  - /url: /Samsung-Creative-ProVisual-Customized-Processor/dp/B0GL8BYCVM/ref=cs_sr_dp_4?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-11
+                - listitem [ref=e1560]:
+                  - generic [ref=e1566]:
+                    - link [ref=e1572] [cursor=pointer]:
+                      - /url: /OnePlus-Snapdragon%C2%AE-7400mAh-Personalised-Game-Changing/dp/B0FZT1LXPZ/ref=sr_1_12?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-12
+                      - img [ref=e1574]
+                    - generic [ref=e1577]:
+                      - generic [ref=e1578]:
+                        - heading "OnePlus" [level=2] [ref=e1581]
+                        - link "15R | 12GB+256GB | Mint Breeze | World's First Snapdragon® 8 Gen 5 | 7400mAh Battery | Personalised AI | Game-Changing 165Hz Display | IP66 IP68 IP69 & IP69K | 4K 120fps Video" [ref=e1582] [cursor=pointer]:
+                          - /url: /OnePlus-Snapdragon%C2%AE-7400mAh-Personalised-Game-Changing/dp/B0FZT1LXPZ/ref=sr_1_12?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-12
+                          - heading "15R | 12GB+256GB | Mint Breeze | World's First Snapdragon® 8 Gen 5 | 7400mAh Battery | Personalised AI | Game-Changing 165Hz Display | IP66 IP68 IP69 & IP69K | 4K 120fps Video" [level=2] [ref=e1583]
+                      - generic [ref=e1584]:
+                        - generic [ref=e1585]:
+                          - text: "4.5"
+                          - button "4.5 out of 5 stars, rating details" [ref=e1587] [cursor=pointer]:
+                            - generic [ref=e1589]: 4.5 out of 5 stars
+                          - link "1,573 ratings" [ref=e1591] [cursor=pointer]:
+                            - /url: /OnePlus-Snapdragon%C2%AE-7400mAh-Personalised-Game-Changing/dp/B0FZT1LXPZ/ref=sr_1_12?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-12#customerReviews
+                            - text: (1.5K)
+                        - generic [ref=e1592]: 300+ bought in past month
+                      - generic [ref=e1595]:
+                        - generic [ref=e1596]:
+                          - generic [ref=e1598]:
+                            - generic [ref=e1599]: Price, product page
+                            - 'link "₹59,998 M.R.P: ₹61,999 M.R.P: ₹61,999" [ref=e1600] [cursor=pointer]':
+                              - /url: /OnePlus-Snapdragon%C2%AE-7400mAh-Personalised-Game-Changing/dp/B0FZT1LXPZ/ref=sr_1_12?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-12
+                              - generic [ref=e1601]:
+                                - generic [ref=e1602]: ₹59,998
+                                - generic [ref=e1603]: ₹59,998
+                              - generic [ref=e1604]: "M.R.P: ₹61,999"
+                              - generic [ref=e1605]:
+                                - text: "M.R.P:"
+                                - generic [ref=e1606]:
+                                  - generic [ref=e1607]: ₹61,999
+                                  - text: ₹61,999
+                            - text: (3% off)
+                          - generic [ref=e1611]:
+                            - generic [ref=e1612]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e1613]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e1616]:
+                          - generic [ref=e1618]: FREE delivery Sat, 15 Aug
+                          - generic [ref=e1620]: Or fastest delivery Tomorrow 6 am - 10 am
+                        - generic [ref=e1634] [cursor=pointer]:
+                          - button "Add to cart" [ref=e1635]
+                          - generic [ref=e1636]: Add to cart
+                        - group "colours available" [ref=e1638]:
+                          - list [ref=e1639]:
+                            - generic [ref=e1640]:
+                              - listitem:
+                                - link "Mint Breeze":
+                                  - /url: /OnePlus-Snapdragon%C2%AE-7400mAh-Personalised-Game-Changing/dp/B0FZT1LXPZ/ref=cs_sr_dp_1?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-12
+                            - generic [ref=e1643]:
+                              - listitem:
+                                - link "Charcoal Black":
+                                  - /url: /OnePlus-Snapdragon%C2%AE-7400mAh-Personalised-Game-Changing/dp/B0FZSWZZW2/ref=cs_sr_dp_2?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-12
+                            - generic [ref=e1646]:
+                              - listitem:
+                                - link "Electric Violet":
+                                  - /url: /OnePlus-Snapdragon%C2%AE-7400mAh-Personalised-Game-Changing/dp/B0FZT1D63F/ref=cs_sr_dp_3?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-12
+                - listitem [ref=e1651]:
+                  - generic [ref=e1657]:
+                    - link [ref=e1663] [cursor=pointer]:
+                      - /url: /OnePlus-Snapdragon%C2%AE-7300mAh-Personalised-Game-Changing/dp/B0FTRN7L8Q/ref=sr_1_13?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-13
+                      - img [ref=e1665]
+                    - generic [ref=e1668]:
+                      - generic [ref=e1669]:
+                        - heading "OnePlus" [level=2] [ref=e1672]
+                        - link "15 | 12GB+256GB | Sand Storm | India's First Snapdragon® 8 Elite Gen 5 | 7300mAh Battery | Personalised AI | Game-Changing 165Hz Display | Triple 50MP Camera with 4K 120fps Dolby Vision" [ref=e1673] [cursor=pointer]:
+                          - /url: /OnePlus-Snapdragon%C2%AE-7300mAh-Personalised-Game-Changing/dp/B0FTRN7L8Q/ref=sr_1_13?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-13
+                          - heading "15 | 12GB+256GB | Sand Storm | India's First Snapdragon® 8 Elite Gen 5 | 7300mAh Battery | Personalised AI | Game-Changing 165Hz Display | Triple 50MP Camera with 4K 120fps Dolby Vision" [level=2] [ref=e1674]
+                      - generic [ref=e1675]:
+                        - generic [ref=e1676]:
+                          - text: "4.6"
+                          - button "4.6 out of 5 stars, rating details" [ref=e1678] [cursor=pointer]:
+                            - generic [ref=e1680]: 4.6 out of 5 stars
+                          - link "758 ratings" [ref=e1682] [cursor=pointer]:
+                            - /url: /OnePlus-Snapdragon%C2%AE-7300mAh-Personalised-Game-Changing/dp/B0FTRN7L8Q/ref=sr_1_13?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-13#customerReviews
+                            - text: (758)
+                        - generic [ref=e1683]: 300+ bought in past month
+                      - generic [ref=e1686]:
+                        - generic [ref=e1687]:
+                          - generic [ref=e1689]:
+                            - generic [ref=e1690]: Price, product page
+                            - 'link "₹85,999 M.R.P: ₹89,999 M.R.P: ₹89,999" [ref=e1691] [cursor=pointer]':
+                              - /url: /OnePlus-Snapdragon%C2%AE-7300mAh-Personalised-Game-Changing/dp/B0FTRN7L8Q/ref=sr_1_13?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-13
+                              - generic [ref=e1692]:
+                                - generic [ref=e1693]: ₹85,999
+                                - generic [ref=e1694]: ₹85,999
+                              - generic [ref=e1695]: "M.R.P: ₹89,999"
+                              - generic [ref=e1696]:
+                                - text: "M.R.P:"
+                                - generic [ref=e1697]:
+                                  - generic [ref=e1698]: ₹89,999
+                                  - text: ₹89,999
+                            - text: (4% off)
+                          - generic [ref=e1702]:
+                            - generic [ref=e1703]: Save extra with No Cost EMI
+                            - generic [ref=e1704]: Save extra with No Cost EMI
+                        - generic [ref=e1707]:
+                          - generic [ref=e1709]: FREE delivery Sat, 15 Aug
+                          - generic [ref=e1711]: Or fastest delivery Tomorrow 6 am - 10 am
+                        - generic [ref=e1725] [cursor=pointer]:
+                          - button "Add to cart" [ref=e1726]
+                          - generic [ref=e1727]: Add to cart
+                        - group "colours available" [ref=e1729]:
+                          - list [ref=e1730]:
+                            - generic [ref=e1731]:
+                              - listitem:
+                                - link "Sand Storm":
+                                  - /url: /OnePlus-Snapdragon%C2%AE-7300mAh-Personalised-Game-Changing/dp/B0FTRN7L8Q/ref=cs_sr_dp_1?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-13
+                            - generic [ref=e1734]:
+                              - listitem:
+                                - link "Infinite Black":
+                                  - /url: /OnePlus-Snapdragon%C2%AE-7300mAh-Personalised-Game-Changing/dp/B0FTR5NGHJ/ref=cs_sr_dp_2?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-13
+                - listitem [ref=e1739]:
+                  - generic [ref=e1745]:
+                    - link [ref=e1751] [cursor=pointer]:
+                      - /url: /Samsung-Icyblue-Storage-Snapdragon-Display/dp/B0H2J3PRKV/ref=sr_1_14?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-14
+                      - img [ref=e1753]
+                    - generic [ref=e1756]:
+                      - generic [ref=e1757]:
+                        - heading "Samsung" [level=2] [ref=e1760]
+                        - link "Galaxy S25 5G (Icyblue, 12GB RAM, 256GB Storage) | Snapdragon 8 Elite for Galaxy | 50MP Triple Camera | 12MP Front Camera | 6.2\" Full HD+ Display | 4000mAh Battery" [ref=e1761] [cursor=pointer]:
+                          - /url: /Samsung-Icyblue-Storage-Snapdragon-Display/dp/B0H2J3PRKV/ref=sr_1_14?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-14
+                          - heading "Galaxy S25 5G (Icyblue, 12GB RAM, 256GB Storage) | Snapdragon 8 Elite for Galaxy | 50MP Triple Camera | 12MP Front Camera | 6.2\" Full HD+ Display | 4000mAh Battery" [level=2] [ref=e1762]
+                      - generic [ref=e1763]:
+                        - generic [ref=e1764]:
+                          - text: "3.6"
+                          - button "3.6 out of 5 stars, rating details" [ref=e1766] [cursor=pointer]:
+                            - generic [ref=e1768]: 3.6 out of 5 stars
+                          - link "4 ratings" [ref=e1770] [cursor=pointer]:
+                            - /url: /Samsung-Icyblue-Storage-Snapdragon-Display/dp/B0H2J3PRKV/ref=sr_1_14?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-14#customerReviews
+                            - text: (4)
+                        - generic [ref=e1771]: 200+ bought in past month
+                      - generic [ref=e1774]:
+                        - generic [ref=e1775]:
+                          - generic [ref=e1777]:
+                            - generic [ref=e1778]: Price, product page
+                            - 'link "₹65,899 M.R.P: ₹94,999 M.R.P: ₹94,999" [ref=e1779] [cursor=pointer]':
+                              - /url: /Samsung-Icyblue-Storage-Snapdragon-Display/dp/B0H2J3PRKV/ref=sr_1_14?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-14
+                              - generic [ref=e1780]:
+                                - generic [ref=e1781]: ₹65,899
+                                - generic [ref=e1782]: ₹65,899
+                              - generic [ref=e1783]: "M.R.P: ₹94,999"
+                              - generic [ref=e1784]:
+                                - text: "M.R.P:"
+                                - generic [ref=e1785]:
+                                  - generic [ref=e1786]: ₹94,999
+                                  - text: ₹94,999
+                            - text: (31% off)
+                          - generic [ref=e1790]:
+                            - generic [ref=e1791]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e1792]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e1797]: FREE delivery Sun, 23 Aug
+                        - generic [ref=e1811] [cursor=pointer]:
+                          - button "Add to cart" [ref=e1812]
+                          - generic [ref=e1813]: Add to cart
+                - listitem [ref=e1816]:
+                  - generic [ref=e1822]:
+                    - link [ref=e1828] [cursor=pointer]:
+                      - /url: /Samsung-Storage-Privacy-Creative-Snapdragon/dp/B0GL8FNY5G/ref=sr_1_15?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-15
+                      - img [ref=e1830]
+                    - generic [ref=e1833]:
+                      - generic [ref=e1834]:
+                        - heading "Samsung" [level=2] [ref=e1837]
+                        - link "Galaxy S26 Ultra 5G (Black, 12GB RAM, 256GB Storage) with Built-in Privacy Display, AI Phone, Photo Assist, Creative Studio, 200MP Camera, 5000mAh Battery and Snapdragon 8 Elite Gen 5" [ref=e1838] [cursor=pointer]:
+                          - /url: /Samsung-Storage-Privacy-Creative-Snapdragon/dp/B0GL8FNY5G/ref=sr_1_15?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-15
+                          - heading "Galaxy S26 Ultra 5G (Black, 12GB RAM, 256GB Storage) with Built-in Privacy Display, AI Phone, Photo Assist, Creative Studio, 200MP Camera, 5000mAh Battery and Snapdragon 8 Elite Gen 5" [level=2] [ref=e1839]
+                      - generic [ref=e1840]:
+                        - generic [ref=e1841]:
+                          - text: "4.5"
+                          - button "4.5 out of 5 stars, rating details" [ref=e1843] [cursor=pointer]:
+                            - generic [ref=e1845]: 4.5 out of 5 stars
+                          - link "178 ratings" [ref=e1847] [cursor=pointer]:
+                            - /url: /Samsung-Storage-Privacy-Creative-Snapdragon/dp/B0GL8FNY5G/ref=sr_1_15?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-15#customerReviews
+                            - text: (178)
+                        - generic [ref=e1848]: 100+ bought in past month
+                      - generic [ref=e1851]:
+                        - generic [ref=e1852]:
+                          - link "Limited time deal" [ref=e1854] [cursor=pointer]:
+                            - /url: /deals
+                            - generic [ref=e1857]: Limited time deal
+                          - generic [ref=e1859]:
+                            - generic [ref=e1860]: Price, product page
+                            - 'link "₹1,24,999 M.R.P: ₹1,69,999 M.R.P: ₹1,69,999" [ref=e1861] [cursor=pointer]':
+                              - /url: /Samsung-Storage-Privacy-Creative-Snapdragon/dp/B0GL8FNY5G/ref=sr_1_15?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-15
+                              - generic [ref=e1862]:
+                                - generic [ref=e1863]: ₹1,24,999
+                                - generic [ref=e1864]: ₹1,24,999
+                              - generic [ref=e1865]: "M.R.P: ₹1,69,999"
+                              - generic [ref=e1866]:
+                                - text: "M.R.P:"
+                                - generic [ref=e1867]:
+                                  - generic [ref=e1868]: ₹1,69,999
+                                  - text: ₹1,69,999
+                            - text: (26% off)
+                          - generic [ref=e1872]:
+                            - generic [ref=e1873]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e1874]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e1879]: FREE delivery Sat, 15 Aug
+                        - generic [ref=e1893] [cursor=pointer]:
+                          - button "Add to cart" [ref=e1894]
+                          - generic [ref=e1895]: Add to cart
+                        - group "colours available" [ref=e1897]:
+                          - list [ref=e1898]:
+                            - generic [ref=e1899]:
+                              - listitem:
+                                - link "Black":
+                                  - /url: /Samsung-Storage-Privacy-Creative-Snapdragon/dp/B0GL8FNY5G/ref=cs_sr_dp_1?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-15
+                            - generic [ref=e1902]:
+                              - listitem:
+                                - link "Cobalt Violet":
+                                  - /url: /Samsung-Storage-Privacy-Creative-Snapdragon/dp/B0GLGVG814/ref=cs_sr_dp_2?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-15
+                            - generic [ref=e1905]:
+                              - listitem:
+                                - link "Sky Blue":
+                                  - /url: /Samsung-Storage-Privacy-Creative-Snapdragon/dp/B0GLH9DPLD/ref=cs_sr_dp_3?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-15
+                            - generic [ref=e1908]:
+                              - listitem:
+                                - link "White":
+                                  - /url: /Samsung-Storage-Privacy-Creative-Snapdragon/dp/B0GLGYF3RD/ref=cs_sr_dp_4?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-15
+                - listitem [ref=e1913]:
+                  - generic [ref=e1919]:
+                    - link [ref=e1925] [cursor=pointer]:
+                      - /url: /Samsung-Creative-ProVisual-Customized-Processor/dp/B0GL8BF2X2/ref=sr_1_16?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-16
+                      - img [ref=e1927]
+                    - generic [ref=e1930]:
+                      - generic [ref=e1931]:
+                        - heading "Samsung" [level=2] [ref=e1934]
+                        - link "Galaxy S26 5G (Black, 12GB RAM, 256GB Storage), AI Phone, Photo Assist, Creative Studio, 50MP Camera with ProVisual Engine, Powerful Customized Processor and 4300mAh Battery" [ref=e1935] [cursor=pointer]:
+                          - /url: /Samsung-Creative-ProVisual-Customized-Processor/dp/B0GL8BF2X2/ref=sr_1_16?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-16
+                          - heading "Galaxy S26 5G (Black, 12GB RAM, 256GB Storage), AI Phone, Photo Assist, Creative Studio, 50MP Camera with ProVisual Engine, Powerful Customized Processor and 4300mAh Battery" [level=2] [ref=e1936]
+                      - generic [ref=e1937]:
+                        - generic [ref=e1938]:
+                          - text: "4.4"
+                          - button "4.4 out of 5 stars, rating details" [ref=e1940] [cursor=pointer]:
+                            - generic [ref=e1942]: 4.4 out of 5 stars
+                          - link "261 ratings" [ref=e1944] [cursor=pointer]:
+                            - /url: /Samsung-Creative-ProVisual-Customized-Processor/dp/B0GL8BF2X2/ref=sr_1_16?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-16#customerReviews
+                            - text: (261)
+                        - generic [ref=e1945]: 200+ bought in past month
+                      - generic [ref=e1948]:
+                        - generic [ref=e1949]:
+                          - link "Limited time deal" [ref=e1951] [cursor=pointer]:
+                            - /url: /deals
+                            - generic [ref=e1954]: Limited time deal
+                          - generic [ref=e1956]:
+                            - generic [ref=e1957]: Price, product page
+                            - 'link "₹79,999 M.R.P: ₹1,17,999 M.R.P: ₹1,17,999" [ref=e1958] [cursor=pointer]':
+                              - /url: /Samsung-Creative-ProVisual-Customized-Processor/dp/B0GL8BF2X2/ref=sr_1_16?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-16
+                              - generic [ref=e1959]:
+                                - generic [ref=e1960]: ₹79,999
+                                - generic [ref=e1961]: ₹79,999
+                              - generic [ref=e1962]: "M.R.P: ₹1,17,999"
+                              - generic [ref=e1963]:
+                                - text: "M.R.P:"
+                                - generic [ref=e1964]:
+                                  - generic [ref=e1965]: ₹1,17,999
+                                  - text: ₹1,17,999
+                            - text: (32% off)
+                          - generic [ref=e1969]:
+                            - generic [ref=e1970]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e1971]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e1974]:
+                          - generic [ref=e1976]: FREE delivery Sat, 15 Aug
+                          - generic [ref=e1978]: Or fastest delivery Tomorrow 6 am - 10 am
+                        - generic [ref=e1992] [cursor=pointer]:
+                          - button "Add to cart" [ref=e1993]
+                          - generic [ref=e1994]: Add to cart
+                        - group "colours available" [ref=e1996]:
+                          - list [ref=e1997]:
+                            - generic [ref=e1998]:
+                              - listitem:
+                                - link "Black":
+                                  - /url: /Samsung-Creative-ProVisual-Customized-Processor/dp/B0GL8BF2X2/ref=cs_sr_dp_1?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-16
+                            - generic [ref=e2001]:
+                              - listitem:
+                                - link "Cobalt Violet":
+                                  - /url: /Samsung-Creative-ProVisual-Customized-Processor/dp/B0GL873FSD/ref=cs_sr_dp_2?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-16
+                            - generic [ref=e2004]:
+                              - listitem:
+                                - link "Sky Blue":
+                                  - /url: /Samsung-Creative-ProVisual-Customized-Processor/dp/B0GL8LDFF4/ref=cs_sr_dp_3?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-16
+                            - generic [ref=e2007]:
+                              - listitem:
+                                - link "White":
+                                  - /url: /Samsung-Creative-ProVisual-Customized-Processor/dp/B0GL8BYCVM/ref=cs_sr_dp_4?dib=eyJ2IjoiMSJ9.U0ZkjU5sXGbqL2q1_t9GjwIEDRdrqb1tgrd-kn90XB2x4BvWADyaSTBI-9caw3JdamVv1mVHBDTW_E663UJ4c0GjbbORS9xrn8VJzyEjwJbGN7njU3zYKeTZkN1TU6WgDQPpOtmO2RPHHcW62frHVeM8-ncEvUHGK_KvYkEZCAYdnNWQlle5x-ZBBUDio62Nev78KIvPr85hIW-W9IfLGim5oW_GoMAJrUXzxZ8FRO8.QzO451lJGM3W70jDjEHjPfZWCtMkgqV4nmKXq3TQ3gk&dib_tag=se&keywords=samsung+s25+ultra+5g+mobile&qid=1786617815&sr=8-16
+          - generic [ref=e2019]:
+            - link "Sponsored video; click to navigate to featured product page. Verilux 4-in-1 USB-C Hub with 4K@30Hz HDMI, USB 3.0 100W PD for MacBook Air | USB-C Data Port and USB 3.0 Expansion, 20CM Cable for Convenient Desk Access" [ref=e2023] [cursor=pointer]:
+              - /url: https://aax-eu-zaz.amazon.in/x/c/JL9uPL2dU4vCeqQMcvOyXq8AAAGf-rhkLAoAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICDQvmev/clv1c_ek-wBPHXKrTWXmxht8lmKhIIsA0JG8T9NjHMT4dnG9toCs1Iqe4hwqw6LcU-04ylN2n7JlYJjZetgIrDuIkxlyLd1ya5HKnR0XJmvZkN5vQek3Bnueimkm8jrrEUpXAPgyhQKEYgawY1ggEYYYe2YFy1lM-EFlfjitTwmP8qD4YJRHN1zgFpGMZMSmJctcIdPNDaps23crvM4wTNF4pks2uFh3r0rkyEviTMjwHXydNcHVuukq1_5SwJeza2TgikwcxSoOSfULLjuG_huZ5LgTdqAUYB3Qm2zl0m7TRsmRnvXVNyrSiDAmAXiwIpODJYOswfOFuQJmvlq4N_VHoGF3QDW8gZsdZUoatnolEV7U49fY3DUw5g-vMdLN4B-0G8RCFpMlVuWIUdLmM0O1oZirhZeeZVaIXXKjIqiprioTo-1DRWNceqqeKigoNltAIrbQM1oIhcRWEfe6oToGleyDEUHa5pfkGpUPzW1PftQw8CE_VBQ0xBNGQwqjvaEVpcJ4lGh7avB5BT54E8VWnGaEfL_2oyeJqgddlJ4Up5oZgHLHgRFmJ51c_Pl0s37nsq1eXGirRgvp3bt-t9B57Too194syCWoWXEiEu1Bkqw5o1n88AIl5waVFzbU7zjZf9dJLLJa986cvIO2JYbNfFQ1nzC9ruZGkqKSLOEmi0s8IFy77fcYbhnBrYwB-0xWla9s2Fmq7I7cZQ4cuJcwuq9aIiEZhWOk4qEvNCDKf18x1csno9vsGDLnUSuJqvu3A9qi7Iu3DG0lt4bgJWETOYHbk_7OO9c3cnViwWhxs78TJCXi-PC1pJFxhd9_grfjg46V_eS42cvWzwtDDmzRT67DWUwpD8F2gpEiY4dSGlEDvfnbeUGlG9a60pOQlmLKPxjHFy7fCj1HEnYgW49M1hekGqdmixBeQUgCjDHxYUZ3lbFHctg83KWWvkBkj_AHAHU027H6zhdz4lerLhEvqf0i4X5rmHYJMqt7cS51y_8iQbRjpXmKFf3w0xBkksiVRu0H8UNOzJ5O_X4whOoJwtkvnEqnmQiU_h18oX1N9ge25kfChvFCtzWkPjveq5F5Txb2uts545X2TnWNDuL0YfH9P52F1_2MnpXFiPMlNiTK8WA9Afvh39vdaoGcuLgYfTUsXx_tCPVZODA2mBvdZ11zi06EQEZ0C2ZZEgMLc2SRjp-mGP8GOquLgB7kxaHqunLD5oCRceKkoDtY7b4Dph6VpNIIwoldC_CnwnNvsulMnmGvEBXfH0H945lruVhZSs9aadqh_-2g8d9hOYMXjzV3lJIIMZJh0_M_NWEzlXjJG29_3Tcrt5PdcAV1pwPF_Oi-PanNqilpsCUItfM15Sg5OYB1_Duzuel2R7eSvBn_FLLKCUxXplN3_JclD5M7zv7zF_wXBUnOJ_LMsl7unliIwhUk-0Wi5qqIHbrUiZtJnJGkaAARw3FqV8eLqvSSxW4bZ-wKa1oR93attLNuoMZAWO2mmEBHtxIaDlfzqqSZM2e8FWq4-WP-daIretaCJAKgLVkA2vqNF_MistLmihuO_H1RYcDSSMm1uXVEotRbOyVMRPpjvUnZonSA6bpQW6TlltlP9WdbM9DCSjkYDSuFoo2y0fstq-oEwQzeWwUUWpGLjhauhzgLjN3MAiFhGv66GEYsae0SNRJoGB7TyH1ywRMXoliS4ozomj8NU/https://www.amazon.in/dp/B0BVDLJCGQ?aref=OhjmUjOVdE&pd_rd_i=B0BVDLJCGQ&pf_rd_p=2a10787e-cd6a-4538-8307-70bc4d12c644&pd_rd_wg=mJ7BK&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_w=Q6lDD&pd_rd_r=15b9f375-9f5f-4bb1-a6bb-7910874ff668
+              - generic "Sponsored video; click to navigate to featured product page. Verilux 4-in-1 USB-C Hub with 4K@30Hz HDMI, USB 3.0 100W PD for MacBook Air | USB-C Data Port and USB 3.0 Expansion, 20CM Cable for Convenient Desk Access" [ref=e2024]
+            - generic [ref=e2032]:
+              - link [ref=e2038] [cursor=pointer]:
+                - /url: https://aax-eu-zaz.amazon.in/x/c/JL9uPL2dU4vCeqQMcvOyXq8AAAGf-rhkLAoAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICDQvmev/clv1c_ek-wBPHXKrTWXmxht8lmKhIIsA0JG8T9NjHMT4dnG9toCs1Iqe4hwqw6LcU-04ylN2n7JlYJjZetgIrDuIkxlyLd1ya5HKnR0XJmvZkN5vQek3Bnueimkm8jrrEUpXAPgyhQKEYgawY1ggEYYYe2YFy1lM-EFlfjitTwmP8qD4YJRHN1zgFpGMZMSmJctcIdPNDaps23crvM4wTNF4pks2uFh3r0rkyEviTMjwHXydNcHVuukq1_5SwJeza2TgikwcxSoOSfULLjuG_huZ5LgTdqAUYB3Qm2zl0m7TRsmRnvXVNyrSiDAmAXiwIpODJYOswfOFuQJmvlq4N_VHoGF3QDW8gZsdZUoatnolEV7U49fY3DUw5g-vMdLN4B-0G8RCFpMlVuWIUdLmM0O1oZirhZeeZVaIXXKjIqiprioTo-1DRWNceqqeKigoNltAIrbQM1oIhcRWEfe6oToGleyDEUHa5pfkGpUPzW1PftQw8CE_VBQ0xBNGQwqjvaEVpcJ4lGh7avB5BT54E8VWnGaEfL_2oyeJqgddlJ4Up5oZgHLHgRFmJ51c_Pl0s37nsq1eXGirRgvp3bt-t9B57Too194syCWoWXEiEu1Bkqw5o1n88AIl5waVFzbU7zjZf9dJLLJa986cvIO2JYbNfFQ1nzC9ruZGkqKSLOEmi0s8IFy77fcYbhnBrYwB-0xWla9s2Fmq7I7cZQ4cuJcwuq9aIiEZhWOk4qEvNCDKf18x1csno9vsGDLnUSuJqvu3A9qi7Iu3DG0lt4bgJWETOYHbk_7OO9c3cnViwWhxs78TJCXi-PC1pJFxhd9_grfjg46V_eS42cvWzwtDDmzRT67DWUwpD8F2gpEiY4dSGlEDvfnbeUGlG9a60pOQlmLKPxjHFy7fCj1HEnYgW49M1hekGqdmixBeQUgCjDHxYUZ3lbFHctg83KWWvkBkj_AHAHU027H6zhdz4lerLhEvqf0i4X5rmHYJMqt7cS51y_8iQbRjpXmKFf3w0xBkksiVRu0H8UNOzJ5O_X4whOoJwtkvnEqnmQiU_h18oX1N9ge25kfChvFCtzWkPjveq5F5Txb2uts545X2TnWNDuL0YfH9P52F1_2MnpXFiPMlNiTK8WA9Afvh39vdaoGcuLgYfTUsXx_tCPVZODA2mBvdZ11zi06EQEZ0C2ZZEgMLc2SRjp-mGP8GOquLgB7kxaHqunLD5oCRceKkoDtY7b4Dph6VpNIIwoldC_CnwnNvsulMnmGvEBXfH0H945lruVhZSs9aadqh_-2g8d9hOYMXjzV3lJIIMZJh0_M_NWEzlXjJG29_3Tcrt5PdcAV1pwPF_Oi-PanNqilpsCUItfM15Sg5OYB1_Duzuel2R7eSvBn_FLLKCUxXplN3_JclD5M7zv7zF_wXBUnOJ_LMsl7unliIwhUk-0Wi5qqIHbrUiZtJnJGkaAARw3FqV8eLqvSSxW4bZ-wKa1oR93attLNuoMZAWO2mmEBHtxIaDlfzqqSZM2e8FWq4-WP-daIretaCJAKgLVkA2vqNF_MistLmihuO_H1RYcDSSMm1uXVEotRbOyVMRPpjvUnZonSA6bpQW6TlltlP9WdbM9DCSjkYDSuFoo2y0fstq-oEwQzeWwUUWpGLjhauhzgLjN3MAiFhGv66GEYsae0SNRJoGB7TyH1ywRMXoliS4ozomj8NU/https://www.amazon.in/Verilux-USB-C-30Hz-HDMI-MacBook/dp/B0BVDLJCGQ/ref=sxbs_sbv_search_btf?aref=OhjmUjOVdE&content-id=amzn1.sym.2a10787e-cd6a-4538-8307-70bc4d12c644%3Aamzn1.sym.2a10787e-cd6a-4538-8307-70bc4d12c644&cv_ct_cx=samsung+s25+ultra+5g+mobile&keywords=samsung+s25+ultra+5g+mobile&pd_rd_i=B0BVDLJCGQ&pd_rd_r=15b9f375-9f5f-4bb1-a6bb-7910874ff668&pd_rd_w=Q6lDD&pd_rd_wg=mJ7BK&pf_rd_p=2a10787e-cd6a-4538-8307-70bc4d12c644&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&qid=1786617815&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=1-1-f1821008-9dea-4812-b2b6-4a6e4a4f2d55
+                - img [ref=e2040]
+              - generic [ref=e2043]:
+                - generic [ref=e2044]:
+                  - generic [ref=e2047] [cursor=pointer]: Sponsored
+                  - link "Verilux 4-in-1 USB-C Hub with 4K@30Hz HDMI, USB 3.0 100W PD for MacBook Air | USB-C Data Port and USB 3.0 Expansion, 20CM Cable for Convenient Desk Access" [ref=e2049] [cursor=pointer]:
+                    - /url: https://aax-eu-zaz.amazon.in/x/c/JL9uPL2dU4vCeqQMcvOyXq8AAAGf-rhkLAoAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICDQvmev/clv1c_ek-wBPHXKrTWXmxht8lmKhIIsA0JG8T9NjHMT4dnG9toCs1Iqe4hwqw6LcU-04ylN2n7JlYJjZetgIrDuIkxlyLd1ya5HKnR0XJmvZkN5vQek3Bnueimkm8jrrEUpXAPgyhQKEYgawY1ggEYYYe2YFy1lM-EFlfjitTwmP8qD4YJRHN1zgFpGMZMSmJctcIdPNDaps23crvM4wTNF4pks2uFh3r0rkyEviTMjwHXydNcHVuukq1_5SwJeza2TgikwcxSoOSfULLjuG_huZ5LgTdqAUYB3Qm2zl0m7TRsmRnvXVNyrSiDAmAXiwIpODJYOswfOFuQJmvlq4N_VHoGF3QDW8gZsdZUoatnolEV7U49fY3DUw5g-vMdLN4B-0G8RCFpMlVuWIUdLmM0O1oZirhZeeZVaIXXKjIqiprioTo-1DRWNceqqeKigoNltAIrbQM1oIhcRWEfe6oToGleyDEUHa5pfkGpUPzW1PftQw8CE_VBQ0xBNGQwqjvaEVpcJ4lGh7avB5BT54E8VWnGaEfL_2oyeJqgddlJ4Up5oZgHLHgRFmJ51c_Pl0s37nsq1eXGirRgvp3bt-t9B57Too194syCWoWXEiEu1Bkqw5o1n88AIl5waVFzbU7zjZf9dJLLJa986cvIO2JYbNfFQ1nzC9ruZGkqKSLOEmi0s8IFy77fcYbhnBrYwB-0xWla9s2Fmq7I7cZQ4cuJcwuq9aIiEZhWOk4qEvNCDKf18x1csno9vsGDLnUSuJqvu3A9qi7Iu3DG0lt4bgJWETOYHbk_7OO9c3cnViwWhxs78TJCXi-PC1pJFxhd9_grfjg46V_eS42cvWzwtDDmzRT67DWUwpD8F2gpEiY4dSGlEDvfnbeUGlG9a60pOQlmLKPxjHFy7fCj1HEnYgW49M1hekGqdmixBeQUgCjDHxYUZ3lbFHctg83KWWvkBkj_AHAHU027H6zhdz4lerLhEvqf0i4X5rmHYJMqt7cS51y_8iQbRjpXmKFf3w0xBkksiVRu0H8UNOzJ5O_X4whOoJwtkvnEqnmQiU_h18oX1N9ge25kfChvFCtzWkPjveq5F5Txb2uts545X2TnWNDuL0YfH9P52F1_2MnpXFiPMlNiTK8WA9Afvh39vdaoGcuLgYfTUsXx_tCPVZODA2mBvdZ11zi06EQEZ0C2ZZEgMLc2SRjp-mGP8GOquLgB7kxaHqunLD5oCRceKkoDtY7b4Dph6VpNIIwoldC_CnwnNvsulMnmGvEBXfH0H945lruVhZSs9aadqh_-2g8d9hOYMXjzV3lJIIMZJh0_M_NWEzlXjJG29_3Tcrt5PdcAV1pwPF_Oi-PanNqilpsCUItfM15Sg5OYB1_Duzuel2R7eSvBn_FLLKCUxXplN3_JclD5M7zv7zF_wXBUnOJ_LMsl7unliIwhUk-0Wi5qqIHbrUiZtJnJGkaAARw3FqV8eLqvSSxW4bZ-wKa1oR93attLNuoMZAWO2mmEBHtxIaDlfzqqSZM2e8FWq4-WP-daIretaCJAKgLVkA2vqNF_MistLmihuO_H1RYcDSSMm1uXVEotRbOyVMRPpjvUnZonSA6bpQW6TlltlP9WdbM9DCSjkYDSuFoo2y0fstq-oEwQzeWwUUWpGLjhauhzgLjN3MAiFhGv66GEYsae0SNRJoGB7TyH1ywRMXoliS4ozomj8NU/https://www.amazon.in/Verilux-USB-C-30Hz-HDMI-MacBook/dp/B0BVDLJCGQ/ref=sxbs_sbv_search_btf?aref=OhjmUjOVdE&content-id=amzn1.sym.2a10787e-cd6a-4538-8307-70bc4d12c644%3Aamzn1.sym.2a10787e-cd6a-4538-8307-70bc4d12c644&cv_ct_cx=samsung+s25+ultra+5g+mobile&keywords=samsung+s25+ultra+5g+mobile&pd_rd_i=B0BVDLJCGQ&pd_rd_r=15b9f375-9f5f-4bb1-a6bb-7910874ff668&pd_rd_w=Q6lDD&pd_rd_wg=mJ7BK&pf_rd_p=2a10787e-cd6a-4538-8307-70bc4d12c644&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&qid=1786617815&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=1-1-f1821008-9dea-4812-b2b6-4a6e4a4f2d55
+                    - heading "Verilux 4-in-1 USB-C Hub with 4K@30Hz HDMI, USB 3.0 100W PD for MacBook Air | USB-C Data Port and USB 3.0 Expansion, 20CM Cable for Convenient Desk Access" [level=2] [ref=e2050]
+                - generic [ref=e2051]:
+                  - generic [ref=e2052]:
+                    - text: "4.1"
+                    - button "4.1 out of 5 stars, rating details" [ref=e2054] [cursor=pointer]:
+                      - generic [ref=e2056]: 4.1 out of 5 stars
+                    - link "415 ratings" [ref=e2058] [cursor=pointer]:
+                      - /url: https://aax-eu-zaz.amazon.in/x/c/JL9uPL2dU4vCeqQMcvOyXq8AAAGf-rhkLAoAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICDQvmev/clv1c_ek-wBPHXKrTWXmxht8lmKhIIsA0JG8T9NjHMT4dnG9toCs1Iqe4hwqw6LcU-04ylN2n7JlYJjZetgIrDuIkxlyLd1ya5HKnR0XJmvZkN5vQek3Bnueimkm8jrrEUpXAPgyhQKEYgawY1ggEYYYe2YFy1lM-EFlfjitTwmP8qD4YJRHN1zgFpGMZMSmJctcIdPNDaps23crvM4wTNF4pks2uFh3r0rkyEviTMjwHXydNcHVuukq1_5SwJeza2TgikwcxSoOSfULLjuG_huZ5LgTdqAUYB3Qm2zl0m7TRsmRnvXVNyrSiDAmAXiwIpODJYOswfOFuQJmvlq4N_VHoGF3QDW8gZsdZUoatnolEV7U49fY3DUw5g-vMdLN4B-0G8RCFpMlVuWIUdLmM0O1oZirhZeeZVaIXXKjIqiprioTo-1DRWNceqqeKigoNltAIrbQM1oIhcRWEfe6oToGleyDEUHa5pfkGpUPzW1PftQw8CE_VBQ0xBNGQwqjvaEVpcJ4lGh7avB5BT54E8VWnGaEfL_2oyeJqgddlJ4Up5oZgHLHgRFmJ51c_Pl0s37nsq1eXGirRgvp3bt-t9B57Too194syCWoWXEiEu1Bkqw5o1n88AIl5waVFzbU7zjZf9dJLLJa986cvIO2JYbNfFQ1nzC9ruZGkqKSLOEmi0s8IFy77fcYbhnBrYwB-0xWla9s2Fmq7I7cZQ4cuJcwuq9aIiEZhWOk4qEvNCDKf18x1csno9vsGDLnUSuJqvu3A9qi7Iu3DG0lt4bgJWETOYHbk_7OO9c3cnViwWhxs78TJCXi-PC1pJFxhd9_grfjg46V_eS42cvWzwtDDmzRT67DWUwpD8F2gpEiY4dSGlEDvfnbeUGlG9a60pOQlmLKPxjHFy7fCj1HEnYgW49M1hekGqdmixBeQUgCjDHxYUZ3lbFHctg83KWWvkBkj_AHAHU027H6zhdz4lerLhEvqf0i4X5rmHYJMqt7cS51y_8iQbRjpXmKFf3w0xBkksiVRu0H8UNOzJ5O_X4whOoJwtkvnEqnmQiU_h18oX1N9ge25kfChvFCtzWkPjveq5F5Txb2uts545X2TnWNDuL0YfH9P52F1_2MnpXFiPMlNiTK8WA9Afvh39vdaoGcuLgYfTUsXx_tCPVZODA2mBvdZ11zi06EQEZ0C2ZZEgMLc2SRjp-mGP8GOquLgB7kxaHqunLD5oCRceKkoDtY7b4Dph6VpNIIwoldC_CnwnNvsulMnmGvEBXfH0H945lruVhZSs9aadqh_-2g8d9hOYMXjzV3lJIIMZJh0_M_NWEzlXjJG29_3Tcrt5PdcAV1pwPF_Oi-PanNqilpsCUItfM15Sg5OYB1_Duzuel2R7eSvBn_FLLKCUxXplN3_JclD5M7zv7zF_wXBUnOJ_LMsl7unliIwhUk-0Wi5qqIHbrUiZtJnJGkaAARw3FqV8eLqvSSxW4bZ-wKa1oR93attLNuoMZAWO2mmEBHtxIaDlfzqqSZM2e8FWq4-WP-daIretaCJAKgLVkA2vqNF_MistLmihuO_H1RYcDSSMm1uXVEotRbOyVMRPpjvUnZonSA6bpQW6TlltlP9WdbM9DCSjkYDSuFoo2y0fstq-oEwQzeWwUUWpGLjhauhzgLjN3MAiFhGv66GEYsae0SNRJoGB7TyH1ywRMXoliS4ozomj8NU/https://www.amazon.in/Verilux-USB-C-30Hz-HDMI-MacBook/dp/B0BVDLJCGQ/ref=sxbs_sbv_search_btf?aref=OhjmUjOVdE&content-id=amzn1.sym.2a10787e-cd6a-4538-8307-70bc4d12c644%3Aamzn1.sym.2a10787e-cd6a-4538-8307-70bc4d12c644&cv_ct_cx=samsung+s25+ultra+5g+mobile&keywords=samsung+s25+ultra+5g+mobile&pd_rd_i=B0BVDLJCGQ&pd_rd_r=15b9f375-9f5f-4bb1-a6bb-7910874ff668&pd_rd_w=Q6lDD&pd_rd_wg=mJ7BK&pf_rd_p=2a10787e-cd6a-4538-8307-70bc4d12c644&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&qid=1786617815&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=1-1-f1821008-9dea-4812-b2b6-4a6e4a4f2d55#customerReviews
+                      - text: (415)
+                  - generic [ref=e2059]: 50+ bought in past month
+                - generic [ref=e2062]:
+                  - generic [ref=e2063]:
+                    - link "Mega Deal Days" [ref=e2065] [cursor=pointer]:
+                      - /url: /deals
+                      - generic [ref=e2068]: Mega Deal Days
+                    - generic [ref=e2070]:
+                      - generic [ref=e2071]: Price, product page
+                      - 'link "₹869 M.R.P: ₹1,421 M.R.P: ₹1,421" [ref=e2072] [cursor=pointer]':
+                        - /url: https://aax-eu-zaz.amazon.in/x/c/JL9uPL2dU4vCeqQMcvOyXq8AAAGf-rhkLAoAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICDQvmev/clv1c_ek-wBPHXKrTWXmxht8lmKhIIsA0JG8T9NjHMT4dnG9toCs1Iqe4hwqw6LcU-04ylN2n7JlYJjZetgIrDuIkxlyLd1ya5HKnR0XJmvZkN5vQek3Bnueimkm8jrrEUpXAPgyhQKEYgawY1ggEYYYe2YFy1lM-EFlfjitTwmP8qD4YJRHN1zgFpGMZMSmJctcIdPNDaps23crvM4wTNF4pks2uFh3r0rkyEviTMjwHXydNcHVuukq1_5SwJeza2TgikwcxSoOSfULLjuG_huZ5LgTdqAUYB3Qm2zl0m7TRsmRnvXVNyrSiDAmAXiwIpODJYOswfOFuQJmvlq4N_VHoGF3QDW8gZsdZUoatnolEV7U49fY3DUw5g-vMdLN4B-0G8RCFpMlVuWIUdLmM0O1oZirhZeeZVaIXXKjIqiprioTo-1DRWNceqqeKigoNltAIrbQM1oIhcRWEfe6oToGleyDEUHa5pfkGpUPzW1PftQw8CE_VBQ0xBNGQwqjvaEVpcJ4lGh7avB5BT54E8VWnGaEfL_2oyeJqgddlJ4Up5oZgHLHgRFmJ51c_Pl0s37nsq1eXGirRgvp3bt-t9B57Too194syCWoWXEiEu1Bkqw5o1n88AIl5waVFzbU7zjZf9dJLLJa986cvIO2JYbNfFQ1nzC9ruZGkqKSLOEmi0s8IFy77fcYbhnBrYwB-0xWla9s2Fmq7I7cZQ4cuJcwuq9aIiEZhWOk4qEvNCDKf18x1csno9vsGDLnUSuJqvu3A9qi7Iu3DG0lt4bgJWETOYHbk_7OO9c3cnViwWhxs78TJCXi-PC1pJFxhd9_grfjg46V_eS42cvWzwtDDmzRT67DWUwpD8F2gpEiY4dSGlEDvfnbeUGlG9a60pOQlmLKPxjHFy7fCj1HEnYgW49M1hekGqdmixBeQUgCjDHxYUZ3lbFHctg83KWWvkBkj_AHAHU027H6zhdz4lerLhEvqf0i4X5rmHYJMqt7cS51y_8iQbRjpXmKFf3w0xBkksiVRu0H8UNOzJ5O_X4whOoJwtkvnEqnmQiU_h18oX1N9ge25kfChvFCtzWkPjveq5F5Txb2uts545X2TnWNDuL0YfH9P52F1_2MnpXFiPMlNiTK8WA9Afvh39vdaoGcuLgYfTUsXx_tCPVZODA2mBvdZ11zi06EQEZ0C2ZZEgMLc2SRjp-mGP8GOquLgB7kxaHqunLD5oCRceKkoDtY7b4Dph6VpNIIwoldC_CnwnNvsulMnmGvEBXfH0H945lruVhZSs9aadqh_-2g8d9hOYMXjzV3lJIIMZJh0_M_NWEzlXjJG29_3Tcrt5PdcAV1pwPF_Oi-PanNqilpsCUItfM15Sg5OYB1_Duzuel2R7eSvBn_FLLKCUxXplN3_JclD5M7zv7zF_wXBUnOJ_LMsl7unliIwhUk-0Wi5qqIHbrUiZtJnJGkaAARw3FqV8eLqvSSxW4bZ-wKa1oR93attLNuoMZAWO2mmEBHtxIaDlfzqqSZM2e8FWq4-WP-daIretaCJAKgLVkA2vqNF_MistLmihuO_H1RYcDSSMm1uXVEotRbOyVMRPpjvUnZonSA6bpQW6TlltlP9WdbM9DCSjkYDSuFoo2y0fstq-oEwQzeWwUUWpGLjhauhzgLjN3MAiFhGv66GEYsae0SNRJoGB7TyH1ywRMXoliS4ozomj8NU/https://www.amazon.in/Verilux-USB-C-30Hz-HDMI-MacBook/dp/B0BVDLJCGQ/ref=sxbs_sbv_search_btf?aref=OhjmUjOVdE&content-id=amzn1.sym.2a10787e-cd6a-4538-8307-70bc4d12c644%3Aamzn1.sym.2a10787e-cd6a-4538-8307-70bc4d12c644&cv_ct_cx=samsung+s25+ultra+5g+mobile&keywords=samsung+s25+ultra+5g+mobile&pd_rd_i=B0BVDLJCGQ&pd_rd_r=15b9f375-9f5f-4bb1-a6bb-7910874ff668&pd_rd_w=Q6lDD&pd_rd_wg=mJ7BK&pf_rd_p=2a10787e-cd6a-4538-8307-70bc4d12c644&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&qid=1786617815&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=1-1-f1821008-9dea-4812-b2b6-4a6e4a4f2d55
+                        - generic [ref=e2073]:
+                          - generic [ref=e2074]: ₹869
+                          - generic [ref=e2075]: ₹869
+                        - generic [ref=e2076]: "M.R.P: ₹1,421"
+                        - generic [ref=e2077]:
+                          - text: "M.R.P:"
+                          - generic [ref=e2078]:
+                            - generic [ref=e2079]: ₹1,421
+                            - text: ₹1,421
+                      - text: (39% off)
+                    - generic [ref=e2083]:
+                      - generic [ref=e2084]: Up to 5% back with Amazon Pay ICICI card
+                      - generic [ref=e2085]: Up to 5% back with Amazon Pay ICI...
+                  - generic [ref=e2090]: FREE delivery Wed, 19 Aug
+          - generic [ref=e2096]:
+            - generic "Related searches in samsung s25 ultra 5g mobile" [ref=e2097]:
+              - heading "Related searches" [level=2] [ref=e2100]
+            - list [ref=e2102]:
+              - generic [ref=e2103]:
+                - listitem [ref=e2104]:
+                  - link "samsung s23 ultra 5g" [ref=e2106] [cursor=pointer]:
+                    - /url: /s?k=samsung+s23+ultra+5g&ref=rsl_sug_0_0&pd_rd_w=v1rwE&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=mJ7BK&pd_rd_r=15b9f375-9f5f-4bb1-a6bb-7910874ff668&qid=1786617815
+                    - generic [ref=e2111]: samsung s23 ultra 5g
+                - listitem [ref=e2112]:
+                  - link "iphone 14 pro max 256gb" [ref=e2114] [cursor=pointer]:
+                    - /url: /s?k=iphone+14+pro+max+256gb&ref=rsl_sug_0_3&pd_rd_w=v1rwE&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=mJ7BK&pd_rd_r=15b9f375-9f5f-4bb1-a6bb-7910874ff668&qid=1786617815
+                    - generic [ref=e2119]: iphone 14 pro max 256gb
+              - listitem [ref=e2121]:
+                - link "samsung s25 ultra 5g" [ref=e2123] [cursor=pointer]:
+                  - /url: /s?k=samsung+s25+ultra+5g&ref=rsl_sug_0_1&pd_rd_w=v1rwE&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=mJ7BK&pd_rd_r=15b9f375-9f5f-4bb1-a6bb-7910874ff668&qid=1786617815
+                  - generic [ref=e2128]: samsung s25 ultra 5g
+              - listitem [ref=e2130]:
+                - link "samsung s23" [ref=e2132] [cursor=pointer]:
+                  - /url: /s?k=samsung+s23&ref=rsl_sug_0_2&pd_rd_w=v1rwE&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=mJ7BK&pd_rd_r=15b9f375-9f5f-4bb1-a6bb-7910874ff668&qid=1786617815
+                  - generic [ref=e2137]: samsung s23
+          - navigation "pagination" [ref=e2140]:
+            - list [ref=e2142]:
+              - listitem [ref=e2143]:
+                - button "Previous" [disabled] [ref=e2145]:
+                  - img [ref=e2146]
+                  - text: Previous
+              - listitem [ref=e2148]:
+                - button "Page 1" [ref=e2150]: "1"
+              - listitem [ref=e2151]:
+                - button "Go to page 2" [ref=e2153] [cursor=pointer]: "2"
+              - listitem [ref=e2154]:
+                - button "Go to page 3" [ref=e2156] [cursor=pointer]: "3"
+              - button [disabled] [ref=e2157]:
+                - img [ref=e2158]: ...
+              - button "20" [disabled] [ref=e2160]
+              - listitem [ref=e2161]:
+                - button "Go to next page, page 2" [ref=e2163] [cursor=pointer]:
+                  - text: Next
+                  - img [ref=e2164]
+          - generic [ref=e2169]:
+            - generic [ref=e2170]:
+              - heading "Items related to your search" [ref=e2171]
+              - button "Leave feedback on Sponsored ad" [ref=e2176] [cursor=pointer]: Sponsored
+            - list [ref=e2181]:
+              - listitem [ref=e2182]:
+                - generic [ref=e2183]:
+                  - link [ref=e2184] [cursor=pointer]:
+                    - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkM1u00AUhdVWQAkgqiyKlFUUiSwqJhmPf-IUWch2nNQNOI3TkLYba2JPbLeO7c5MnLaLPA8PgIRYwTsgIR6BB0CsUVpAgqO7ONL9ro7uKfnb3z79_HK__ERHwvGhOx47Ur_3trYh7O3OSBpfeYNiOr45iVA0FeKkPSr2d4XJOZIa13l2HlzcpG7Un8jp5dB9hCSlcTfwbHNkTLd16_jAcu1R-VnpQUDYBc_y8uOx41rmoOfYZ1ansixtrxfelM_KD_Ec32RpI04rzyOGASV-Np-TNMA8zlLACC1inwBGMPUjMOWz2j2Serazh-aLhMdgSnEaAJ8SzOOCgN-BwMc0YCDHccoJBX6WcpLymlragDufv7_78fVjp7Lzh13HijlLak8RhFBRFKGNUFuRBLRlO-7-lnlk7g3KLzuGbuZdG7T0lXF5p1BfGcNM6chz_V-tjHBlDFeGfmvCyo4ZWle9w8LXYxPnrqShD5ul95sR5znbbzaXy2Xjbw9NxjNKWDPHIWkaqqAg0WwBSdG7QEJtERgt2AFdS7ZEKChGVxRf3R54lMy0keHpUIaiiiTk6if2kdF2FUcdAR2KUFBFGcHBqTxBjjK0W716Hng08PIkCqjG6xHDnk-9ONBgPck9zOKUaQbsjPpO3zw9eXFrX7ffDNU76wwnandNXi4IvdYYnrNFGlYZkquLhFNclcPqPJvGCVlDLMm49n_ldRbkHg68kGaLXBMhFBRVhioSJFGU6rGGc1bH68dMM7gowoNBUPwCffXfGg&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FB81623C7-46AF-4293-B70D-FE5E3016BF33%3Fstore_ref%3DSB_A05038242RAXIPB9R6N8S-A030183520OY5W2N6QI7G%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0DSKNKCYX%2CB0DSKL9MQ8%2CB0DSKNQW8F%26lp_query%3Dsamsung%20s25%20ultra%205g%20mobile%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300168508214334%26i%3Daps%26aref%3DCCdkvgHOdv&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=sVMnd&content-id=amzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892%3Aamzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_p=e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=yvuaG&pd_rd_r=a707dbac-909f-4983-a31d-e1b5a6c3a01c
+                  - generic:
+                    - generic:
+                      - link "Sponsored ad from Samsung. \"Galaxy S25 Ultra - AI ProVisual Engine.\" Shop Samsung." [ref=e2185] [cursor=pointer]:
+                        - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkM1u00AUhdVWQAkgqiyKlFUUiSwqJhmPf-IUWch2nNQNOI3TkLYba2JPbLeO7c5MnLaLPA8PgIRYwTsgIR6BB0CsUVpAgqO7ONL9ro7uKfnb3z79_HK__ERHwvGhOx47Ur_3trYh7O3OSBpfeYNiOr45iVA0FeKkPSr2d4XJOZIa13l2HlzcpG7Un8jp5dB9hCSlcTfwbHNkTLd16_jAcu1R-VnpQUDYBc_y8uOx41rmoOfYZ1ansixtrxfelM_KD_Ec32RpI04rzyOGASV-Np-TNMA8zlLACC1inwBGMPUjMOWz2j2Serazh-aLhMdgSnEaAJ8SzOOCgN-BwMc0YCDHccoJBX6WcpLymlragDufv7_78fVjp7Lzh13HijlLak8RhFBRFKGNUFuRBLRlO-7-lnlk7g3KLzuGbuZdG7T0lXF5p1BfGcNM6chz_V-tjHBlDFeGfmvCyo4ZWle9w8LXYxPnrqShD5ul95sR5znbbzaXy2Xjbw9NxjNKWDPHIWkaqqAg0WwBSdG7QEJtERgt2AFdS7ZEKChGVxRf3R54lMy0keHpUIaiiiTk6if2kdF2FUcdAR2KUFBFGcHBqTxBjjK0W716Hng08PIkCqjG6xHDnk-9ONBgPck9zOKUaQbsjPpO3zw9eXFrX7ffDNU76wwnandNXi4IvdYYnrNFGlYZkquLhFNclcPqPJvGCVlDLMm49n_ldRbkHg68kGaLXBMhFBRVhioSJFGU6rGGc1bH68dMM7gowoNBUPwCffXfGg&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FB81623C7-46AF-4293-B70D-FE5E3016BF33%3Fstore_ref%3DSB_A05038242RAXIPB9R6N8S-A030183520OY5W2N6QI7G%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0DSKNKCYX%2CB0DSKL9MQ8%2CB0DSKNQW8F%26lp_query%3Dsamsung%20s25%20ultra%205g%20mobile%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300168508214334%26i%3Daps%26aref%3DCCdkvgHOdv&ref_=sbx_be_s_3psl_mbd_mb0_asin&pd_rd_w=sVMnd&content-id=amzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892%3Aamzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_p=e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=yvuaG&pd_rd_r=a707dbac-909f-4983-a31d-e1b5a6c3a01c
+                        - img "Sponsored ad from Samsung. \"Galaxy S25 Ultra - AI ProVisual Engine.\" Shop Samsung." [ref=e2186]
+                      - generic:
+                        - link:
+                          - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkM1u00AUhdVWQAkgqiyKlFUUiSwqJhmPf-IUWch2nNQNOI3TkLYba2JPbLeO7c5MnLaLPA8PgIRYwTsgIR6BB0CsUVpAgqO7ONL9ro7uKfnb3z79_HK__ERHwvGhOx47Ur_3trYh7O3OSBpfeYNiOr45iVA0FeKkPSr2d4XJOZIa13l2HlzcpG7Un8jp5dB9hCSlcTfwbHNkTLd16_jAcu1R-VnpQUDYBc_y8uOx41rmoOfYZ1ansixtrxfelM_KD_Ec32RpI04rzyOGASV-Np-TNMA8zlLACC1inwBGMPUjMOWz2j2Serazh-aLhMdgSnEaAJ8SzOOCgN-BwMc0YCDHccoJBX6WcpLymlragDufv7_78fVjp7Lzh13HijlLak8RhFBRFKGNUFuRBLRlO-7-lnlk7g3KLzuGbuZdG7T0lXF5p1BfGcNM6chz_V-tjHBlDFeGfmvCyo4ZWle9w8LXYxPnrqShD5ul95sR5znbbzaXy2Xjbw9NxjNKWDPHIWkaqqAg0WwBSdG7QEJtERgt2AFdS7ZEKChGVxRf3R54lMy0keHpUIaiiiTk6if2kdF2FUcdAR2KUFBFGcHBqTxBjjK0W716Hng08PIkCqjG6xHDnk-9ONBgPck9zOKUaQbsjPpO3zw9eXFrX7ffDNU76wwnandNXi4IvdYYnrNFGlYZkquLhFNclcPqPJvGCVlDLMm49n_ldRbkHg68kGaLXBMhFBRVhioSJFGU6rGGc1bH68dMM7gowoNBUPwCffXfGg&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FB81623C7-46AF-4293-B70D-FE5E3016BF33%3Fstore_ref%3DSB_A05038242RAXIPB9R6N8S-A030183520OY5W2N6QI7G%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0DSKNKCYX%2CB0DSKL9MQ8%2CB0DSKNQW8F%26lp_query%3Dsamsung%20s25%20ultra%205g%20mobile%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300168508214334%26i%3Daps%26aref%3DCCdkvgHOdv&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=sVMnd&content-id=amzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892%3Aamzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_p=e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=yvuaG&pd_rd_r=a707dbac-909f-4983-a31d-e1b5a6c3a01c
+                        - generic:
+                          - generic:
+                            - link "Samsung" [ref=e2187] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkM1u00AUhdVWQAkgqiyKlFUUiSwqJhmPf-IUWch2nNQNOI3TkLYba2JPbLeO7c5MnLaLPA8PgIRYwTsgIR6BB0CsUVpAgqO7ONL9ro7uKfnb3z79_HK__ERHwvGhOx47Ur_3trYh7O3OSBpfeYNiOr45iVA0FeKkPSr2d4XJOZIa13l2HlzcpG7Un8jp5dB9hCSlcTfwbHNkTLd16_jAcu1R-VnpQUDYBc_y8uOx41rmoOfYZ1ansixtrxfelM_KD_Ec32RpI04rzyOGASV-Np-TNMA8zlLACC1inwBGMPUjMOWz2j2Serazh-aLhMdgSnEaAJ8SzOOCgN-BwMc0YCDHccoJBX6WcpLymlragDufv7_78fVjp7Lzh13HijlLak8RhFBRFKGNUFuRBLRlO-7-lnlk7g3KLzuGbuZdG7T0lXF5p1BfGcNM6chz_V-tjHBlDFeGfmvCyo4ZWle9w8LXYxPnrqShD5ul95sR5znbbzaXy2Xjbw9NxjNKWDPHIWkaqqAg0WwBSdG7QEJtERgt2AFdS7ZEKChGVxRf3R54lMy0keHpUIaiiiTk6if2kdF2FUcdAR2KUFBFGcHBqTxBjjK0W716Hng08PIkCqjG6xHDnk-9ONBgPck9zOKUaQbsjPpO3zw9eXFrX7ffDNU76wwnandNXi4IvdYYnrNFGlYZkquLhFNclcPqPJvGCVlDLMm49n_ldRbkHg68kGaLXBMhFBRVhioSJFGU6rGGc1bH68dMM7gowoNBUPwCffXfGg&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FB81623C7-46AF-4293-B70D-FE5E3016BF33%3Fstore_ref%3DSB_A05038242RAXIPB9R6N8S-A030183520OY5W2N6QI7G%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0DSKNKCYX%2CB0DSKL9MQ8%2CB0DSKNQW8F%26lp_query%3Dsamsung%20s25%20ultra%205g%20mobile%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300168508214334%26i%3Daps%26aref%3DCCdkvgHOdv&ref_=sbx_be_s_3psl_mbd_mb0_logo&pd_rd_w=sVMnd&content-id=amzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892%3Aamzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_p=e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=yvuaG&pd_rd_r=a707dbac-909f-4983-a31d-e1b5a6c3a01c
+                              - img "Samsung" [ref=e2188]
+                            - link "Galaxy S25 Ultra - AI ProVisual Engine" [ref=e2189] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkM1u00AUhdVWQAkgqiyKlFUUiSwqJhmPf-IUWch2nNQNOI3TkLYba2JPbLeO7c5MnLaLPA8PgIRYwTsgIR6BB0CsUVpAgqO7ONL9ro7uKfnb3z79_HK__ERHwvGhOx47Ur_3trYh7O3OSBpfeYNiOr45iVA0FeKkPSr2d4XJOZIa13l2HlzcpG7Un8jp5dB9hCSlcTfwbHNkTLd16_jAcu1R-VnpQUDYBc_y8uOx41rmoOfYZ1ansixtrxfelM_KD_Ec32RpI04rzyOGASV-Np-TNMA8zlLACC1inwBGMPUjMOWz2j2Serazh-aLhMdgSnEaAJ8SzOOCgN-BwMc0YCDHccoJBX6WcpLymlragDufv7_78fVjp7Lzh13HijlLak8RhFBRFKGNUFuRBLRlO-7-lnlk7g3KLzuGbuZdG7T0lXF5p1BfGcNM6chz_V-tjHBlDFeGfmvCyo4ZWle9w8LXYxPnrqShD5ul95sR5znbbzaXy2Xjbw9NxjNKWDPHIWkaqqAg0WwBSdG7QEJtERgt2AFdS7ZEKChGVxRf3R54lMy0keHpUIaiiiTk6if2kdF2FUcdAR2KUFBFGcHBqTxBjjK0W716Hng08PIkCqjG6xHDnk-9ONBgPck9zOKUaQbsjPpO3zw9eXFrX7ffDNU76wwnandNXi4IvdYYnrNFGlYZkquLhFNclcPqPJvGCVlDLMm49n_ldRbkHg68kGaLXBMhFBRVhioSJFGU6rGGc1bH68dMM7gowoNBUPwCffXfGg&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FB81623C7-46AF-4293-B70D-FE5E3016BF33%3Fstore_ref%3DSB_A05038242RAXIPB9R6N8S-A030183520OY5W2N6QI7G%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0DSKNKCYX%2CB0DSKL9MQ8%2CB0DSKNQW8F%26lp_query%3Dsamsung%20s25%20ultra%205g%20mobile%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300168508214334%26i%3Daps%26aref%3DCCdkvgHOdv&ref_=sbx_be_s_3psl_mbd_mb0_hl&pd_rd_w=sVMnd&content-id=amzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892%3Aamzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_p=e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=yvuaG&pd_rd_r=a707dbac-909f-4983-a31d-e1b5a6c3a01c
+                              - generic [ref=e2190]:
+                                - generic [ref=e2191]: Galaxy S25 Ultra - AI ProVisual Engine
+                                - generic [ref=e2192]: Galaxy S25 Ultra - AI ProVisual Engine
+                            - link "Shop Samsung" [ref=e2193] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkM1u00AUhdVWQAkgqiyKlFUUiSwqJhmPf-IUWch2nNQNOI3TkLYba2JPbLeO7c5MnLaLPA8PgIRYwTsgIR6BB0CsUVpAgqO7ONL9ro7uKfnb3z79_HK__ERHwvGhOx47Ur_3trYh7O3OSBpfeYNiOr45iVA0FeKkPSr2d4XJOZIa13l2HlzcpG7Un8jp5dB9hCSlcTfwbHNkTLd16_jAcu1R-VnpQUDYBc_y8uOx41rmoOfYZ1ansixtrxfelM_KD_Ec32RpI04rzyOGASV-Np-TNMA8zlLACC1inwBGMPUjMOWz2j2Serazh-aLhMdgSnEaAJ8SzOOCgN-BwMc0YCDHccoJBX6WcpLymlragDufv7_78fVjp7Lzh13HijlLak8RhFBRFKGNUFuRBLRlO-7-lnlk7g3KLzuGbuZdG7T0lXF5p1BfGcNM6chz_V-tjHBlDFeGfmvCyo4ZWle9w8LXYxPnrqShD5ul95sR5znbbzaXy2Xjbw9NxjNKWDPHIWkaqqAg0WwBSdG7QEJtERgt2AFdS7ZEKChGVxRf3R54lMy0keHpUIaiiiTk6if2kdF2FUcdAR2KUFBFGcHBqTxBjjK0W716Hng08PIkCqjG6xHDnk-9ONBgPck9zOKUaQbsjPpO3zw9eXFrX7ffDNU76wwnandNXi4IvdYYnrNFGlYZkquLhFNclcPqPJvGCVlDLMm49n_ldRbkHg68kGaLXBMhFBRVhioSJFGU6rGGc1bH68dMM7gowoNBUPwCffXfGg&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FB81623C7-46AF-4293-B70D-FE5E3016BF33%3Fstore_ref%3DSB_A05038242RAXIPB9R6N8S-A030183520OY5W2N6QI7G%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0DSKNKCYX%2CB0DSKL9MQ8%2CB0DSKNQW8F%26lp_query%3Dsamsung%20s25%20ultra%205g%20mobile%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300168508214334%26i%3Daps%26aref%3DCCdkvgHOdv&ref_=sbx_be_s_3psl_mbd_mb0_cta&pd_rd_w=sVMnd&content-id=amzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892%3Aamzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_p=e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=yvuaG&pd_rd_r=a707dbac-909f-4983-a31d-e1b5a6c3a01c
+                              - generic [ref=e2196]:
+                                - text: Shop
+                                - generic [ref=e2197]:
+                                  - text: Samsung
+                                  - img [ref=e2198]
+              - listitem [ref=e2200]:
+                - generic [ref=e2201]:
+                  - link [ref=e2202] [cursor=pointer]:
+                    - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkM1u00AUhUUroAQQVRZFyiqKRBZVJ7E98V-RhcaO07qlaeMkpe3GGtsT28J_nZkkbRd5EYTEQyCx5A3YwIIdb8EauQUkOLqLI91zdXS_WrDx_fPPrw_qT5EkTg7c6XTYO9w7bd0Tt7dmJE-uvOOFP705i6XYF5NUHy92twb70bW09OF4-HoC3Q4bBYNcjNzHUk_p3I1wsTY2_Q1kT_Zt1xnXn9cehoS95UVZfzIdurZ1vDd0Lux-Y1nbqBaez2f1RzjDN0XeSfLGi5hhQElQZBnJQ8yTIgeM0EUSEMAIpkEMfD5r3Se55wy3pWye8gT4FOchCCjBPFkQ8LsQBJiGDJQ4yTmhIChyTnLe0mr3xM1v7398-fCu39j8k61qYcnS1jMoVIJQU1VZg4q07gzd3XXrxNo-rr_sm8gqBw5Q0cq8vFOEVuaoUPpyhv7VyoxW5mhlolsTNTatyL7aO1gEKLFw6fYM6dNa7eNazHnJdrvd5XLZ-cuhy3hBCeuWOCJdy7YQUpAMkIk00NMlCDTJgkAXLRWJtixpff3V7YFHycwYmx4SeqIkKjJE_aOpcO5AcaKOABJ0RZNECEeWfDiA0pF-duK2y9CjoVemcUgN3o4Z9gLqJaEhtNPSwyzJmWEKuvtmcn5kDXYqq4m6eTHeMQXTVM9P90_FKnk5J_TaYDhj8zxqMkluzlNOcVOOmlnhJympQiwtuPE_8jYLSw-HXkSLeWnc4dehogpQgb12YuCStXH1GNV1Wy4WU-f6F_x_3X0&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FCECAA6A5-ABA8-4923-82C3-91C7A1E528D9%3Fstore_ref%3DSB_A04121653ADMU0YI31T7Q-A09682133QC5KF32M9XPR%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB09RWTYMCF%2CB09R819BZS%2CB0BB7YVHV1%26lp_query%3Dsamsung%20s25%20ultra%205g%20mobile%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300000936703634%26i%3Daps%26aref%3Dr99E5ovUIy&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=sVMnd&content-id=amzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892%3Aamzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_p=e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=yvuaG&pd_rd_r=a707dbac-909f-4983-a31d-e1b5a6c3a01c
+                  - generic:
+                    - generic:
+                      - link "Sponsored ad from ShineXPro. \"One Stop Place For All Automotive Care Products.\" Shop ShineXPro." [ref=e2203] [cursor=pointer]:
+                        - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkM1u00AUhUUroAQQVRZFyiqKRBZVJ7E98V-RhcaO07qlaeMkpe3GGtsT28J_nZkkbRd5EYTEQyCx5A3YwIIdb8EauQUkOLqLI91zdXS_WrDx_fPPrw_qT5EkTg7c6XTYO9w7bd0Tt7dmJE-uvOOFP705i6XYF5NUHy92twb70bW09OF4-HoC3Q4bBYNcjNzHUk_p3I1wsTY2_Q1kT_Zt1xnXn9cehoS95UVZfzIdurZ1vDd0Lux-Y1nbqBaez2f1RzjDN0XeSfLGi5hhQElQZBnJQ8yTIgeM0EUSEMAIpkEMfD5r3Se55wy3pWye8gT4FOchCCjBPFkQ8LsQBJiGDJQ4yTmhIChyTnLe0mr3xM1v7398-fCu39j8k61qYcnS1jMoVIJQU1VZg4q07gzd3XXrxNo-rr_sm8gqBw5Q0cq8vFOEVuaoUPpyhv7VyoxW5mhlolsTNTatyL7aO1gEKLFw6fYM6dNa7eNazHnJdrvd5XLZ-cuhy3hBCeuWOCJdy7YQUpAMkIk00NMlCDTJgkAXLRWJtixpff3V7YFHycwYmx4SeqIkKjJE_aOpcO5AcaKOABJ0RZNECEeWfDiA0pF-duK2y9CjoVemcUgN3o4Z9gLqJaEhtNPSwyzJmWEKuvtmcn5kDXYqq4m6eTHeMQXTVM9P90_FKnk5J_TaYDhj8zxqMkluzlNOcVOOmlnhJympQiwtuPE_8jYLSw-HXkSLeWnc4dehogpQgb12YuCStXH1GNV1Wy4WU-f6F_x_3X0&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FCECAA6A5-ABA8-4923-82C3-91C7A1E528D9%3Fstore_ref%3DSB_A04121653ADMU0YI31T7Q-A09682133QC5KF32M9XPR%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB09RWTYMCF%2CB09R819BZS%2CB0BB7YVHV1%26lp_query%3Dsamsung%20s25%20ultra%205g%20mobile%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300000936703634%26i%3Daps%26aref%3Dr99E5ovUIy&ref_=sbx_be_s_3psl_mbd_mb1_asin&pd_rd_w=sVMnd&content-id=amzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892%3Aamzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_p=e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=yvuaG&pd_rd_r=a707dbac-909f-4983-a31d-e1b5a6c3a01c
+                        - img "Sponsored ad from ShineXPro. \"One Stop Place For All Automotive Care Products.\" Shop ShineXPro." [ref=e2204]
+                      - generic:
+                        - link:
+                          - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkM1u00AUhUUroAQQVRZFyiqKRBZVJ7E98V-RhcaO07qlaeMkpe3GGtsT28J_nZkkbRd5EYTEQyCx5A3YwIIdb8EauQUkOLqLI91zdXS_WrDx_fPPrw_qT5EkTg7c6XTYO9w7bd0Tt7dmJE-uvOOFP705i6XYF5NUHy92twb70bW09OF4-HoC3Q4bBYNcjNzHUk_p3I1wsTY2_Q1kT_Zt1xnXn9cehoS95UVZfzIdurZ1vDd0Lux-Y1nbqBaez2f1RzjDN0XeSfLGi5hhQElQZBnJQ8yTIgeM0EUSEMAIpkEMfD5r3Se55wy3pWye8gT4FOchCCjBPFkQ8LsQBJiGDJQ4yTmhIChyTnLe0mr3xM1v7398-fCu39j8k61qYcnS1jMoVIJQU1VZg4q07gzd3XXrxNo-rr_sm8gqBw5Q0cq8vFOEVuaoUPpyhv7VyoxW5mhlolsTNTatyL7aO1gEKLFw6fYM6dNa7eNazHnJdrvd5XLZ-cuhy3hBCeuWOCJdy7YQUpAMkIk00NMlCDTJgkAXLRWJtixpff3V7YFHycwYmx4SeqIkKjJE_aOpcO5AcaKOABJ0RZNECEeWfDiA0pF-duK2y9CjoVemcUgN3o4Z9gLqJaEhtNPSwyzJmWEKuvtmcn5kDXYqq4m6eTHeMQXTVM9P90_FKnk5J_TaYDhj8zxqMkluzlNOcVOOmlnhJympQiwtuPE_8jYLSw-HXkSLeWnc4dehogpQgb12YuCStXH1GNV1Wy4WU-f6F_x_3X0&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FCECAA6A5-ABA8-4923-82C3-91C7A1E528D9%3Fstore_ref%3DSB_A04121653ADMU0YI31T7Q-A09682133QC5KF32M9XPR%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB09RWTYMCF%2CB09R819BZS%2CB0BB7YVHV1%26lp_query%3Dsamsung%20s25%20ultra%205g%20mobile%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300000936703634%26i%3Daps%26aref%3Dr99E5ovUIy&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=sVMnd&content-id=amzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892%3Aamzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_p=e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=yvuaG&pd_rd_r=a707dbac-909f-4983-a31d-e1b5a6c3a01c
+                        - generic:
+                          - generic:
+                            - link "ShineXPro" [ref=e2205] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkM1u00AUhUUroAQQVRZFyiqKRBZVJ7E98V-RhcaO07qlaeMkpe3GGtsT28J_nZkkbRd5EYTEQyCx5A3YwIIdb8EauQUkOLqLI91zdXS_WrDx_fPPrw_qT5EkTg7c6XTYO9w7bd0Tt7dmJE-uvOOFP705i6XYF5NUHy92twb70bW09OF4-HoC3Q4bBYNcjNzHUk_p3I1wsTY2_Q1kT_Zt1xnXn9cehoS95UVZfzIdurZ1vDd0Lux-Y1nbqBaez2f1RzjDN0XeSfLGi5hhQElQZBnJQ8yTIgeM0EUSEMAIpkEMfD5r3Se55wy3pWye8gT4FOchCCjBPFkQ8LsQBJiGDJQ4yTmhIChyTnLe0mr3xM1v7398-fCu39j8k61qYcnS1jMoVIJQU1VZg4q07gzd3XXrxNo-rr_sm8gqBw5Q0cq8vFOEVuaoUPpyhv7VyoxW5mhlolsTNTatyL7aO1gEKLFw6fYM6dNa7eNazHnJdrvd5XLZ-cuhy3hBCeuWOCJdy7YQUpAMkIk00NMlCDTJgkAXLRWJtixpff3V7YFHycwYmx4SeqIkKjJE_aOpcO5AcaKOABJ0RZNECEeWfDiA0pF-duK2y9CjoVemcUgN3o4Z9gLqJaEhtNPSwyzJmWEKuvtmcn5kDXYqq4m6eTHeMQXTVM9P90_FKnk5J_TaYDhj8zxqMkluzlNOcVOOmlnhJympQiwtuPE_8jYLSw-HXkSLeWnc4dehogpQgb12YuCStXH1GNV1Wy4WU-f6F_x_3X0&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FCECAA6A5-ABA8-4923-82C3-91C7A1E528D9%3Fstore_ref%3DSB_A04121653ADMU0YI31T7Q-A09682133QC5KF32M9XPR%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB09RWTYMCF%2CB09R819BZS%2CB0BB7YVHV1%26lp_query%3Dsamsung%20s25%20ultra%205g%20mobile%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300000936703634%26i%3Daps%26aref%3Dr99E5ovUIy&ref_=sbx_be_s_3psl_mbd_mb1_logo&pd_rd_w=sVMnd&content-id=amzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892%3Aamzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_p=e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=yvuaG&pd_rd_r=a707dbac-909f-4983-a31d-e1b5a6c3a01c
+                              - img "ShineXPro" [ref=e2206]
+                            - link "One Stop Place For All Automotive Care Products" [ref=e2207] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkM1u00AUhUUroAQQVRZFyiqKRBZVJ7E98V-RhcaO07qlaeMkpe3GGtsT28J_nZkkbRd5EYTEQyCx5A3YwIIdb8EauQUkOLqLI91zdXS_WrDx_fPPrw_qT5EkTg7c6XTYO9w7bd0Tt7dmJE-uvOOFP705i6XYF5NUHy92twb70bW09OF4-HoC3Q4bBYNcjNzHUk_p3I1wsTY2_Q1kT_Zt1xnXn9cehoS95UVZfzIdurZ1vDd0Lux-Y1nbqBaez2f1RzjDN0XeSfLGi5hhQElQZBnJQ8yTIgeM0EUSEMAIpkEMfD5r3Se55wy3pWye8gT4FOchCCjBPFkQ8LsQBJiGDJQ4yTmhIChyTnLe0mr3xM1v7398-fCu39j8k61qYcnS1jMoVIJQU1VZg4q07gzd3XXrxNo-rr_sm8gqBw5Q0cq8vFOEVuaoUPpyhv7VyoxW5mhlolsTNTatyL7aO1gEKLFw6fYM6dNa7eNazHnJdrvd5XLZ-cuhy3hBCeuWOCJdy7YQUpAMkIk00NMlCDTJgkAXLRWJtixpff3V7YFHycwYmx4SeqIkKjJE_aOpcO5AcaKOABJ0RZNECEeWfDiA0pF-duK2y9CjoVemcUgN3o4Z9gLqJaEhtNPSwyzJmWEKuvtmcn5kDXYqq4m6eTHeMQXTVM9P90_FKnk5J_TaYDhj8zxqMkluzlNOcVOOmlnhJympQiwtuPE_8jYLSw-HXkSLeWnc4dehogpQgb12YuCStXH1GNV1Wy4WU-f6F_x_3X0&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FCECAA6A5-ABA8-4923-82C3-91C7A1E528D9%3Fstore_ref%3DSB_A04121653ADMU0YI31T7Q-A09682133QC5KF32M9XPR%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB09RWTYMCF%2CB09R819BZS%2CB0BB7YVHV1%26lp_query%3Dsamsung%20s25%20ultra%205g%20mobile%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300000936703634%26i%3Daps%26aref%3Dr99E5ovUIy&ref_=sbx_be_s_3psl_mbd_mb1_hl&pd_rd_w=sVMnd&content-id=amzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892%3Aamzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_p=e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=yvuaG&pd_rd_r=a707dbac-909f-4983-a31d-e1b5a6c3a01c
+                              - generic [ref=e2208]:
+                                - generic [ref=e2209]: One Stop Place For All Automotive Care Products
+                                - generic [ref=e2210]: One Stop Place For All Automotive Care Products
+                            - link "Shop ShineXPro" [ref=e2211] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkM1u00AUhUUroAQQVRZFyiqKRBZVJ7E98V-RhcaO07qlaeMkpe3GGtsT28J_nZkkbRd5EYTEQyCx5A3YwIIdb8EauQUkOLqLI91zdXS_WrDx_fPPrw_qT5EkTg7c6XTYO9w7bd0Tt7dmJE-uvOOFP705i6XYF5NUHy92twb70bW09OF4-HoC3Q4bBYNcjNzHUk_p3I1wsTY2_Q1kT_Zt1xnXn9cehoS95UVZfzIdurZ1vDd0Lux-Y1nbqBaez2f1RzjDN0XeSfLGi5hhQElQZBnJQ8yTIgeM0EUSEMAIpkEMfD5r3Se55wy3pWye8gT4FOchCCjBPFkQ8LsQBJiGDJQ4yTmhIChyTnLe0mr3xM1v7398-fCu39j8k61qYcnS1jMoVIJQU1VZg4q07gzd3XXrxNo-rr_sm8gqBw5Q0cq8vFOEVuaoUPpyhv7VyoxW5mhlolsTNTatyL7aO1gEKLFw6fYM6dNa7eNazHnJdrvd5XLZ-cuhy3hBCeuWOCJdy7YQUpAMkIk00NMlCDTJgkAXLRWJtixpff3V7YFHycwYmx4SeqIkKjJE_aOpcO5AcaKOABJ0RZNECEeWfDiA0pF-duK2y9CjoVemcUgN3o4Z9gLqJaEhtNPSwyzJmWEKuvtmcn5kDXYqq4m6eTHeMQXTVM9P90_FKnk5J_TaYDhj8zxqMkluzlNOcVOOmlnhJympQiwtuPE_8jYLSw-HXkSLeWnc4dehogpQgb12YuCStXH1GNV1Wy4WU-f6F_x_3X0&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FCECAA6A5-ABA8-4923-82C3-91C7A1E528D9%3Fstore_ref%3DSB_A04121653ADMU0YI31T7Q-A09682133QC5KF32M9XPR%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB09RWTYMCF%2CB09R819BZS%2CB0BB7YVHV1%26lp_query%3Dsamsung%20s25%20ultra%205g%20mobile%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300000936703634%26i%3Daps%26aref%3Dr99E5ovUIy&ref_=sbx_be_s_3psl_mbd_mb1_cta&pd_rd_w=sVMnd&content-id=amzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892%3Aamzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_p=e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_r=QTNPRNTJS3PEVFM5D2PJ&pd_rd_wg=yvuaG&pd_rd_r=a707dbac-909f-4983-a31d-e1b5a6c3a01c
+                              - generic [ref=e2214]:
+                                - text: Shop
+                                - generic [ref=e2215]:
+                                  - text: ShineXPro
+                                  - img [ref=e2216]
+          - generic [ref=e2223]:
+            - heading "Need help?" [level=2] [ref=e2226]
+            - generic [ref=e2227]:
+              - link "Visit the help section" [ref=e2228] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=201889520
+              - text: or
+              - link "contact us" [ref=e2229] [cursor=pointer]:
+                - /url: /gp/help/customer/contact-us
+          - generic [ref=e2232]:
+            - iframe [ref=e2233]:
+              - generic [ref=f2e3]:
+                - generic [ref=f2e4]: Click to navigate to product detail page Sponsored Ad. Product image. Branded image. BetterBulk Aluminum Foldable Phone Stand, Premium Metal Mobile Holder for Desk, Pocket Size Portable Stand for iPhone & Android Phones, Charging Friendly, Travel Friendly, Adjustable Viewing Angle. 499.
+                - img [ref=f2e12]
+                - link "Click to navigate to product detail page" [ref=f2e16] [cursor=pointer]:
+                  - /url: https://aax-eu-zaz.amazon.in/x/c/RLKxmCy0QFAwBxMzblXjyw0AAAGf-rhknwoAAAH_AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICBxXKME/clv1c_ek-ggwfWLcTCTRHeScs1fkAZPcLxvpx6WG9JbIwTVKuwMGjPtXr15FJlJJdKwOgbZtOUmx-sKtOF6n7W6ae97z6lvFLZVKileSE_AMQQKsmOiwzFOh41OLeL7f8Q6kZFu4rcDtLyHbu35P-khH4iPndYo-Us1lfpK8D7_EL67F7ndICb2vINh4usrj7ElEKgH_GtZ2uq7eJw9kt1kuij8uwSG2i-DUaqRpZcsFsO8f47_TcurMl8hyI1ztPGBN0RTm4f6t2K_ZJvIcLpoRPin7aS2xh94shPeMJwYspiMG4QZXNAWPj2xj1oBu6z_hrfIHoRiC9dmMjecAQxuafboMNH1EPDIDNTQh8dbpbm_lNtttoL_CvMKchemdAnWZXGdx4U4XYi40_Tl4hE4lIslol_ua2Nm79kHKCAKf_jtjkZW1EPEQsc2drIu06ruqldunnDrpvbovbroy9q0YRD8Kd7GCpKYB2NQIAn8Q8Wx_94K5XY7b-t_p5XDMOrz7hmoYhZiKw686Lf-GZjqg9RnWGT_amnxP3FBzmuFkwdtPTMOI8VAQeLqX0wRQjvgnhGZBK5vyH1sDzQ4WDiv6LdAahQgEHWEwV5juaSEnAWMWlEqOc43_j4HQyUfnmDXWDVZWNzZrfL8AUs34es-Snbi5vlogyKuYXGbUeuhX7RbqZFNvzpVXzE0d9Vnkc05ooWH1YAztSapq0yM2cMMoJZRrpcoKzWgZ3rxx-IffP1yEHCamjoGu5rjgYqxAgZKaxxQMmQcJoyR0zJoN0JtPbf8pDi7C6WvHuSctyWbxYAvtI31ofIZMjAAVMa-XGP4EoGcYdjXdUI3J2XYlgB_17cSKy1GuguU2bAhXUrGbm2FzBk3Ti9_I_urE7i0LYm1vpjnxwdjp5LWqSckTytPjYIHFE_tY-3NrM9Tp90MDtQAFtII6HFQrNQJ_yuCPDzOuDBDLrV7D3rtK_sKiIksXL40AN_EtJhPv6cfWP--KZPHNuGCNuw1UzKyjjrTvhdT-l3xZLeyJmGg-Ae3ycDe3NesZvdjBI/http://www.amazon.in/dp/B0H4W6VJ6M/ref=syn_sd_onsite_desktop_0?ie=UTF8&psc=1&pd_rd_plhdr=t&aref=AXrO9C72QR
+            - button "Leave feedback on Sponsored advertisement" [ref=e2235] [cursor=pointer]:
+              - generic [ref=e2236]: Sponsored
+        - link "Go back to filtering menu" [ref=e2238] [cursor=pointer]:
+          - /url: "#s-skipLinkTargetForFilterOptions"
+      - dialog "Filters" [ref=e2239]:
+        - generic [ref=e2240]:
+          - link "Skip to main search results" [ref=e2241] [cursor=pointer]:
+            - /url: "#s-skipLinkTargetForMainSearchResults"
+          - generic [ref=e2243]:
+            - generic [ref=e2247]:
+              - group [ref=e2248]:
+                - heading "Popular Shopping Ideas" [level=2] [ref=e2249]
+                - list [ref=e2250]:
+                  - listitem [ref=e2251]:
+                    - link "512gb" [ref=e2253] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile+512+gb&ref=sr_nr_p_rag_integrated_qb_0
+                  - listitem [ref=e2254]:
+                    - link "Fast Charger" [ref=e2256] [cursor=pointer]:
+                      - /url: /s?k=samsung+45+watt+fast+charger&ref=sr_nr_p_rag_integrated_qb_1
+                  - listitem [ref=e2257]:
+                    - link "Flip Cover" [ref=e2259] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile+flip+cover&ref=sr_nr_p_rag_integrated_qb_2
+                  - listitem [ref=e2260]:
+                    - link "Back Cover" [ref=e2262] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile+back+cover&ref=sr_nr_p_rag_integrated_qb_3
+                  - listitem [ref=e2263]:
+                    - button "See more" [ref=e2266] [cursor=pointer]: See more
+              - separator [ref=e2268]
+              - group "Delivery Day" [ref=e2269]:
+                - heading "Delivery Day" [level=2] [ref=e2270]
+                - list "Delivery Day" [ref=e2271]:
+                  - listitem "Popular Shopping Ideas" [ref=e2272]:
+                    - link "Apply the filter Get It by Tomorrow to narrow results" [ref=e2274] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_90%3A6741118031&dc&qid=1786617815&rnid=6741116031&ref=sr_nr_p_90_1&ds=v1%3AVFlKW6kxq%2FiLIKvpZ0jnxzQKqt7PWQsBor3n3qt9ZzU
+                      - checkbox [ref=e2277]
+                      - text: Get It by Tomorrow
+                  - listitem "Popular Shopping Ideas" [ref=e2279]:
+                    - link "Apply the filter Get It in 2 Days to narrow results" [ref=e2281] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_90%3A20912642031&dc&qid=1786617815&rnid=6741116031&ref=sr_nr_p_90_2&ds=v1%3A7Com%2FlyI862IuICBgoUA%2BTSBKvaap%2FZCxBisXx33yPg
+                      - checkbox [ref=e2284]
+                      - text: Get It in 2 Days
+                - heading "Eligible for Free Delivery" [level=2] [ref=e2286]
+                - list "Eligible for Free Delivery" [ref=e2287]:
+                  - listitem "Popular Shopping Ideas" [ref=e2288]:
+                    - link "Apply the filter Free Shipping to narrow results" [ref=e2290] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_free_shipping_eligible%3A205563695031&dc&qid=1786617815&rnid=205563694031&ref=sr_nr_p_n_free_shipping_eligible_1&ds=v1%3AKJz9mMSZ22v1s99sLtpO%2BKD17i8vIO3MAmQGXeWRW4E
+                      - checkbox [ref=e2293]
+                      - text: Free Shipping
+                      - generic [ref=e2295]: Get FREE Shipping on eligible orders shipped by Amazon
+              - group "Brands" [ref=e2296]:
+                - heading "Brands" [level=2] [ref=e2297]
+                - list "Brands" [ref=e2298]:
+                  - listitem "Popular Shopping Ideas" [ref=e2299]:
+                    - link "Apply the filter Samsung to narrow results" [ref=e2301] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_123%3A46655&dc&qid=1786617815&rnid=91049095031&ref=sr_nr_p_123_1&ds=v1%3AU722%2BYIMsg4YQ7U9%2BvvrDCVWy0aNvz8sgOCLtz6kwJM
+                      - checkbox [ref=e2304]
+                      - text: Samsung
+                  - listitem "Popular Shopping Ideas" [ref=e2306]:
+                    - link "Apply the filter OnePlus to narrow results" [ref=e2308] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_123%3A253649&dc&qid=1786617815&rnid=91049095031&ref=sr_nr_p_123_2&ds=v1%3AomAkHlDNLrbuOLRYiR4Dhhin46YR%2BlDSGmDvlcoH%2F0w
+                      - checkbox [ref=e2311]
+                      - text: OnePlus
+                  - listitem "Popular Shopping Ideas" [ref=e2313]:
+                    - link "Apply the filter OPPO to narrow results" [ref=e2315] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_123%3A559198&dc&qid=1786617815&rnid=91049095031&ref=sr_nr_p_123_3&ds=v1%3AQCkndnsLyXSUiKu5dm9G%2BYllHzQYTWTZldg38Q09SD0
+                      - checkbox [ref=e2318]
+                      - text: OPPO
+                  - listitem "Popular Shopping Ideas" [ref=e2320]:
+                    - link "Apply the filter Lava to narrow results" [ref=e2322] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_123%3A940997&dc&qid=1786617815&rnid=91049095031&ref=sr_nr_p_123_4&ds=v1%3A8jqshCeb6oFmAfke%2FlM4g7zEm9JpHPIYognaaddEC6k
+                      - checkbox [ref=e2325]
+                      - text: Lava
+              - group "Storage Capacity" [ref=e2327]:
+                - heading "Storage Capacity" [level=2] [ref=e2328]
+                - list "Storage Capacity" [ref=e2329]:
+                  - listitem "Popular Shopping Ideas" [ref=e2330]:
+                    - link "Apply the filter 64 GB to narrow results" [ref=e2332] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-1003492455111%3A81332998031&dc&qid=1786617815&rnid=44349045031&ref=sr_nr_p_n_g-1003492455111_1&ds=v1%3AnPSXfSVaGCuw%2FDRfA%2BmY7%2BRl8YmauyJf4E04jVoR7%2Bg
+                      - checkbox [ref=e2335]
+                      - text: 64 GB
+                  - listitem "Popular Shopping Ideas" [ref=e2337]:
+                    - link "Apply the filter 128 GB to narrow results" [ref=e2339] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-1003492455111%3A81332994031&dc&qid=1786617815&rnid=44349045031&ref=sr_nr_p_n_g-1003492455111_2&ds=v1%3A%2F%2Fg6euXlVrHHq3Tu6e5LtwJH286DjfCR6msycHw%2F%2FHQ
+                      - checkbox [ref=e2342]
+                      - text: 128 GB
+                  - listitem "Popular Shopping Ideas" [ref=e2344]:
+                    - link "Apply the filter 256 GB to narrow results" [ref=e2346] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-1003492455111%3A81332996031&dc&qid=1786617815&rnid=44349045031&ref=sr_nr_p_n_g-1003492455111_3&ds=v1%3A26J2YQgVnodJoQVgNgPOXn0fYLhCeIbQ%2B3smHjyRa08
+                      - checkbox [ref=e2349]
+                      - text: 256 GB
+                  - listitem "Popular Shopping Ideas" [ref=e2351]:
+                    - link "Apply the filter 512 GB & above to narrow results" [ref=e2353] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-1003492455111%3A92070749031&dc&qid=1786617815&rnid=44349045031&ref=sr_nr_p_n_g-1003492455111_4&ds=v1%3AUHO%2ByjYJqPiRVFE6AQv7Wet%2BfzUM%2BD2PDb7i7cAfsC4
+                      - checkbox [ref=e2356]
+                      - text: 512 GB & above
+              - group "Customer Reviews" [ref=e2358]:
+                - heading "Customer Reviews" [level=2] [ref=e2359]
+                - list "Customer Reviews" [ref=e2360]:
+                  - listitem [ref=e2361]:
+                    - link "Apply the filter 4 Stars & Up to narrow results" [ref=e2364] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_72%3A1318476031&dc&qid=1786617815&rnid=1318475031&ref=sr_nr_p_72_1&ds=v1%3A7XXDAsC3uHKwnN%2F7g%2F6Btth%2F91c0UTZyAA4Jkr5El3I
+                      - generic [ref=e2366]: 4 Stars
+                      - text: "& Up"
+              - group "RAM Size" [ref=e2367]:
+                - heading "RAM Size" [level=2] [ref=e2368]
+                - list "RAM Size" [ref=e2369]:
+                  - listitem "Popular Shopping Ideas" [ref=e2370]:
+                    - link "Apply the filter 4 to 5.9 GB to narrow results" [ref=e2372] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-1003495121111%3A44897296031&dc&qid=1786617815&rnid=44897277031&ref=sr_nr_p_n_g-1003495121111_1&ds=v1%3AgeTS%2BLlO30BgXHWjIuBsCoHy4h67cQXoyvpJJAn5Kpk
+                      - checkbox [ref=e2375]
+                      - text: 4 to 5.9 GB
+                  - listitem "Popular Shopping Ideas" [ref=e2377]:
+                    - link "Apply the filter 8 to 9.9 GB to narrow results" [ref=e2379] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-1003495121111%3A44897288031&dc&qid=1786617815&rnid=44897277031&ref=sr_nr_p_n_g-1003495121111_2&ds=v1%3AbMrkmYRI6b7vmGgR8vsBNlu2GQxN%2BnSGcrdtp9lAj5g
+                      - checkbox [ref=e2382]
+                      - text: 8 to 9.9 GB
+                  - listitem "Popular Shopping Ideas" [ref=e2384]:
+                    - link "Apply the filter 10 GB & Above to narrow results" [ref=e2386] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-1003495121111%3A44897292031&dc&qid=1786617815&rnid=44897277031&ref=sr_nr_p_n_g-1003495121111_3&ds=v1%3ATReK4KWDGwc%2BraqItLAL5s5HYE97fOY3YxLwccg4jaQ
+                      - checkbox [ref=e2389]
+                      - text: 10 GB & Above
+              - group "Item Condition" [ref=e2391]:
+                - heading "Item Condition" [level=2] [ref=e2392]
+                - list "Item Condition" [ref=e2393]:
+                  - listitem "Popular Shopping Ideas" [ref=e2394]:
+                    - link "Apply the filter New to narrow results" [ref=e2396] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_condition-type%3A8609960031&dc&qid=1786617815&rnid=8609959031&ref=sr_nr_p_n_condition-type_1&ds=v1%3ARhrVUmQAvolGotlWKMIE%2Bn0J%2FF5fBkZV6xYLaWDcoEY
+                      - checkbox [ref=e2399]
+                      - text: New
+              - group [ref=e2401]:
+                - generic [ref=e2402]:
+                  - generic [ref=e2403]: Price
+                  - generic [ref=e2406]:
+                    - generic [ref=e2407]:
+                      - generic [ref=e2408]: ₹9,600
+                      - generic [ref=e2409]: –
+                      - generic [ref=e2410]: ₹84,800+
+                    - generic [ref=e2412]:
+                      - generic:
+                        - slider "Minimum price": "0"
+                      - generic [ref=e2413]:
+                        - slider "Maximum price": "167"
+                - list [ref=e2414]:
+                  - listitem [ref=e2415]:
+                    - link "Up to ₹44,000" [ref=e2417] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_36%3A-4400000&dc&qid=1786617815&rnid=1318502031&ref=sr_nr_p_36_1&ds=v1%3AhsE6TsIky%2FqHZQ0kHeYNaZAVUgzXvsePUQ3OFvMPCJQ
+                  - listitem [ref=e2418]:
+                    - link "₹44,000 - ₹60,000" [ref=e2420] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_36%3A4400000-6000000&dc&qid=1786617815&rnid=1318502031&ref=sr_nr_p_36_2&ds=v1%3AAgRrfWaKGM02UBe6ryHyhI%2FqIBRBTsRxrGX5cRXkktc
+                  - listitem [ref=e2421]:
+                    - link "₹60,000 - ₹86,000" [ref=e2423] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_36%3A6000000-8600000&dc&qid=1786617815&rnid=1318502031&ref=sr_nr_p_36_3&ds=v1%3AWbsNyg2o%2FC4WMUl%2FJZbo7xwQKKRXMKluxtpUVrvF8hw
+                  - listitem [ref=e2424]:
+                    - link "Over ₹86,000" [ref=e2426] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_36%3A8600000-&dc&qid=1786617815&rnid=1318502031&ref=sr_nr_p_36_4&ds=v1%3AVtf6XK%2B2i0ufBuz9MSkwwx685gCCs%2BpH5ulYeuDAGEU
+                - heading "Deals & Discounts" [level=2] [ref=e2427]
+                - list "Deals & Discounts" [ref=e2428]:
+                  - listitem [ref=e2429]:
+                    - link "All Discounts" [ref=e2431] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_deal_type%3A26921226031&dc&qid=1786617815&rnid=26921223031&ref=sr_nr_p_n_deal_type_1&ds=v1%3APY%2FwlCVXqum9Ph4AAIxCICvSVmdDbmqvey8KjKKyt48
+                  - listitem [ref=e2432]:
+                    - link "Coupons" [ref=e2434] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_deal_type%3A210770212031&dc&qid=1786617815&rnid=26921223031&ref=sr_nr_p_n_deal_type_2&ds=v1%3A47o0jAk3h3qsjn174unJT7%2BDCnuq9wvohINEUadbq0s
+                  - listitem [ref=e2435]:
+                    - link "Today's Deals" [ref=e2437] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_deal_type%3A26921224031&dc&qid=1786617815&rnid=26921223031&ref=sr_nr_p_n_deal_type_3&ds=v1%3AYIoLRCUYhu3u6M6PgcImaKmoEIwlUVAIwQc5QhShioc
+              - group "Battery Capacity" [ref=e2438]:
+                - heading "Battery Capacity" [level=2] [ref=e2439]
+                - list "Battery Capacity" [ref=e2440]:
+                  - listitem "Popular Shopping Ideas" [ref=e2441]:
+                    - link "Apply the filter Up to 2,999 mAh to narrow results" [ref=e2443] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-101015098008111%3A91805328031&dc&qid=1786617815&rnid=91805324031&ref=sr_nr_p_n_g-101015098008111_1&ds=v1%3A0XYj4W7%2Bm9YvtR97U3XhmzkaPgfWW28BwChdqZQLkRI
+                      - checkbox [ref=e2446]
+                      - text: Up to 2,999 mAh
+                  - listitem "Popular Shopping Ideas" [ref=e2448]:
+                    - link "Apply the filter 4,000 to 4,999 mAh to narrow results" [ref=e2450] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-101015098008111%3A91805325031&dc&qid=1786617815&rnid=91805324031&ref=sr_nr_p_n_g-101015098008111_2&ds=v1%3AbipryJ%2BvRb%2BtBXcn1LExCCxW62Oh57odTsrzqXjbAeU
+                      - checkbox [ref=e2453]
+                      - text: 4,000 to 4,999 mAh
+                  - listitem "Popular Shopping Ideas" [ref=e2455]:
+                    - link "Apply the filter 5,000 to 5,999 mAh to narrow results" [ref=e2457] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-101015098008111%3A91805326031&dc&qid=1786617815&rnid=91805324031&ref=sr_nr_p_n_g-101015098008111_3&ds=v1%3Ao5um4Ri6srVA16MPa7YnvnvFKrUDanDbvdFMelxn49c
+                      - checkbox [ref=e2460]
+                      - text: 5,000 to 5,999 mAh
+                  - listitem "Popular Shopping Ideas" [ref=e2462]:
+                    - link "Apply the filter 6,000 mAh & Above to narrow results" [ref=e2464] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-101015098008111%3A92071917031&dc&qid=1786617815&rnid=91805324031&ref=sr_nr_p_n_g-101015098008111_4&ds=v1%3APF15Azi9bWSvZeNDwNCyJQJP1Y%2F8Z0q9056e%2BGDunL4
+                      - checkbox [ref=e2467]
+                      - text: 6,000 mAh & Above
+              - group "Discount" [ref=e2469]:
+                - heading "Discount" [level=2] [ref=e2470]
+                - list "Discount" [ref=e2471]:
+                  - listitem [ref=e2472]:
+                    - link "10% Off or more" [ref=e2474] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_pct-off-with-tax%3A2665399031&dc&qid=1786617815&rnid=2665398031&ref=sr_nr_p_n_pct-off-with-tax_1&ds=v1%3AHQXKDHPwVdXK0yielbjX68DP8gHBJEEcUdTpPAfIsAI
+                  - listitem [ref=e2475]:
+                    - link "25% Off or more" [ref=e2477] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_pct-off-with-tax%3A2665400031&dc&qid=1786617815&rnid=2665398031&ref=sr_nr_p_n_pct-off-with-tax_2&ds=v1%3AwFnse%2BFOUNKHEJVOzlzZQvILx9Onv9in422KXb11NUQ
+                  - listitem [ref=e2478]:
+                    - link "35% Off or more" [ref=e2480] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_pct-off-with-tax%3A2665402031&dc&qid=1786617815&rnid=2665398031&ref=sr_nr_p_n_pct-off-with-tax_3&ds=v1%3AAInmVFwneNFOFWk35mib%2B8BJrCqYU6ACHDHjOMxWOow
+                  - listitem [ref=e2481]:
+                    - generic [ref=e2482]: 50% Off or more
+                  - listitem [ref=e2483]:
+                    - generic [ref=e2484]: 60% Off or more
+                  - listitem [ref=e2485]:
+                    - generic [ref=e2486]: 70% Off or more
+              - group "Cell Phone Brands" [ref=e2487]:
+                - heading "Cell Phone Brands" [level=2] [ref=e2488]
+                - list "Cell Phone Brands" [ref=e2489]:
+                  - listitem "Popular Shopping Ideas" [ref=e2490]:
+                    - link "Apply the filter Top Brands to narrow results" [ref=e2492] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_format_browse-bin%3A30678580031&dc&qid=1786617815&rnid=30678573031&ref=sr_nr_p_n_format_browse-bin_1&ds=v1%3AJYHt26fi56wnpP3JN8r%2B%2FesSqynVgYJnjTH5bTIhDAE
+                      - checkbox [ref=e2495]
+                      - text: Top Brands
+              - group "Cellular Technology" [ref=e2497]:
+                - heading "Cellular Technology" [level=2] [ref=e2498]
+                - list "Cellular Technology" [ref=e2499]:
+                  - listitem "Popular Shopping Ideas" [ref=e2500]:
+                    - link "Apply the filter 4G to narrow results" [ref=e2502] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-1003469290111%3A33962379031&dc&qid=1786617815&rnid=33962288031&ref=sr_nr_p_n_g-1003469290111_1&ds=v1%3AQ2VkViO%2Bdncw0b7xlKowSPjQoN615zH2SLyqflDfZq8
+                      - checkbox [ref=e2505]
+                      - text: 4G
+                  - listitem "Popular Shopping Ideas" [ref=e2507]:
+                    - link "Apply the filter 5G to narrow results" [ref=e2509] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-1003469290111%3A33962382031&dc&qid=1786617815&rnid=33962288031&ref=sr_nr_p_n_g-1003469290111_2&ds=v1%3A2jGK%2FaFOGiXZqmDFKxLkczCY%2F%2FLQCz6cawaDoTkJuEw
+                      - checkbox [ref=e2512]
+                      - text: 5G
+              - group "Display Type" [ref=e2514]:
+                - heading "Display Type" [level=2] [ref=e2515]
+                - list "Display Type" [ref=e2516]:
+                  - listitem "Popular Shopping Ideas" [ref=e2517]:
+                    - link "Apply the filter AMOLED to narrow results" [ref=e2519] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-101013595158111%3A66009619031&dc&qid=1786617815&rnid=66009617031&ref=sr_nr_p_n_g-101013595158111_1&ds=v1%3ArzGoUuaaCSDDmHg46tOsspjpzp16vHcDFDW6dxyD1nI
+                      - checkbox [ref=e2522]
+                      - text: AMOLED
+                  - listitem "Popular Shopping Ideas" [ref=e2524]:
+                    - link "Apply the filter LCD to narrow results" [ref=e2526] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-101013595158111%3A66009618031&dc&qid=1786617815&rnid=66009617031&ref=sr_nr_p_n_g-101013595158111_2&ds=v1%3AzNtwG33UHUxaCs99%2FYvxYm%2BvKfYXm47LxxTHGqo3Fnw
+                      - checkbox [ref=e2529]
+                      - text: LCD
+              - group "Camera Resolution" [ref=e2531]:
+                - heading "Camera Resolution" [level=2] [ref=e2532]
+                - list "Camera Resolution" [ref=e2533]:
+                  - listitem "Popular Shopping Ideas" [ref=e2534]:
+                    - link "Apply the filter 20 MP & above to narrow results" [ref=e2536] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-1004151207091%3A1898707031&dc&qid=1786617815&rnid=1898694031&ref=sr_nr_p_n_g-1004151207091_1&ds=v1%3ACXJvf%2Bzbq1jeawrVEP8Cp21R2jkhvXjC0ClNA4fUjNA
+                      - checkbox [ref=e2539]
+                      - text: 20 MP & above
+              - group "Mobile Phone Primary Camera Resolution" [ref=e2541]:
+                - heading "Mobile Phone Primary Camera Resolution" [level=2] [ref=e2542]
+                - list "Mobile Phone Primary Camera Resolution" [ref=e2543]:
+                  - listitem "Popular Shopping Ideas" [ref=e2544]:
+                    - link "Apply the filter 12 - 15.9 MP to narrow results" [ref=e2546] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_feature_fourteen_browse-bin%3A21329554031&dc&qid=1786617815&rnid=21345983031&ref=sr_nr_p_n_feature_fourteen_browse-bin_1&ds=v1%3AO5337UbEx%2BOJDH8TQlIUepezB6rKZQH8mO5UpxDATsg
+                      - checkbox [ref=e2549]
+                      - text: 12 - 15.9 MP
+                  - listitem "Popular Shopping Ideas" [ref=e2551]:
+                    - link "Apply the filter 32 MP & Above to narrow results" [ref=e2553] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_feature_fourteen_browse-bin%3A21329559031&dc&qid=1786617815&rnid=21345983031&ref=sr_nr_p_n_feature_fourteen_browse-bin_2&ds=v1%3AEz5I3xPxGTLhFFU7cxlfmGrbFuXaVpv%2FoK6XWZS8DeA
+                      - checkbox [ref=e2556]
+                      - text: 32 MP & Above
+              - group "Processor Speed" [ref=e2558]:
+                - heading "Processor Speed" [level=2] [ref=e2559]
+                - list "Processor Speed" [ref=e2560]:
+                  - listitem "Popular Shopping Ideas" [ref=e2561]:
+                    - link "Apply the filter 2 - 2.4 GHz to narrow results" [ref=e2563] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_feature_nine_browse-bin%3A8561126031&dc&qid=1786617815&rnid=8561123031&ref=sr_nr_p_n_feature_nine_browse-bin_1&ds=v1%3AExaPzNp1MdcP9iTwX2OZmosrUKt3gVLqlQrKvtYxsNw
+                      - checkbox [ref=e2566]
+                      - text: 2 - 2.4 GHz
+                  - listitem "Popular Shopping Ideas" [ref=e2568]:
+                    - link "Apply the filter 2.5 GHz & Above to narrow results" [ref=e2570] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_feature_nine_browse-bin%3A8561127031&dc&qid=1786617815&rnid=8561123031&ref=sr_nr_p_n_feature_nine_browse-bin_2&ds=v1%3AaM9TEu8tBYQKUf3rRgxkqDx%2FHEtO3%2B%2FXDE4uTMa3gqg
+                      - checkbox [ref=e2573]
+                      - text: 2.5 GHz & Above
+              - group "Colour" [ref=e2575]:
+                - heading "Colour" [level=2] [ref=e2576]
+                - list "Colour" [ref=e2577]:
+                  - listitem [ref=e2578]:
+                    - generic:
+                      - link "Apply the filter Black to narrow results":
+                        - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_size_two_browse-vebin%3A15563995031&dc&qid=1786617815&rnid=15563994031&ref=sr_nr_p_n_size_two_browse-vebin_1&ds=v1%3AlpQod%2FmsqyeRIryLjSC8D1BUH%2FbyLy7mCzp6P0G0pwc
+                  - listitem [ref=e2580]:
+                    - generic:
+                      - link "Apply the filter Blue to narrow results":
+                        - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_size_two_browse-vebin%3A15564007031&dc&qid=1786617815&rnid=15563994031&ref=sr_nr_p_n_size_two_browse-vebin_2&ds=v1%3A6Ejtvl78Ssuk2QLqTwTHm%2BcoPENXqkO90RXbySutpr4
+              - group "Pay On Delivery" [ref=e2582]:
+                - heading "Pay On Delivery" [level=2] [ref=e2583]
+                - list "Pay On Delivery" [ref=e2584]:
+                  - listitem "Popular Shopping Ideas" [ref=e2585]:
+                    - link "Apply the filter Eligible for Pay On Delivery to narrow results" [ref=e2587] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_is_cod_eligible%3A4931671031&dc&qid=1786617815&rnid=4931670031&ref=sr_nr_p_n_is_cod_eligible_1&ds=v1%3Ai%2Fx8%2F%2Fig7zCfrKsOA6jZbAhfdz60S2UP9JStOIV%2BLqg
+                      - checkbox [ref=e2590]
+                      - text: Eligible for Pay On Delivery
+              - group "Screen Size" [ref=e2592]:
+                - heading "Screen Size" [level=2] [ref=e2593]
+                - list "Screen Size" [ref=e2594]:
+                  - listitem "Popular Shopping Ideas" [ref=e2595]:
+                    - link "Apply the filter 15 to 17.9 cm to narrow results" [ref=e2597] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_feature_browse-bin%3A212266964031&dc&qid=1786617815&rnid=212266959031&ref=sr_nr_p_n_feature_browse-bin_1&ds=v1%3A6VyewmLfga%2BGWwArAI5Y59KE8tflHid9B7bQQbdClHE
+                      - checkbox [ref=e2600]
+                      - text: 15 to 17.9 cm
+              - group "SIM Card Slot Count" [ref=e2602]:
+                - heading "SIM Card Slot Count" [level=2] [ref=e2603]
+                - list "SIM Card Slot Count" [ref=e2604]:
+                  - listitem "Popular Shopping Ideas" [ref=e2605]:
+                    - link "Apply the filter Single SIM to narrow results" [ref=e2607] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-1002989427111%3A27179458031&dc&qid=1786617815&rnid=27179439031&ref=sr_nr_p_n_g-1002989427111_1&ds=v1%3AvTIWdRNl%2Bc0YHR8pyKKyo68tv%2FssKzPYyMwhAxe%2FWoM
+                      - checkbox [ref=e2610]
+                      - text: Single SIM
+                  - listitem "Popular Shopping Ideas" [ref=e2612]:
+                    - link "Apply the filter Dual SIM to narrow results" [ref=e2614] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-1002989427111%3A27179459031&dc&qid=1786617815&rnid=27179439031&ref=sr_nr_p_n_g-1002989427111_2&ds=v1%3AqIKmIY8qNPTL81ls3LBQ518hLkl4R5pOO%2BfBuqzi3nI
+                      - checkbox [ref=e2617]
+                      - text: Dual SIM
+              - group "Availability" [ref=e2619]:
+                - heading "Availability" [level=2] [ref=e2620]
+                - list "Availability" [ref=e2621]:
+                  - listitem "Popular Shopping Ideas" [ref=e2622]:
+                    - link "Apply the filter Include Out of Stock to narrow results" [ref=e2624] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_availability%3A1318485031&dc&qid=1786617815&rnid=1318483031&ref=sr_nr_p_n_availability_2&ds=v1%3AxcmXaOrBbqieLZw%2FEjQZgv0bsqPM%2F5WgeZ%2FaryF7O3w
+                      - checkbox [ref=e2627]
+                      - text: Include Out of Stock
+              - group "Front Camera Resolution" [ref=e2629]:
+                - heading "Front Camera Resolution" [level=2] [ref=e2630]
+                - list "Front Camera Resolution" [ref=e2631]:
+                  - listitem "Popular Shopping Ideas" [ref=e2632]:
+                    - link "Apply the filter 7.0 to 9.9 MP to narrow results" [ref=e2634] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-1003565058111%3A61505201031&dc&qid=1786617815&rnid=61505195031&ref=sr_nr_p_n_g-1003565058111_1&ds=v1%3AkEotBLgAuGp1v%2BWtjxQfOOOiwIxDYViUYu6H8dAYsTc
+                      - checkbox [ref=e2637]
+                      - text: 7.0 to 9.9 MP
+                  - listitem "Popular Shopping Ideas" [ref=e2639]:
+                    - link "Apply the filter 10.0 to 12.9 MP to narrow results" [ref=e2641] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-1003565058111%3A61505199031&dc&qid=1786617815&rnid=61505195031&ref=sr_nr_p_n_g-1003565058111_2&ds=v1%3ArL4mtq46lBl9tq7HZyCZO4hwpdOTSTNXCMKQE4ix5cs
+                      - checkbox [ref=e2644]
+                      - text: 10.0 to 12.9 MP
+                  - listitem "Popular Shopping Ideas" [ref=e2646]:
+                    - link "Apply the filter 13.0 MP & above to narrow results" [ref=e2648] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-1003565058111%3A61505197031&dc&qid=1786617815&rnid=61505195031&ref=sr_nr_p_n_g-1003565058111_3&ds=v1%3A3Rc6V1WkF2XEb4YQKoq5cT8wI07O1T859C6Zt38ou8M
+                      - checkbox [ref=e2651]
+                      - text: 13.0 MP & above
+              - group "Video Capture Resolution" [ref=e2653]:
+                - heading "Video Capture Resolution" [level=2] [ref=e2654]
+                - list "Video Capture Resolution" [ref=e2655]:
+                  - listitem "Popular Shopping Ideas" [ref=e2656]:
+                    - link "Apply the filter 1080p to narrow results" [ref=e2658] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-1003305462111%3A28430295031&dc&qid=1786617815&rnid=28430291031&ref=sr_nr_p_n_g-1003305462111_1&ds=v1%3AVLTOUXrYuS51MpHR7pkbqYSoP6lIqi7ElDWFy59F5NM
+                      - checkbox [ref=e2661]
+                      - text: 1080p
+                  - listitem "Popular Shopping Ideas" [ref=e2663]:
+                    - link "Apply the filter 4k to narrow results" [ref=e2665] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-1003305462111%3A28430294031&dc&qid=1786617815&rnid=28430291031&ref=sr_nr_p_n_g-1003305462111_2&ds=v1%3AqI99%2FOzY8k0PvEKr32GaCCfA3MyqnY1M8o%2FenbJLSxk
+                      - checkbox [ref=e2668]
+                      - text: 4k
+                  - listitem "Popular Shopping Ideas" [ref=e2670]:
+                    - link "Apply the filter 8k to narrow results" [ref=e2672] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-1003305462111%3A28430296031&dc&qid=1786617815&rnid=28430291031&ref=sr_nr_p_n_g-1003305462111_3&ds=v1%3ARxTfLuDsrbhQ0PRJR1ATAiaJOPhqj%2B2gXNqvVXubOCM
+                      - checkbox [ref=e2675]
+                      - text: 8k
+              - group "New Arrivals" [ref=e2677]:
+                - heading "New Arrivals" [level=2] [ref=e2678]
+                - list "New Arrivals" [ref=e2679]:
+                  - listitem [ref=e2680]:
+                    - link "Last 90 days" [ref=e2682] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_date_first_available_absolute%3A1318488031&dc&qid=1786617815&rnid=1318486031&ref=sr_nr_p_n_date_first_available_absolute_1&ds=v1%3AYdfeH6rv3JNrVThR7d9dK6nlvTghQyAd2LRtWuK8yUU
+              - group "Connector Type" [ref=e2683]:
+                - heading "Connector Type" [level=2] [ref=e2684]
+                - list "Connector Type" [ref=e2685]:
+                  - listitem "Popular Shopping Ideas" [ref=e2686]:
+                    - link "Apply the filter 3.5mm Jack to narrow results" [ref=e2688] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-1002085485111%3A27403492031&dc&qid=1786617815&rnid=27403487031&ref=sr_nr_p_n_g-1002085485111_1&ds=v1%3AkQKZXOxO83HAM6Vp3DcIYnzas82bLHl86crbhjScq9g
+                      - checkbox [ref=e2691]
+                      - text: 3.5mm Jack
+                  - listitem "Popular Shopping Ideas" [ref=e2693]:
+                    - link "Apply the filter USB Type C to narrow results" [ref=e2695] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-1002085485111%3A27403491031&dc&qid=1786617815&rnid=27403487031&ref=sr_nr_p_n_g-1002085485111_2&ds=v1%3A8dtYVgYepeGoYMT8StxLszTAEG%2BrPRjTo3mo2rAXcKU
+                      - checkbox [ref=e2698]
+                      - text: USB Type C
+              - group "Security Feature" [ref=e2700]:
+                - heading "Security Feature" [level=2] [ref=e2701]
+                - list "Security Feature" [ref=e2702]:
+                  - listitem "Popular Shopping Ideas" [ref=e2703]:
+                    - link "Apply the filter Fingerprint Recognition to narrow results" [ref=e2705] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-1002085472111%3A27355812031&dc&qid=1786617815&rnid=27355796031&ref=sr_nr_p_n_g-1002085472111_1&ds=v1%3A8IoUIIAsniYfae1YbA0ts4aVJpi%2FaF8iLlBFILR0pQw
+                      - checkbox [ref=e2708]
+                      - text: Fingerprint Recognition
+              - group "Connectivity" [ref=e2710]:
+                - heading "Connectivity" [level=2] [ref=e2711]
+                - list "Connectivity" [ref=e2712]:
+                  - listitem "Popular Shopping Ideas" [ref=e2713]:
+                    - link "Apply the filter Bluetooth to narrow results" [ref=e2715] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-1002112230111%3A27363277031&dc&qid=1786617815&rnid=27363274031&ref=sr_nr_p_n_g-1002112230111_1&ds=v1%3AGVVLEfa8Nl1NwtSwTonp4v4Jt8YPYUjXNjUzME3MOZk
+                      - checkbox [ref=e2718]
+                      - text: Bluetooth
+                  - listitem "Popular Shopping Ideas" [ref=e2720]:
+                    - link "Apply the filter Infrared to narrow results" [ref=e2722] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-1002112230111%3A27363275031&dc&qid=1786617815&rnid=27363274031&ref=sr_nr_p_n_g-1002112230111_2&ds=v1%3Af%2BZLPrRUumwp6VgrACOImo%2Fhk3%2FcztgOS5UdgoK425c
+                      - checkbox [ref=e2725]
+                      - text: Infrared
+                  - listitem "Popular Shopping Ideas" [ref=e2727]:
+                    - link "Apply the filter NFC to narrow results" [ref=e2729] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-1002112230111%3A27363279031&dc&qid=1786617815&rnid=27363274031&ref=sr_nr_p_n_g-1002112230111_3&ds=v1%3AecUVYBzkfSheTY0yqO8PBzm14qdD9Tb6su%2F818gyTQI
+                      - checkbox [ref=e2732]
+                      - text: NFC
+                  - listitem "Popular Shopping Ideas" [ref=e2734]:
+                    - link "Apply the filter USB to narrow results" [ref=e2736] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-1002112230111%3A27363276031&dc&qid=1786617815&rnid=27363274031&ref=sr_nr_p_n_g-1002112230111_4&ds=v1%3AkJyGs%2BCCNbCO0H%2Bgak04zk2qoZHRi6k0G29es3PuOu8
+                      - checkbox [ref=e2739]
+                      - text: USB
+                  - listitem "Popular Shopping Ideas" [ref=e2741]:
+                    - link "Apply the filter Wi-Fi to narrow results" [ref=e2743] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-1002112230111%3A27363278031&dc&qid=1786617815&rnid=27363274031&ref=sr_nr_p_n_g-1002112230111_5&ds=v1%3AqX3euNZsVY18m2FWSVxE%2Bmh2NOesolHpGS5aPoyyr5w
+                      - checkbox [ref=e2746]
+                      - text: Wi-Fi
+              - group "Seller" [ref=e2748]:
+                - heading "Seller" [level=2] [ref=e2749]
+                - list "Seller" [ref=e2750]:
+                  - listitem "Popular Shopping Ideas" [ref=e2751]:
+                    - link "Apply the filter Darshita Electronics to narrow results" [ref=e2753] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_6%3AA23AODI1X2CEAE&dc&qid=1786617815&rnid=1318474031&ref=sr_nr_p_6_1&ds=v1%3ArE5G1dTGjrqD6am6W2cbnA8nPquNEkJlime8MRgN0JQ
+                      - checkbox [ref=e2756]
+                      - text: Darshita Electronics
+                  - listitem "Popular Shopping Ideas" [ref=e2758]:
+                    - 'link "Apply the filter #GreenMobiles to narrow results" [ref=e2760] [cursor=pointer]':
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_6%3AA2FS4NK0NQR709&dc&qid=1786617815&rnid=1318474031&ref=sr_nr_p_6_2&ds=v1%3A3ISGbo7BhE8KgDXbsGxcJyf6nPROjkGKMj2ghXGIvbY
+                      - checkbox [ref=e2763]
+                      - text: "#GreenMobiles"
+                  - listitem [ref=e2765]:
+                    - button "See more, Seller" [ref=e2768] [cursor=pointer]: See more
+              - group "Camera Modes" [ref=e2770]:
+                - heading "Camera Modes" [level=2] [ref=e2771]
+                - list "Camera Modes" [ref=e2772]:
+                  - listitem "Popular Shopping Ideas" [ref=e2773]:
+                    - link "Apply the filter High Dynamic Range to narrow results" [ref=e2775] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-1002252610111%3A27316767031&dc&qid=1786617815&rnid=27316761031&ref=sr_nr_p_n_g-1002252610111_1&ds=v1%3Ahx4cG%2BkcPgCfMnEhoiiNvQw7PLDHSkI3wAgMuHTh7pE
+                      - checkbox [ref=e2778]
+                      - text: High Dynamic Range
+              - group "Rear Camera Photo Sensor Resolution" [ref=e2780]:
+                - heading "Rear Camera Photo Sensor Resolution" [level=2] [ref=e2781]
+                - list "Rear Camera Photo Sensor Resolution" [ref=e2782]:
+                  - listitem "Popular Shopping Ideas" [ref=e2783]:
+                    - link "Apply the filter 16 MP & Above to narrow results" [ref=e2785] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-1003477899111%3A42253778031&dc&qid=1786617815&rnid=42253749031&ref=sr_nr_p_n_g-1003477899111_1&ds=v1%3A6TL96x4aXdgqBoC%2BfPYGNoGPa4KcKVc1VklfR7dMAF0
+                      - checkbox [ref=e2788]
+                      - text: 16 MP & Above
+              - group "Weight" [ref=e2790]:
+                - heading "Weight" [level=2] [ref=e2791]
+                - list "Weight" [ref=e2792]:
+                  - listitem "Popular Shopping Ideas" [ref=e2793]:
+                    - link "Apply the filter 142 to 197.9 g to narrow results" [ref=e2795] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-1003491669111%3A42659588031&dc&qid=1786617815&rnid=42659587031&ref=sr_nr_p_n_g-1003491669111_1&ds=v1%3AMEJTSaS1yLNI19YS6d%2F9cjyTEA3zJuWjdoR4pWWN4k8
+                      - checkbox [ref=e2798]
+                      - text: 142 to 197.9 g
+                  - listitem "Popular Shopping Ideas" [ref=e2800]:
+                    - link "Apply the filter 198 to 254.9 g to narrow results" [ref=e2802] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-1003491669111%3A42659589031&dc&qid=1786617815&rnid=42659587031&ref=sr_nr_p_n_g-1003491669111_2&ds=v1%3AnnCggxXWygNeaL%2FTzQ%2F%2BZ7oduNLhbfLe5%2FeuR0Q6n9A
+                      - checkbox [ref=e2805]
+                      - text: 198 to 254.9 g
+              - group "Headphones Jack" [ref=e2807]:
+                - heading "Headphones Jack" [level=2] [ref=e2808]
+                - list "Headphones Jack" [ref=e2809]:
+                  - listitem "Popular Shopping Ideas" [ref=e2810]:
+                    - link "Apply the filter 3.5 mm to narrow results" [ref=e2812] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-101015501406111%3A100427563031&dc&qid=1786617815&rnid=100427546031&ref=sr_nr_p_n_g-101015501406111_1&ds=v1%3AoFjGPSa2m0ZzIzYLw7OmiXLRr3c%2BSa78dJH0hGGQHz8
+                      - checkbox [ref=e2815]
+                      - text: 3.5 mm
+              - group "Wireless Network Technology" [ref=e2817]:
+                - heading "Wireless Network Technology" [level=2] [ref=e2818]
+                - list "Wireless Network Technology" [ref=e2819]:
+                  - listitem "Popular Shopping Ideas" [ref=e2820]:
+                    - link "Apply the filter GSM to narrow results" [ref=e2822] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-101015498571111%3A100436155031&dc&qid=1786617815&rnid=100436133031&ref=sr_nr_p_n_g-101015498571111_1&ds=v1%3Akm6mrSFVamp%2Fy3gg00NWrVAg5wCD9M4zjJH1kdNGkgA
+                      - checkbox [ref=e2825]
+                      - text: GSM
+                  - listitem "Popular Shopping Ideas" [ref=e2827]:
+                    - link "Apply the filter Bluetooth to narrow results" [ref=e2829] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-101015498571111%3A207962825031&dc&qid=1786617815&rnid=100436133031&ref=sr_nr_p_n_g-101015498571111_2&ds=v1%3A0swUjsItQK9cJ9%2BUsQCVHtLT0MNP0tYTJmqw4twq2TY
+                      - checkbox [ref=e2832]
+                      - text: Bluetooth
+                  - listitem "Popular Shopping Ideas" [ref=e2834]:
+                    - link "Apply the filter LTE to narrow results" [ref=e2836] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-101015498571111%3A100436153031&dc&qid=1786617815&rnid=100436133031&ref=sr_nr_p_n_g-101015498571111_3&ds=v1%3AJmM1h8ixeT3bSRKcSuJZ5VIwevyUC%2FGmFMPTI7OofNg
+                      - checkbox [ref=e2839]
+                      - text: LTE
+                  - listitem "Popular Shopping Ideas" [ref=e2841]:
+                    - link "Apply the filter Wi-Fi to narrow results" [ref=e2843] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-101015498571111%3A100436151031&dc&qid=1786617815&rnid=100436133031&ref=sr_nr_p_n_g-101015498571111_4&ds=v1%3AhrXVKIUtOtlblyg6uHgfRPFYtTqPj4YdCGni%2FOkO%2FrQ
+                      - checkbox [ref=e2846]
+                      - text: Wi-Fi
+              - group "Sim Card Size" [ref=e2848]:
+                - heading "Sim Card Size" [level=2] [ref=e2849]
+                - list "Sim Card Size" [ref=e2850]:
+                  - listitem "Popular Shopping Ideas" [ref=e2851]:
+                    - link "Apply the filter Nano to narrow results" [ref=e2853] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-1002989370111%3A27179455031&dc&qid=1786617815&rnid=27179438031&ref=sr_nr_p_n_g-1002989370111_1&ds=v1%3A2iAFMn%2BWXmxrjrvoNSVkE0t8LgOlgio4yjUw9A637FI
+                      - checkbox [ref=e2856]
+                      - text: Nano
+              - group "Supported Satellite Navigation System" [ref=e2858]:
+                - heading "Supported Satellite Navigation System" [level=2] [ref=e2859]
+                - list "Supported Satellite Navigation System" [ref=e2860]:
+                  - listitem "Popular Shopping Ideas" [ref=e2861]:
+                    - link "Apply the filter GPS to narrow results" [ref=e2863] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-101015498432111%3A100424905031&dc&qid=1786617815&rnid=100424895031&ref=sr_nr_p_n_g-101015498432111_1&ds=v1%3AZ3K9pTEVdQHTth6I62tMFNRbs42FQuMgss8iJUFlm%2B0
+                      - checkbox [ref=e2866]
+                      - text: GPS
+                  - listitem "Popular Shopping Ideas" [ref=e2868]:
+                    - link "Apply the filter BeiDou to narrow results" [ref=e2870] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-101015498432111%3A100424900031&dc&qid=1786617815&rnid=100424895031&ref=sr_nr_p_n_g-101015498432111_2&ds=v1%3AH7pskH8gsOn%2Fv0GuLV5SUT4B5ddYvARkCR4WhpCuVCI
+                      - checkbox [ref=e2873]
+                      - text: BeiDou
+                  - listitem "Popular Shopping Ideas" [ref=e2875]:
+                    - link "Apply the filter GLONASS to narrow results" [ref=e2877] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-101015498432111%3A100424903031&dc&qid=1786617815&rnid=100424895031&ref=sr_nr_p_n_g-101015498432111_3&ds=v1%3AlFHevm84UMRBZ8FBSIZnNTSCGDDrNtcFBs9vgIgyffE
+                      - checkbox [ref=e2880]
+                      - text: GLONASS
+                  - listitem "Popular Shopping Ideas" [ref=e2882]:
+                    - link "Apply the filter Galileo to narrow results" [ref=e2884] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-101015498432111%3A100424904031&dc&qid=1786617815&rnid=100424895031&ref=sr_nr_p_n_g-101015498432111_4&ds=v1%3AMJGZqo6%2BEC7fRvjv5HjFSRPHcF%2B4kgzGw%2BOVUJlOxcw
+                      - checkbox [ref=e2887]
+                      - text: Galileo
+              - group "Input" [ref=e2889]:
+                - heading "Input" [level=2] [ref=e2890]
+                - list "Input" [ref=e2891]:
+                  - listitem "Popular Shopping Ideas" [ref=e2892]:
+                    - link "Apply the filter Touchscreen to narrow results" [ref=e2894] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-1002097072111%3A27362061031&dc&qid=1786617815&rnid=27362059031&ref=sr_nr_p_n_g-1002097072111_1&ds=v1%3AmTPVtC%2B26GqZBClkvKDI6XOFQycKtzQEkUruT1W6e88
+                      - checkbox [ref=e2897]
+                      - text: Touchscreen
+              - group "Flash" [ref=e2899]:
+                - heading "Flash" [level=2] [ref=e2900]
+                - list "Flash" [ref=e2901]:
+                  - listitem "Popular Shopping Ideas" [ref=e2902]:
+                    - link "Apply the filter LED to narrow results" [ref=e2904] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-101015500208111%3A100427321031&dc&qid=1786617815&rnid=100427311031&ref=sr_nr_p_n_g-101015500208111_1&ds=v1%3AbT2nXHtVXNIsKWGBRnPYeVC01djMUDfMrENghpFZ2JM
+                      - checkbox [ref=e2907]
+                      - text: LED
+              - group "Display Refresh Rate in Hertz" [ref=e2909]:
+                - heading "Display Refresh Rate in Hertz" [level=2] [ref=e2910]
+                - list "Display Refresh Rate in Hertz" [ref=e2911]:
+                  - listitem "Popular Shopping Ideas" [ref=e2912]:
+                    - link "Apply the filter 90 to narrow results" [ref=e2914] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-101017397158111%3A214852066031&dc&qid=1786617815&rnid=214852064031&ref=sr_nr_p_n_g-101017397158111_1&ds=v1%3AB2LAY2RuwamZ94emFMTQ%2FKYKUAmxafKPXQIvckX3Vlc
+                      - checkbox [ref=e2917]
+                      - text: "90"
+                  - listitem "Popular Shopping Ideas" [ref=e2919]:
+                    - link "Apply the filter 120 to narrow results" [ref=e2921] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-101017397158111%3A214852071031&dc&qid=1786617815&rnid=214852064031&ref=sr_nr_p_n_g-101017397158111_2&ds=v1%3AXQBvzqWgnfYto8GOnNI9VDuHMRPxetDZDAnb7Pss3I8
+                      - checkbox [ref=e2924]
+                      - text: "120"
+                  - listitem "Popular Shopping Ideas" [ref=e2926]:
+                    - link "Apply the filter 165 to narrow results" [ref=e2928] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-101017397158111%3A214852076031&dc&qid=1786617815&rnid=214852064031&ref=sr_nr_p_n_g-101017397158111_3&ds=v1%3AmNUyMy91xBsJZB5ktvWaXk0pu57EI8YAGyEUFosKCp8
+                      - checkbox [ref=e2931]
+                      - text: "165"
+              - group "Country of Origin" [ref=e2933]:
+                - heading "Country of Origin" [level=2] [ref=e2934]
+                - list "Country of Origin" [ref=e2935]:
+                  - listitem "Popular Shopping Ideas" [ref=e2936]:
+                    - link "Apply the filter India to narrow results" [ref=e2938] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_country_of_origin-bin%3AIN&dc&qid=1786617815&rnid=215263484031&ref=sr_nr_p_country_of_origin-bin_1&ds=v1%3A28R2%2FPMmdrTL%2FelqMXyCyPxFHIgSU1bBwZOItSC3KX0
+                      - checkbox [ref=e2941]
+                      - text: India
+              - group "Display Resolution" [ref=e2943]:
+                - heading "Display Resolution" [level=2] [ref=e2944]
+                - list "Display Resolution" [ref=e2945]:
+                  - listitem "Popular Shopping Ideas" [ref=e2946]:
+                    - link "Apply the filter 1080 x 2280 to narrow results" [ref=e2948] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-1002090229111%3A27345188031&dc&qid=1786617815&rnid=27345181031&ref=sr_nr_p_n_g-1002090229111_1&ds=v1%3AZiX4nV6XSzZwkwlQbqlUo3j4hTvovOlrwXhzttBXHDs
+                      - checkbox [ref=e2951]
+                      - text: 1080 x 2280
+                  - listitem "Popular Shopping Ideas" [ref=e2953]:
+                    - link "Apply the filter 3120 x 1440 to narrow results" [ref=e2955] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-1002090229111%3A27345243031&dc&qid=1786617815&rnid=27345181031&ref=sr_nr_p_n_g-1002090229111_2&ds=v1%3AwQXLOdclIDxVmSCI%2B%2BC%2Ft%2BEAcJHEuffEyKxC4m%2Bts%2FQ
+                      - checkbox [ref=e2958]
+                      - text: 3120 x 1440
+                  - listitem "Popular Shopping Ideas" [ref=e2960]:
+                    - link "Apply the filter 720 x 1600 to narrow results" [ref=e2962] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-1002090229111%3A56611001031&dc&qid=1786617815&rnid=27345181031&ref=sr_nr_p_n_g-1002090229111_3&ds=v1%3A02LBC7w9zx9s4rM6D2egCD7AXNEmr6F0qN%2F6rRPYtFw
+                      - checkbox [ref=e2965]
+                      - text: 720 x 1600
+              - group "GPS Navigation" [ref=e2967]:
+                - heading "GPS Navigation" [level=2] [ref=e2968]
+                - list "GPS Navigation" [ref=e2969]:
+                  - listitem "Popular Shopping Ideas" [ref=e2970]:
+                    - link "Apply the filter True to narrow results" [ref=e2972] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-101015364874111%3A96329643031&dc&qid=1786617815&rnid=96329629031&ref=sr_nr_p_n_g-101015364874111_1&ds=v1%3AhFgp45tx690jwXc6lejGlwR0bBGR%2BvoCTKyETUdvUhw
+                      - checkbox [ref=e2975]
+                      - text: "True"
+              - group "Purpose" [ref=e2977]:
+                - heading "Purpose" [level=2] [ref=e2978]
+                - list "Purpose" [ref=e2979]:
+                  - listitem "Popular Shopping Ideas" [ref=e2980]:
+                    - link "Apply the filter Photography to narrow results" [ref=e2982] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-101016756045111%3A207854437031&dc&qid=1786617815&rnid=207854435031&ref=sr_nr_p_n_g-101016756045111_1&ds=v1%3ASTJ%2BPTvkr197P0fHpFwECZ1KBfAPN9sFsDHFpor%2BMYg
+                      - checkbox [ref=e2985]
+                      - text: Photography
+                  - listitem "Popular Shopping Ideas" [ref=e2987]:
+                    - link "Apply the filter Gaming to narrow results" [ref=e2989] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-101016756045111%3A207854436031&dc&qid=1786617815&rnid=207854435031&ref=sr_nr_p_n_g-101016756045111_2&ds=v1%3AApx8KTvgfWxCX67yU%2FmkjvTk549V466BrfqGvHj6ink
+                      - checkbox [ref=e2992]
+                      - text: Gaming
+                  - listitem "Popular Shopping Ideas" [ref=e2994]:
+                    - link "Apply the filter Streaming to narrow results" [ref=e2996] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-101016756045111%3A207854438031&dc&qid=1786617815&rnid=207854435031&ref=sr_nr_p_n_g-101016756045111_3&ds=v1%3AjxZwsQNt5spQpYVYYCbxOKfwSGtC7P59e%2BOMSojyDR8
+                      - checkbox [ref=e2999]
+                      - text: Streaming
+                  - listitem "Popular Shopping Ideas" [ref=e3001]:
+                    - link "Apply the filter Video Conferencing to narrow results" [ref=e3003] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-101016756045111%3A207854439031&dc&qid=1786617815&rnid=207854435031&ref=sr_nr_p_n_g-101016756045111_4&ds=v1%3AcCXJRIzchltPeN6oQTtCjDFczsHlmvHNS62CCW8n4zE
+                      - checkbox [ref=e3006]
+                      - text: Video Conferencing
+              - group "Aspect Ratio" [ref=e3008]:
+                - heading "Aspect Ratio" [level=2] [ref=e3009]
+                - list "Aspect Ratio" [ref=e3010]:
+                  - listitem "Popular Shopping Ideas" [ref=e3011]:
+                    - link "Apply the filter 16:9 to narrow results" [ref=e3013] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-101015688486111%3A204879948031&dc&qid=1786617815&rnid=204879945031&ref=sr_nr_p_n_g-101015688486111_1&ds=v1%3ALbDc3rQyCRkfMLc7lmV0nqv9JBIgmm4mtFXp2Hk5a%2FY
+                      - checkbox [ref=e3016]
+                      - text: 16:9
+              - group "Included Components" [ref=e3018]:
+                - heading "Included Components" [level=2] [ref=e3019]
+                - list "Included Components" [ref=e3020]:
+                  - listitem "Popular Shopping Ideas" [ref=e3021]:
+                    - link "Apply the filter Phone Case to narrow results" [ref=e3023] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-101013594324111%3A66008623031&dc&qid=1786617815&rnid=66008593031&ref=sr_nr_p_n_g-101013594324111_1&ds=v1%3AMsQ3yDMTBY6D6MsTOm8%2FyQPfiBSsOgSwJ7s6elHFcRQ
+                      - checkbox [ref=e3026]
+                      - text: Phone Case
+                  - listitem "Popular Shopping Ideas" [ref=e3028]:
+                    - link "Apply the filter SIM Tray Ejector to narrow results" [ref=e3030] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-101013594324111%3A66008617031&dc&qid=1786617815&rnid=66008593031&ref=sr_nr_p_n_g-101013594324111_2&ds=v1%3AlGIBdTzjIyedhNHBVBJVSGU%2F7vqI8qz9WjnypHn56mU
+                      - checkbox [ref=e3033]
+                      - text: SIM Tray Ejector
+                  - listitem "Popular Shopping Ideas" [ref=e3035]:
+                    - link "Apply the filter USB Cable to narrow results" [ref=e3037] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-101013594324111%3A66008618031&dc&qid=1786617815&rnid=66008593031&ref=sr_nr_p_n_g-101013594324111_3&ds=v1%3AUw474ZTyQ5J78WQS%2FfU%2FdYQklZJDxY5PL3nts83gdBw
+                      - checkbox [ref=e3040]
+                      - text: USB Cable
+                  - listitem "Popular Shopping Ideas" [ref=e3042]:
+                    - link "Apply the filter Power Adapter to narrow results" [ref=e3044] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-101013594324111%3A66008624031&dc&qid=1786617815&rnid=66008593031&ref=sr_nr_p_n_g-101013594324111_4&ds=v1%3AyvOOKmMnu2TKTjqnOKyilFMHYtrx5ElIj%2BqZZfv0a1w
+                      - checkbox [ref=e3047]
+                      - text: Power Adapter
+                  - listitem "Popular Shopping Ideas" [ref=e3049]:
+                    - link "Apply the filter Quick Start Guide to narrow results" [ref=e3051] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-101013594324111%3A213480632031&dc&qid=1786617815&rnid=66008593031&ref=sr_nr_p_n_g-101013594324111_5&ds=v1%3AmKLWZKg0TOiP5YIdvOmXK0FXDaGNikFEgeiYaoco4vw
+                      - checkbox [ref=e3054]
+                      - text: Quick Start Guide
+                  - listitem "Popular Shopping Ideas" [ref=e3056]:
+                    - link "Apply the filter Screen Protector to narrow results" [ref=e3058] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-101013594324111%3A66008622031&dc&qid=1786617815&rnid=66008593031&ref=sr_nr_p_n_g-101013594324111_6&ds=v1%3AZ%2FYQeGrn2A2weFJr7iCTLW9A4xZep4KhDtWB8Qsu3Iw
+                      - checkbox [ref=e3061]
+                      - text: Screen Protector
+              - group "Battery Life" [ref=e3063]:
+                - heading "Battery Life" [level=2] [ref=e3064]
+                - list "Battery Life" [ref=e3065]:
+                  - listitem "Popular Shopping Ideas" [ref=e3066]:
+                    - link "Apply the filter 19 h & above to narrow results" [ref=e3068] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-1003486052111%3A42062130031&dc&qid=1786617815&rnid=42062008031&ref=sr_nr_p_n_g-1003486052111_1&ds=v1%3AwMR42rNsf4sF04%2BiJekf29ZEZabVLYduQOj6CqlKd9s
+                      - checkbox [ref=e3071]
+                      - text: 19 h & above
+              - group "Battery Type" [ref=e3073]:
+                - heading "Battery Type" [level=2] [ref=e3074]
+                - list "Battery Type" [ref=e3075]:
+                  - listitem "Popular Shopping Ideas" [ref=e3076]:
+                    - link "Apply the filter Lithium-Ion to narrow results" [ref=e3078] [cursor=pointer]:
+                      - /url: /s?k=samsung+s25+ultra+5g+mobile&rh=p_n_g-101015500034111%3A100427319031&dc&qid=1786617815&rnid=100427310031&ref=sr_nr_p_n_g-101015500034111_1&ds=v1%3A5ybEWY3qA8UlpB52UZaxxlkrDgD2TRSoG1vXNq5d2OQ
+                      - checkbox [ref=e3081]
+                      - text: Lithium-Ion
+            - generic [ref=e3086]:
+              - iframe [ref=e3087]:
+                - generic [ref=f3e4]:
+                  - generic [ref=f3e5]: "Sponsored Ad. Branded image. BetterBulk Aluminum Foldable Phone Stand, Premium Metal Mobile Holder for Desk, Pocket Size Portable Stand for iPhone & Android Phones, Charging Friendly, Travel Friendly, Adjustable Viewing Angle Price: ₹499.00 Shop now"
+                  - link "Click to navigate to product detail page" [ref=f3e8] [cursor=pointer]:
+                    - /url: https://aax-eu-zaz.amazon.in/x/c/RIT6L2cg8Vu8TmMkiHLk1n8AAAGf-rhkqgoAAAH_AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDEgICDOJid3/clv1c_ek-ggwfWLcTCCwHemQSlAV_6A6wWAE9Nnr38Rbc6jKiwMGjP50JUiCHbCpEYV-jhfPitKuV64cTx_AG3yfhBTlozjrn2breeRChk-4hca-N2DkXzjHxSZ43lzjGsvup15V-uvGoM5OhJFbQgL0X-6rDbrvEMVhUkUwXmdV-6o_XU40psEqj_LqrpYiz73J5ebJxRI_irbkvcmu2VJMjF6lyd8UcFLP7-OecmIfzCznLwarDy17IYNKrieXDQdzkLZNheecYyHynCRYKPuJO9rV_4hyV_ueHNTK9MCsq1lzisikC8GZkO2dJSpOcjbleHFrHBHijX7fTm5DaceZgBP8IjFiDi1lAbcNFDhT5P3uprWGli45PXm-J-Jf3G1y9k5eElIrrVt5AqwX5BfwcMao-t_O5X-P1vxsnLBdXOEwiThWnMleVW8RpdZ1m_C-cLbJtoQxojOLIGJc3QYnp1uyNVk0ChmiR9OuxJIGZxnenTYhyBN4sMnX0INclLF0_TT3c88Nk5vNgQOCx3oYt7vDDNUS7mF7vj_gm7o13VjG0J78LRBl9cNMlL0YuMiYLh4NjQLN2u9byM_RGBbE8NFeh7neGoylYhv0sbm_OcPig4pqcFZwFNe9wa9bKogabTW8pfWnLWqSJ9rYSxy26R-dTZJwkFvTvUOs8GzZO1EbMjaE510GZU0itUJm8AYtc9132Q4XczMwxY_mimShPj4Vm9h1q1l9qrlaENVadgXTE7Li6Klz19zSNMWWJdtMOqiME4bSqV_vGh2XfKSSL1xgNxbQgd_Iyap3yH9AYVuLEu4hMCHJCGbCIiSqiYHcop6Q7eRMnOVKJql8A_C6FNOqU8P0I_syIikkQPCfz1nNUP6HNdYYKvTDFJbkDHWhsyi5Nu_80OEr9WeZxkqD_i5oQpJlJOMpwpTDwgtyOZ6LG2YG1RUA1TVqD_bsF2SX2bQyB8kliA6ns-unmiNC-cF2V3IWKIZuz91dFNAT_OYJYjhMEOPI5fdDp62Dd0ymmz8veXSIDXWkEhE-JMppZknL9P8zJ-S66MD5JV0E36/http://www.amazon.in/dp/B0H4W6VJ6M/ref=syn_sd_onsite_desktop_0?ie=UTF8&psc=1&pd_rd_plhdr=t&aref=AXrO9C72QR
+                  - img "Desk setup showing smartphone on stand displaying landscape photo, laptop with video call grid of multiple people, wireless keyboard, mouse, tablet, succulent plant, coffee mug, and notebook in home office with window and bookshelf background." [ref=f3e13]
+              - button "Leave feedback on Sponsored advertisement" [ref=e3089] [cursor=pointer]:
+                - generic [ref=e3090]: Sponsored
+            - generic [ref=e3095]:
+              - iframe [ref=e3096]:
+                - generic [ref=f4e4]:
+                  - generic [ref=f4e5]: "Sponsored Ad. Branded image. BetterBulk Aluminum Foldable Phone Stand, Premium Metal Mobile Holder for Desk, Pocket Size Portable Stand for iPhone & Android Phones, Charging Friendly, Travel Friendly, Adjustable Viewing Angle Price: ₹499.00 Shop now"
+                  - link "Click to navigate to product detail page" [ref=f4e8] [cursor=pointer]:
+                    - /url: https://aax-eu-zaz.amazon.in/x/c/RNMPrOnvIzXJ0OMdoyg7S2oAAAGf-rhkrAoAAAH_AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDEgICD17OQo/clv1c_ek-ggwXWLcTajRDemQSlAV_6A6wWAE8T-9tbFJNRbvONgkvhpWwWjmH-K8f1kr0E3E5Abw3qKtPUyx8dde09wGJ_SznkoaLKKtl0HnkGKXFLjpPgn5i9LQBJjQ6TiX55T3DzixfCMSh442kTRPlQJgz_qT39l1vGAgSwddfKmtgWOAsYDAG59-x8lwAOxpgJZLsmgQ6BYpRGX4u1-8ZC5tKDnT6dxat3kJtI8Wiz8xzKVHgi-4D8AdUheB5wdgfZa91YAH1JjKfz_-W4bQL9K5Yi7S6-WTJxLkTByYjGN-b6mNqNv9nSzpYYq011crDwnZMF-8kfccptYbvrX089N6REhdcIy9OZWumzenhFK_3qrc5pnRhj1YCpmokg1hKPtyckwQ2_HTZaZqr1xaJ-y40XJi0gTzikTCHk1aVGvs-f09UV-XcpvsPuQ50dBV4Cyl5Vto5cRb3RqZP5v1x68DwjvAo23P_u1yodoWl8Z76qUa-F_-Nq8R-zz4D8z23P1_CYRHBHEu2vEM6AdP6ktPR1bQJbPYzDYgTm9kdXX7U8lNrNxtslyeA8OE3Qxp-4vbxgJF2cVQBH9lfJxZV5vzODcjZhgSZn1g3a1RICYOTSlZ5PQSG-WA0W49zNeigg7SDNJpLq6q5rv2I8i1tXjq0dBvhbLwgI0ao4ty0Cp3LVXy3sTQl3iblHYw0H3UVtvlmqDOZIZh-EnCBcdDXGIzr0risVgzehM503y6UrFSTbAGBpic7_OGMMEWhompP-PaIHYH-LmDfHGOWwPyW7mwcwKJ4bJH-adW_b5bNdqvg7-WMnNRCFbzqBzcWQVsBd27zpiZb4YAwXkPpiOKvHHpH6h-S-Q2Als5AejLU2FP2HyfJTGy6Y2YMpEghxoFC3wPBsVLYQVLYvb0SbpiQtZVek4sas5ILqqUF_psOkOy-75s849wkDleJ_rOEzmQJwFWB_goLwoJ3MofYYVO-L3yst6OF6d0ZYYbU2eOgtTTpDp9zew8VlJBHGQYL8LiBoRUlAphWATI4xSvFiF1AvDkHp2K6ULV7qfXep4J4/http://www.amazon.in/dp/B0H4W6VJ6M/ref=syn_sd_onsite_desktop_0?ie=UTF8&psc=1&pd_rd_plhdr=t&aref=AXrO9C72QR
+                  - img "Desk setup showing smartphone on stand displaying landscape photo, laptop with video call grid of multiple people, wireless keyboard, mouse, tablet, succulent plant, coffee mug, and notebook in home office with window and bookshelf background." [ref=f4e13]
+              - button "Leave feedback on Sponsored advertisement" [ref=e3098] [cursor=pointer]:
+                - generic [ref=e3099]: Sponsored
+  - complementary "Your recently viewed items and featured recommendations"
+  - generic [ref=e3101]:
+    - button "Back to top" [ref=e3102] [cursor=pointer]:
+      - generic [ref=e3103]: Back to top
+    - generic [ref=e3104]:
+      - generic [ref=e3105]:
+        - heading "Get to Know Us" [level=6] [ref=e3106]
+        - list [ref=e3107]:
+          - listitem [ref=e3108]:
+            - link "About Amazon" [ref=e3109] [cursor=pointer]:
+              - /url: https://www.aboutamazon.in/?utm_source=gateway&utm_medium=footer
+          - listitem [ref=e3110]:
+            - link "Careers" [ref=e3111] [cursor=pointer]:
+              - /url: https://amazon.jobs
+          - listitem [ref=e3112]:
+            - link "Press Releases" [ref=e3113] [cursor=pointer]:
+              - /url: https://press.aboutamazon.in/?utm_source=gateway&utm_medium=footer
+          - listitem [ref=e3114]:
+            - link "Amazon Science" [ref=e3115] [cursor=pointer]:
+              - /url: https://www.amazon.science
+      - generic [ref=e3117]:
+        - heading "Connect with Us" [level=6] [ref=e3118]
+        - list [ref=e3119]:
+          - listitem [ref=e3120]:
+            - link "Facebook" [ref=e3121] [cursor=pointer]:
+              - /url: https://www.facebook.com/AmazonIN
+          - listitem [ref=e3122]:
+            - link "Twitter" [ref=e3123] [cursor=pointer]:
+              - /url: https://x.com/AmazonIN
+          - listitem [ref=e3124]:
+            - link "Instagram" [ref=e3125] [cursor=pointer]:
+              - /url: https://www.instagram.com/amazondotin
+      - generic [ref=e3127]:
+        - heading "Make Money with Us" [level=6] [ref=e3128]
+        - list [ref=e3129]:
+          - listitem [ref=e3130]:
+            - link "Sell on Amazon" [ref=e3131] [cursor=pointer]:
+              - /url: /b/?node=2838698031&ld=AZINSOANavDesktopFooter_C&ref_=nav_footer_sell_C
+          - listitem [ref=e3132]:
+            - link "Sell under Amazon Accelerator" [ref=e3133] [cursor=pointer]:
+              - /url: https://accelerator.amazon.in/?ref_=map_1_b2b_GW_FT
+          - listitem [ref=e3134]:
+            - link "Protect and Build Your Brand" [ref=e3135] [cursor=pointer]:
+              - /url: https://brandservices.amazon.in/?ref=AOINABRLGNRFOOT&ld=AOINABRLGNRFOOT
+          - listitem [ref=e3136]:
+            - link "Amazon Global Selling" [ref=e3137] [cursor=pointer]:
+              - /url: https://sell.amazon.in/grow-your-business/amazon-global-selling.html?ld=AZIN_Footer_V1&ref=AZIN_Footer_V1
+          - listitem [ref=e3138]:
+            - link "Supply to Amazon" [ref=e3139] [cursor=pointer]:
+              - /url: https://supply.amazon.com/?ref_=footer_sta&lang=en-IN
+          - listitem [ref=e3140]:
+            - link "Become an Affiliate" [ref=e3141] [cursor=pointer]:
+              - /url: https://affiliate-program.amazon.in/?utm_campaign=assocshowcase&utm_medium=footer&utm_source=GW&ref_=footer_assoc
+          - listitem [ref=e3142]:
+            - link "Fulfilment by Amazon" [ref=e3143] [cursor=pointer]:
+              - /url: https://services.amazon.in/services/fulfilment-by-amazon/benefits.html/ref=az_footer_fba?ld=AWRGINFBAfooter
+          - listitem [ref=e3144]:
+            - link "Advertise Your Products" [ref=e3145] [cursor=pointer]:
+              - /url: https://advertising.amazon.in/?ref=Amz.in
+          - listitem [ref=e3146]:
+            - link "Amazon Pay on Merchants" [ref=e3147] [cursor=pointer]:
+              - /url: https://www.amazonpay.in/merchant
+      - generic [ref=e3149]:
+        - heading "Let Us Help You" [level=6] [ref=e3150]
+        - list [ref=e3151]:
+          - listitem [ref=e3152]:
+            - link "Your Account" [ref=e3153] [cursor=pointer]:
+              - /url: /gp/css/homepage.html?ref_=footer_ya
+          - listitem [ref=e3154]:
+            - link "Returns Centre" [ref=e3155] [cursor=pointer]:
+              - /url: /gp/css/returns/homepage.html?ref_=footer_hy_f_4
+          - listitem [ref=e3156]:
+            - link "Recalls and Product Safety Alerts" [ref=e3157] [cursor=pointer]:
+              - /url: https://www.amazon.in/your-product-safety-alerts?ref_=footer_bsx_ypsa
+          - listitem [ref=e3158]:
+            - link "100% Purchase Protection" [ref=e3159] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=201083470&ref_=footer_swc
+          - listitem [ref=e3160]:
+            - link "Amazon App Download" [ref=e3161] [cursor=pointer]:
+              - /url: /gp/browse.html?node=6967393031&ref_=footer_mobapp
+          - listitem [ref=e3162]:
+            - link "Help" [ref=e3163] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=200507590&ref_=footer_gw_m_b_he
+    - generic [ref=e3165]:
+      - link "Amazon India Home" [ref=e3168] [cursor=pointer]:
+        - /url: /ref=footer_logo
+      - generic [ref=e3171]:
+        - generic [ref=e3172]:
+          - link "Choose a language for shopping. Current selection is English." [ref=e3173] [cursor=pointer]:
+            - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=footer_lang
+            - generic [ref=e3175]: English
+          - button "Expand to Change Language or Country" [ref=e3176] [cursor=pointer]
+        - button "Choose a country/region for shopping. The current selection is India." [ref=e3177] [cursor=pointer]:
+          - generic [ref=e3179]: India
+    - generic "More on Amazon" [ref=e3180]:
+      - generic "More on Amazon" [ref=e3181]:
+        - list [ref=e3182]:
+          - listitem [ref=e3183]:
+            - link "AbeBooks Books, art & collectibles" [ref=e3184] [cursor=pointer]:
+              - /url: https://www.abebooks.com/
+              - heading "AbeBooks" [level=5] [ref=e3185]
+              - generic [ref=e3186]:
+                - text: Books, art
+                - text: "& collectibles"
+          - listitem [ref=e3187]
+          - listitem [ref=e3188]:
+            - link "Amazon Web Services Scalable Cloud Computing Services" [ref=e3189] [cursor=pointer]:
+              - /url: https://aws.amazon.com/what-is-cloud-computing/?sc_channel=EL&sc_campaign=IN_amazonfooter
+              - heading "Amazon Web Services" [level=5] [ref=e3190]
+              - generic [ref=e3191]:
+                - text: Scalable Cloud
+                - text: Computing Services
+          - listitem [ref=e3192]
+          - listitem [ref=e3193]:
+            - link "Audible Download Audio Books" [ref=e3194] [cursor=pointer]:
+              - /url: https://www.audible.in/
+              - heading "Audible" [level=5] [ref=e3195]
+              - generic [ref=e3196]:
+                - text: Download
+                - text: Audio Books
+          - listitem [ref=e3197]
+          - listitem [ref=e3198]:
+            - link "IMDb Movies, TV & Celebrities" [ref=e3199] [cursor=pointer]:
+              - /url: https://www.imdb.com/
+              - heading "IMDb" [level=5] [ref=e3200]
+              - generic [ref=e3201]:
+                - text: Movies, TV
+                - text: "& Celebrities"
+        - list [ref=e3202]:
+          - listitem [ref=e3203]:
+            - link "Shopbop Designer Fashion Brands" [ref=e3204] [cursor=pointer]:
+              - /url: https://www.shopbop.com/
+              - heading "Shopbop" [level=5] [ref=e3205]
+              - generic [ref=e3206]:
+                - text: Designer
+                - text: Fashion Brands
+          - listitem [ref=e3207]
+          - listitem [ref=e3208]:
+            - link "Amazon Business Everything For Your Business" [ref=e3209] [cursor=pointer]:
+              - /url: /business?ref=footer_aingw
+              - heading "Amazon Business" [level=5] [ref=e3210]
+              - generic [ref=e3211]:
+                - text: Everything For
+                - text: Your Business
+          - listitem [ref=e3212]
+          - listitem [ref=e3213]:
+            - link "Amazon Music Stream millions of songs" [ref=e3214] [cursor=pointer]:
+              - /url: /music/player?ref=footer_apm
+              - heading "Amazon Music" [level=5] [ref=e3215]
+              - generic [ref=e3216]: Stream millions of songs
+          - listitem [ref=e3217]
+          - listitem [ref=e3218]
+    - generic [ref=e3219]:
+      - list [ref=e3220]:
+        - listitem [ref=e3221]:
+          - link "Conditions of Use & Sale" [ref=e3222] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?nodeId=200545940&ref_=footer_cou
+        - listitem [ref=e3223]:
+          - link "Privacy Notice" [ref=e3224] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?nodeId=200534380&ref_=footer_privacy
+        - listitem [ref=e3225]:
+          - link "Interest-Based Ads" [ref=e3226] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?nodeId=202075050&ref_=footer_iba
+      - generic [ref=e3227]: © 1996-2026, Amazon.com, Inc. or its affiliates
+  - iframe [ref=e3229]:
+    - iframe [ref=f6e2]:
+      - generic [active] [ref=f7e1]:
+        - img [ref=f7e2]
+        - img [ref=f7e3]
+        - img [ref=f7e4]
+        - img [ref=f7e5]
+        - img [ref=f7e6]
+        - img [ref=f7e7]
+        - img [ref=f7e8]
+        - img [ref=f7e9]
+        - img [ref=f7e10]
+        - img [ref=f7e11]
+        - img [ref=f7e12]
+        - img [ref=f7e13]
+        - img [ref=f7e14]
+        - img [ref=f7e15]
+        - img [ref=f7e16]
+        - img [ref=f7e17]
+        - img [ref=f7e18]
+        - img [ref=f7e19]
+        - img [ref=f7e20]
+        - img [ref=f7e21]
+        - img [ref=f7e22]
+        - img [ref=f7e23]
+        - img [ref=f7e24]
+        - img [ref=f7e25]
+        - img [ref=f7e26]
+        - img [ref=f7e27]
+        - img [ref=f7e28]
+        - img [ref=f7e29]
+        - img [ref=f7e30]
+        - img [ref=f7e31]
+        - img [ref=f7e32]
+        - img [ref=f7e33]
+        - img [ref=f7e34]
+        - img [ref=f7e35]
+        - img [ref=f7e36]
+        - img [ref=f7e37]
+        - img [ref=f7e38]
+        - img [ref=f7e39]
+        - img [ref=f7e40]
+```

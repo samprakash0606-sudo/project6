@@ -1,4 +1,4 @@
-export class LoginPage {
+     export class LoginPage {
 
     constructor(page) {
         this.page = page
@@ -23,3 +23,5 @@ export class LoginPage {
         await this.button.click()
     }
 }
+
+

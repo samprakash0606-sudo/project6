@@ -8,10 +8,10 @@ test('Instagram Login', async({page}) =>{
   await page.locator('//input[@autocomplete="username webauthn"]').fill('prakash');
 
   // Password
-  await page.locator('//input[@type="password"]').fill('password');
+  await page.locator('//input[@type="password"]').fill('Samprakash@13');
 
   // Login Button
-  await page.locator('//button[@type="submit"]').click();
+  await page.locator('//span[text()="Log in"]').click();
   
 });
 
